@@ -70,3 +70,10 @@ A auditoria científica do acervo segue pendente. Sincronização entre disposit
 
 - RED-FCC-01 a 04 ampliadas em 26 missões, 52 questões e 80 flashcards, propostas e oficinas de escrita. Conferência visual do capítulo 10, p. 31–33 da cópia do edital. [Registro](INTEGRACAO_REDACAO_FCC.md).
 - 45/45 unidades aprofundadas; 628 questões e 1.027 flashcards. Todos os lotes implementados, sem declarar auditoria científica concluída. Próxima etapa: auditoria independente integral e verificação de publicação.
+
+
+## Auditoria v0.1 — 01/12/2026
+
+- [Relatório e pacotes de evidências](auditoria/v0.1/README.md) preservados no repositório, com checksums SHA-256.
+- Diagnóstico parcial: alcance, limitações e pendências CA/DE/EI registrados no relatório integrado. Não constitui homologação integral.
+- Esta entrega documental não implementa as correções propostas no aplicativo. Retomar pela fila consolidada, evitando repetir verificações concluídas.
