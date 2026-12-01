@@ -39,6 +39,8 @@ export default function App() {
   const [settingsHost, setSettingsHost] = useState<HTMLDivElement | null>(null);
   const [immersive, setImmersive] = useState(false);
   const pendingScroll = useRef<number | null>(null);
+  const [readerIntent, setReaderIntent] = useState<{ unitId: string; sectionId?: string; nonce: number } | null>(null);
+  const intentCounter = useRef(0);
   const reviews = useMemo(() => reviewIndex(progress.attempts), [progress.attempts]);
   const due = useMemo(() => reviewQueue(catalog.items.values(), reviews, now), [reviews, now]);
   const scores = useMemo(() => stats(progress.attempts, new Date(now)), [progress.attempts, now]);
@@ -60,6 +62,7 @@ export default function App() {
 
   function go(next: Page, position = 0) {
     pendingScroll.current = position;
+    setReaderIntent(null);
     checkpoints.suspend();
     setImmersive(false);
     setPage(next);
@@ -67,12 +70,17 @@ export default function App() {
     if (!position) window.scrollTo(0, 0);
   }
 
-  function openUnit(id: string) {
+  function openUnit(id: string, sectionId?: string) {
     const target = catalog.units.get(id);
     if (!target) return;
+    pendingScroll.current = null;
+    checkpoints.suspend();
+    setImmersive(false);
     setDiscipline(target.disciplina_id);
     setUnitId(id);
-    go('unit');
+    setPage('unit');
+    setNow(Date.now());
+    setReaderIntent({ unitId: id, sectionId, nonce: ++intentCounter.current });
   }
 
   function openDiscipline(id: string) {
@@ -115,6 +123,7 @@ export default function App() {
   if (!ready) return <main className="site-main"><p role="status">Carregando seu progresso…</p></main>;
 
   return <div className={`app-shell ${reading ? 'study-view reading-view' : session ? 'study-view' : ''} ${collapsed ? 'nav-collapsed' : ''} ${immersive ? 'is-immersive' : ''}`}>
+    <a href="#main-content" className="skip-link" onClick={event => { event.preventDefault(); document.getElementById('main-content')?.focus(); }}>Ir para o conteúdo</a>
     <aside className="site-sidebar">
       <button className="brand" onClick={() => go('home')} aria-label="SOaprender, início">
         <span className="brand-mark"><BookOpen size={34} strokeWidth={1.45} /></span><span className="brand-name">SOaprender</span>
@@ -147,7 +156,7 @@ export default function App() {
             <span>{reading ? unit?.topico_id : session ? session.recovery ? 'Sessão de revisão' : sessionType === 'card' ? 'Flashcards' : 'Questões FCC'
               : page === 'home' ? 'Professor de Geografia' : section}</span>
           </div>
-          <UnitSearch onSelect={openUnit} />
+          <UnitSearch onSelect={openUnit} disabled={Boolean(session)} />
           <div className="top-controls">
             {!focusPractice && <div className="hud">
               <span title={`${scores.streak} dias de prática consecutiva`}><Flame size={16} /> {scores.streak}</span>
@@ -164,11 +173,11 @@ export default function App() {
           </div>
         </div>
       </header>
-      <main className={reading ? 'site-main reader-main' : session ? 'site-main practice-main' : 'site-main'}>
+      <main id="main-content" tabIndex={-1} className={reading ? 'site-main reader-main' : session ? 'site-main practice-main' : 'site-main'}>
         {(error || checkpoints.error) && <p className="storage-error" role="alert">{error || checkpoints.error}</p>}
         {page === 'unit' && unit && <div hidden={Boolean(session)}><UnitPage key={unitId} unit={unit}
           score={mastery(unit, reviews)} settingsHost={reading && !collapsed ? settingsHost : null} onBack={() => go('map')} onPractice={practiceUnit}
-          immersive={!session && immersive} onImmersion={setImmersive} /></div>}
+          immersive={!session && immersive} onImmersion={setImmersive} intent={readerIntent} /></div>}
         {page === 'review' && <div className="standard-page" hidden={Boolean(session)}>
           <ReviewPage due={due} reviews={reviews} onPractice={items => start(items, true)} />
         </div>}

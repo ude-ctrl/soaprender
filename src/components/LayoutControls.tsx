@@ -48,7 +48,7 @@ export function useImmersion(active: boolean, onChange: (active: boolean) => voi
   useEffect(() => {
     if (!active) return;
     const handleEscape = (event: KeyboardEvent) => {
-      if (event.key === 'Escape' && !event.defaultPrevented) toggle(false);
+      if (event.key === 'Escape' && !event.defaultPrevented && !document.querySelector('dialog[open]')) toggle(false);
     };
     window.addEventListener('keydown', handleEscape);
     return () => window.removeEventListener('keydown', handleEscape);

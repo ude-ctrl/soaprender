@@ -159,3 +159,31 @@
   .mobile-reader-settings summary { min-height: 44px; padding-block: 10px; color: var(--accent); }
   .mobile-reader-settings .type-control { max-width: 240px; }
 }
+
+/* DE-002: sumário, busca e navegação; preservar medida de leitura. */
+.skip-link { position: fixed; z-index: 30; top: 8px; left: 8px; padding: 12px; background: var(--surface); color: var(--text); transform: translateY(-150%); }
+.skip-link:focus { transform: none; }
+.reader-heading h1, .reader-copy .prose :is(h2,h3,h4)[id] { scroll-margin-top: 124px; }
+.is-immersive .reader-copy :is(h1,h2,h3,h4)[id] { scroll-margin-top: 76px; }
+.section-menu-panel { margin-bottom: 16px; }
+.section-menu-panel h3 { font: 680 1.18rem var(--serif); margin-bottom: 7px; }
+.section-menu { max-height: min(43dvh, 420px); overflow: auto; padding: 4px; }
+.section-menu ul { list-style: none; padding: 0; margin: 0; }
+.section-menu ul ul { padding-inline-start: 12px; }
+.section-menu button { width: 100%; justify-content: flex-start; border: 0; background: transparent; text-align: left; white-space: normal; overflow-wrap: anywhere; min-height: 44px; font-weight: 500; padding: 7px; }
+.section-menu button[aria-current="location"] { border-inline-start: 3px solid var(--accent); font-weight: 700; background: var(--accent-wash); }
+.section-menu-details { margin-bottom: 12px; border: 1px solid var(--line); border-radius: 8px; padding-inline: 8px; background: var(--surface); }
+.section-menu-details summary { min-height: 44px; padding-block: 10px; cursor: pointer; }
+.is-immersive .immerse-control { display: flex; align-items: center; }
+.section-menu-immersive { margin: 0; border: 0; }
+.section-menu-immersive .section-menu { position: absolute; right: 0; top: 100%; width: min(92vw, 380px); max-height: 65dvh; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+dialog.search-dialog { max-height: 85dvh; overflow: auto; }
+.search-dialog .search-results { list-style: none; padding: 0; }
+.search-dialog .search-results button { min-height: 44px; white-space: normal; overflow-wrap: anywhere; }
+.search-results button > span { min-width: 0; }
+.search-results svg { flex-shrink: 0; }
+.search-excerpt { display: block; color: var(--muted); font-size: .88rem; font-weight: 400; }
+.search-disabled-note { display: block; font-size: .75rem; color: var(--muted); max-width: 120px; line-height: 1.15; }
+@media (max-width: 640px) {
+  .search-disabled-note { position: absolute; top: 100%; right: 0; width: 132px; padding: 4px; background: var(--surface); border: 1px solid var(--line); z-index: 6; }
+}

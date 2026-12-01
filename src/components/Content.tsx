@@ -1,6 +1,8 @@
 import type { ReactNode } from 'react';
 import Markdown, { type Components } from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+import type { PluggableList } from 'unified';
+import { remarkSectionIds, theoryMarkdown } from '../content/sections';
 import { CircleAlert } from 'lucide-react';
 import { catalog } from '../content/catalog';
 import type { Unit } from '../content/schema';
@@ -13,8 +15,8 @@ export function safeUrl(url?: string) {
 const scrollableTable: Components['table'] = ({ node: _node, ...props }) =>
   <div className="table-scroll" role="region" aria-label="Tabela com rolagem horizontal" tabIndex={0}><table {...props} /></div>;
 
-export function Prose({ children, components }: { children: string; components?: Components }) {
-  return <div className="prose"><Markdown remarkPlugins={[remarkGfm]} components={{ table: scrollableTable, ...components }}>{children}</Markdown></div>;
+export function Prose({ children, components, plugins = [] }: { children: string; components?: Components; plugins?: PluggableList }) {
+  return <div className="prose"><Markdown remarkPlugins={[remarkGfm, ...plugins]} components={{ table: scrollableTable, ...components }}>{children}</Markdown></div>;
 }
 
 export function Editorial({ status }: { status: string }) {
@@ -29,10 +31,15 @@ export function Media({ url, caption }: { url?: string; caption?: string }) {
     {caption && <figcaption>{caption}</figcaption>}</figure> : null;
 }
 
-const theoryHeadings: Components = { h1: ({ node: _node, ...props }) => <h2 {...props} /> };
+const theoryHeadings: Components = {
+  h1: ({ node: _node, ...props }) => <h2 {...props} />,
+  h2: ({ node: _node, ...props }) => <h3 {...props} />,
+  h3: ({ node: _node, ...props }) => <h4 {...props} />,
+};
 
 function illustratedHeadings(illustrations: readonly (readonly [string, () => ReactNode])[]): Components {
   return {
+    ...theoryHeadings,
     h1: ({ node, children, ...props }) => <>
       <h2 {...props}>{children}</h2>
       {illustrations.map(([matching, Diagram]) =>
@@ -47,8 +54,8 @@ const annotated = new Map([
 ]);
 
 export function Theory({ unit }: { unit: Unit }) {
-  const markdown = unit.teoria_md.replace(/^---\r?\n(?=topico_id:)[\s\S]*?\r?\n---\r?\n/, '');
-  return <section className="theory-body"><Prose components={annotated.get(unit.topico_id) ?? theoryHeadings}>
+  const markdown = theoryMarkdown(unit.teoria_md);
+  return <section className="theory-body"><Prose plugins={[remarkSectionIds(unit.topico_id)]} components={annotated.get(unit.topico_id) ?? theoryHeadings}>
     {markdown}
   </Prose>
     <h2>Referências da unidade</h2>
