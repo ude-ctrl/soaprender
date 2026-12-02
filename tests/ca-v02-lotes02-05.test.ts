@@ -9,7 +9,7 @@ test('lotes 02–05: histórico, chaves, alternativas e backups', () => {
   expect(catalog.bundle.unidades).toHaveLength(45);
   expect(catalog.bundle.unidades.flatMap(u => u.questoes)).toHaveLength(628);
   expect(catalog.bundle.unidades.flatMap(u => u.flashcards)).toHaveLength(1027);
-  expect(Object.keys(snapshots)).toHaveLength(43);
+  expect(Object.keys(snapshots)).toHaveLength(92);
   for (const id of Object.keys(snapshots)) {
     const item = catalog.items.get(id)!;
     expect(item).toBeDefined();
