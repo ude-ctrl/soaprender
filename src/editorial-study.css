@@ -216,3 +216,10 @@ dialog.search-dialog { max-height: 85dvh; overflow: auto; }
   .is-immersive .reader-toolbar .immerse-control { flex: none; }
 }
 .is-immersive .reader-toolbar .immerse-control { max-width: calc(100vw - 24px); }
+
+@media (max-width: 1040px) {
+  .reader-toolbar .immerse-control { position: relative; }
+  .reader-toolbar .section-menu-details, .reader-toolbar .reader-adjustments { position: static; }
+  .reader-toolbar .section-menu-details .section-menu, .reader-toolbar .reader-adjustments > div { right: 0; }
+  .is-immersive .reader-toolbar .immerse-control { position: fixed; }
+}

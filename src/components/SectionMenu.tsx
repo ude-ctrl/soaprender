@@ -14,7 +14,9 @@ function hierarchy(sections: Section[]) {
 function readerOffset() {
   const bar = document.querySelector('.reader-toolbar');
   const top = document.querySelector('.topbar');
-  return Math.max(0, bar?.getBoundingClientRect().bottom ?? 0, top?.getBoundingClientRect().bottom ?? 0) + 12;
+  const control = document.querySelector('.is-immersive .reader-toolbar .immerse-control');
+  return Math.max(0, bar?.getBoundingClientRect().bottom ?? 0, top?.getBoundingClientRect().bottom ?? 0,
+    control?.getBoundingClientRect().bottom ?? 0) + 12;
 }
 export function jumpTo(id: string) {
   const target = document.getElementById(id);

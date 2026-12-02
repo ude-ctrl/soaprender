@@ -73,3 +73,51 @@ test('sumário móvel e imersivo sem duplicação; Escape fecha busca primeiro',
   await expect(page.locator('.is-immersive')).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
 });
+
+test('DE v0.2: sumário acompanha leitura e ajustes continuam acessíveis', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Buscar unidade ou assunto' }).click();
+  await page.getByRole('searchbox').fill('CE-GEO-02');
+  await expect(page.locator('.search-results li')).toHaveCount(1);
+  await page.locator('.search-results li button').click();
+  await page.getByRole('button', { name: 'Recolher menu lateral' }).click();
+  await page.locator('.reader-adjustments summary').click();
+  await page.locator('.reader-adjustments select').selectOption('large');
+  await expect(page.locator('.reader-copy')).toHaveClass(/type-large/);
+  await page.keyboard.press('Escape');
+  await expect(page.locator('.reader-adjustments')).not.toHaveAttribute('open', '');
+  await page.setViewportSize({ width: 390, height: 760 });
+  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight * .45));
+  const menu = page.locator('details.section-menu-inline');
+  await expect(menu.locator('summary')).toBeInViewport();
+  await menu.locator('summary').click();
+  await expect(menu.getByRole('navigation')).toBeVisible();
+  const popup = await menu.getByRole('navigation').boundingBox();
+  expect(popup!.x).toBeGreaterThanOrEqual(0);
+  expect(popup!.x + popup!.width).toBeLessThanOrEqual(391);
+  await menu.getByRole('button', { name: section.title, exact: true }).first().click();
+  const target = page.locator('[id="' + section.sectionId + '"]');
+  await expect(target).toBeFocused();
+  const top = await target.boundingBox(), toolbar = await page.locator('.reader-toolbar').boundingBox();
+  expect(top!.y).toBeGreaterThanOrEqual(toolbar!.y + toolbar!.height - 1);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+});
+
+test('DE v0.2: bordas essenciais têm contraste nos dois temas', async ({ page }) => {
+  await page.goto('/');
+  for (let i = 0; i < 2; i++) {
+    await page.getByRole('button', { name: 'Buscar unidade ou assunto' }).click();
+    const ratio = await page.getByRole('searchbox').evaluate(el => {
+      const color = (s: string) => s.match(/[\d.]+/g)!.slice(0,3).map(Number);
+      const lum = (s: string) => color(s).map(x => x / 255).map(x => x <= .04045 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4).reduce((sum,x,i) => sum + x * [.2126,.7152,.0722][i],0);
+      const style = getComputedStyle(el);
+      const border = lum(style.borderTopColor);
+      const background = lum(getComputedStyle(el.closest('dialog')!).backgroundColor);
+      return (Math.max(border,background)+.05)/(Math.min(border,background)+.05);
+    });
+    expect(ratio).toBeGreaterThanOrEqual(3);
+    await page.keyboard.press('Escape');
+    if (i === 0) await page.getByRole('button', { name: 'Usar aparência escura' }).click();
+  }
+});
