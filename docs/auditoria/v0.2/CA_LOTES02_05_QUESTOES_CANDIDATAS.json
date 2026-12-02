@@ -1,0 +1,184 @@
+{
+  "base": "02bf1788c7fecb7ad7d34ad6dac09ca33c52066a",
+  "status": "propostas_fora_catalogo",
+  "source": "CA v0.2 lotes 02–05, 02/12/2026; transcrição dos blocos de proposta",
+  "checks": "22 IDs sem colisão; cinco letras presentes em cada proposta; chaves transcritas e comparadas. Não é aprovação semântica/psicométrica final.",
+  "entries": [
+    {
+      "id": "CE-GEO-04-CA02-Q001",
+      "lote": 2,
+      "gabarito": "C",
+      "source": "1. **CE-GEO-04-CA02-Q001** — ordem mundial/conflitos e governança; dificuldade editorial intermediária. Enunciado: “Em uma votação hipotética sobre questão não procedimental no Conselho de Segurança, houve 11 votos favoráveis, três contrários de não permanentes e uma abstenção de membro permanente. Considerando o procedimento ordinário, qual é o resultado?” A “A proposta não pode ser aprovada porque qualquer voto contrário é veto.” B “A proposta não pode ser aprovada porque exige unanimidade.” C “A proposta pode ser aprovada, pois atingiu nove votos favoráveis e não houve voto negativo de permanente.” D “A proposta não pode ser aprovada porque abstenção de permanente equivale a voto negativo.” E “A proposta pode ser aprovada apenas após ser convertida em decisão procedimental.” Chave C. Justificativa “Onze votos superam o mínimo de nove e não há veto.” A “Veto está ligado a voto negativo de permanente em matéria não procedimental.” B “Não se exige unanimidade.” D “Abstenção não equivale a veto.” E “A regra já se aplica a decisões não procedimentais.” F02. Complemento de caso: propor em aula comparação entre controvérsia sobre direitos marítimos (PCA 2016) e reivindicação de soberania terrestre; resposta esperada: distinguir objeto jurídico, atores e escala; não equiparar laudo à solução de toda soberania. F07. Não classificar a questão de votação como prova de domínio dos conflitos.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-05-CA02-Q001",
+      "lote": 2,
+      "gabarito": "A",
+      "source": "2. **CE-GEO-05-CA02-Q001** — fatores locacionais e tipologia; intermediária. Enunciado: “Em uma indústria hipotética, cada tonelada de produto exige 3 toneladas de insumo. A distância entre origem e mercado é 120 km. Na opção X a fábrica fica na origem do insumo; na Y, no mercado. O transporte custa R$ 2 por tonelada-quilômetro nos dois trechos, sem outros custos. Qual comparação é válida?” A “X custa R$ 240 e Y R$ 720 por tonelada de produto; no modelo, X tem menor custo de transporte.” B “X custa R$ 720 e Y R$ 240, logo Y é preferível.” C “X e Y custam R$ 240, pois o custo depende apenas da distância.” D “X e Y custam R$ 720, pois o peso final é irrelevante.” E “X tem menor custo total real, independentemente de energia, trabalho e tributos.” Chave A. Justificativa “X: 1×120×2=240; Y: 3×120×2=720; diferença 480 no transporte. A decisão real exige outros fatores.” Distratores B “Inverte os pesos transportados.” C “Ignora massa.” D “Confunde massa do insumo com a do produto.” E “Extrapola o modelo simplificado.” Teoria §2, cálculo independente. Aplicação próxima em dados novos, não demonstra transferência distante. Recuperação breve adicional, não inserir novo cartão sem aprovação: “O que ocorre quando jidoka detecta anormalidade?” — “Interrompe-se o processo para não propagar defeitos.” F09.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-06-CA02-Q001",
+      "lote": 2,
+      "gabarito": "D",
+      "source": "3. **CE-GEO-06-CA02-Q001** — fluxo de turistas/consumo; intermediária. Enunciado: “Três residentes de uma cidade saem do ambiente habitual: Ana viaja a outra cidade para lazer por três dias, com duas noites; Bruno visita um museu em outra cidade e retorna no mesmo dia; Carla muda-se por dois anos para trabalhar em empresa do destino. Pela classificação estatística, são respectivamente” A “excursionista, turista, turista.” B “turista, turista, excursionista.” C “turista, migrante, visitante.” D “turista, excursionista, não visitante turístico neste deslocamento.” E “migrante, excursionista, turista.” Chave D. Justificativa “Ana pernoita; Bruno não; Carla muda residência por período superior ao limite e vai trabalhar no destino.” Distratores A “Inverte pernoite de Ana e Bruno.” B “Bruno não pernoita; Carla não realiza visita de turismo.” C “Bruno é visitante do dia, não migrante.” E “Ana não muda residência; Carla não é turista.” F11.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-06-CA02-Q002",
+      "lote": 2,
+      "gabarito": "C",
+      "source": "4. **CE-GEO-06-CA02-Q002** — energia; intermediária. Enunciado: “Em um sistema hipotético, foram gerados 200 TWh no país, dos quais 160 TWh renováveis. Importaram-se, líquidos, 20 TWh não renováveis. Sem outras diferenças contábeis, a participação renovável na geração e na oferta interna é, respectivamente,” A “72,7% e 80%.” B “80% e 80%.” C “80% e aproximadamente 72,7%.” D “88,9% e 72,7%.” E “72,7% e 72,7%.” Chave C. Justificativa “160/200=80%; oferta=220 TWh, renovável permanece 160; 160/220≈72,7%.” Distratores A “Inverte os denominadores.” B “Ignora importações não renováveis.” D “Usa denominador incorreto na geração.” E “Usa oferta para os dois cálculos.” F12, dados hipotéticos. Pode apresentar tabela de geração/importação como estímulo sem dar a resposta; não usar gráfico com percentuais já escritos antes da tentativa. Aceite: cálculo, unidade e denominadores conferidos.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-07-CA2-Q001",
+      "lote": 3,
+      "gabarito": "B",
+      "source": "### T1 — CE-GEO-07-CA2-Q001 (Histórico, relações de produção e sistemas agrícolas; intermediária)\n\nUma região cultivava 120 ha e colhia 480 t. Cinco anos depois, a área passou a 150 ha e a produção, a 675 t. A associação local afirma que o crescimento da colheita decorreu somente da expansão da área. Os dados permitem concluir que:\n\nA. a produtividade permaneceu em 4 t/ha, e a expansão explica integralmente a colheita.\nB. a produtividade subiu a 4,5 t/ha, e a expansão da área ocorreu simultaneamente.\nC. a produtividade caiu a 3,2 t/ha, apesar da ampliação da colheita.\nD. a área cresceu 40,6%, e o rendimento permaneceu constante.\nE. o rendimento cresceu 25%, enquanto a área aumentou 12,5%.\n\n**Gabarito B.** 480/120=4; 675/150=4,5 t/ha (+12,5%); área +25%; produção +40,625%. Há aumento de área e rendimento, sem demonstrar causa tecnológica específica. Distratores: A ignora o novo rendimento; C divide grandezas de períodos incompatíveis; D confunde crescimento de produção com área; E troca percentuais de área e rendimento. Fonte: aritmética e conceitos seção 2.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-08-CA2-Q001",
+      "lote": 3,
+      "gabarito": "D",
+      "source": "### T2 — CE-GEO-08-CA2-Q001 (Formação, dinâmicas, características e transformações das cidades; intermediária)\n\nEm município hipotético, as populações urbana/rural passam de 72/48 mil para 78/62 mil em duas datas. Uma nova ligação viária permite mais deslocamentos diários para o município vizinho, sem continuidade das manchas edificadas. A interpretação adequada combina:\n\nA. aumento de 6 pontos percentuais na proporção urbana e conurbação.\nB. redução absoluta da população urbana e integração funcional.\nC. aumento absoluto urbano, urbanização demográfica e conurbação.\nD. aumento absoluto urbano, redução da proporção urbana e integração funcional sem conurbação demonstrada.\nE. redução da proporção urbana e extinção dos limites municipais.\n\n**Gabarito D.** 72/120=60%; 78/140≈55,7%; urbano aumenta 6 mil; fluxos não provam continuidade. A confunde número absoluto e pontos percentuais e presume conurbação; B inverte crescimento absoluto; C proporção caiu e continuidade não existe; E fluxos não extinguem limites. Fonte: conceitos seções 1 e 5, S4–S5 como referências metodológicas, dados hipotéticos.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-09-CA2-Q001",
+      "lote": 3,
+      "gabarito": "A",
+      "source": "### T3 — CE-GEO-09-CA2-Q001 (Dinâmica, crescimento, distribuição, estrutura e teorias demográficas; intermediária)\n\nDois municípios têm estrutura etária expressa como percentuais da população total:\n\n| Faixa | A | B |\n|---|---:|---:|\n| 0–14 | 24 | 18 |\n| 15–64 | 60 | 64 |\n| 65+ | 16 | 18 |\n\nNa convenção 0–14 e 65+ dependentes potenciais, a comparação indica:\n\nA. A tem razão de dependência de cerca de 66,7 e B de 56,3 por 100 pessoas de 15–64; B possui maior peso relativo de idosos.\nB. A tem razão 40 e B 36 por 100 pessoas de 15–64, pois o denominador é a população total.\nC. B possui razão de dependência maior por ter participação de idosos maior.\nD. A e B têm a mesma razão porque as três faixas somam 100%.\nE. B tem emprego garantido para 64% da população.\n\n**Gabarito A.** A=40/60×100≈66,7; B=36/64×100≈56,3; 18%>16%. B usa denominador errado; C ignora jovens e denominador; D soma 100% não iguala razões; E faixa etária não é condição de emprego. Fonte: conceito e aritmética, seção 5. Proposta adicional ao DE: pirâmides reais ou hipotéticas por sexo/faixas mais finas, com eixo e legenda, para testar leitura especificamente gráfica; não afirmar que T3 é uma pirâmide.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-10-CA2-Q001",
+      "lote": 3,
+      "gabarito": "C",
+      "source": "### T4 — CE-GEO-10-CA2-Q001 (Hidrografia, águas continentais e oceânicas; intermediária)\n\nBacias A e B de mesma área e no mesmo período, sem transferências externas adicionais, receberam 180 mm de chuva. A evapotranspirou 60 mm e teve escoamento acumulado de 70 mm; B evapotranspirou 55 mm e escoou 105 mm. O balanço permite afirmar que:\n\nA. A perdeu 50 mm e B perdeu 20 mm de armazenamento.\nB. A acumulou 110 mm e B 75 mm, descontando apenas o escoamento.\nC. A acumulou 50 mm e B 20 mm; B apresentou maior escoamento, mas não se pode atribuir a causa a uma variável sem dados adicionais.\nD. B acumulou 50 mm e A 20 mm, porque maior escoamento indica maior armazenamento.\nE. ambas acumularam 180 mm, pois receberam a mesma chuva.\n\n**Gabarito C.** A=180−60−70=50; B=180−55−105=20. A inverte sinais; B omite ET; D troca valores e confunde fluxo/estoque; E ignora saídas. Fonte: balanço simplificado seção 8.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-10-CA2-Q002",
+      "lote": 3,
+      "gabarito": "D",
+      "source": "### T5 — CE-GEO-10-CA2-Q002 (Hidrografia, águas continentais e oceânicas; intermediária)\n\nUma bacia registra conflitos por captação e deterioração da qualidade da água. A gestão pretende controlar o direito de captar e definir objetivos de qualidade compatíveis com usos preponderantes. Nos termos da Lei 9.433/1997, os instrumentos diretamente correspondentes são, respectivamente:\n\nA. cobrança e sistema de informações.\nB. enquadramento e outorga.\nC. plano de recursos hídricos e cobrança.\nD. outorga e enquadramento.\nE. sistema de informações e plano de recursos hídricos.\n\n**Gabarito D.** Outorga regula direito de uso; enquadramento estabelece classe/objetivos de qualidade. A cobrança incentiva uso racional e informação apoia decisões; B inverte; C instrumentos não correspondem diretamente aos dois objetivos; E planejamento/informação não substituem outorga/enquadramento. S13–14, art. 5. Não implica que toda captação exige outorga; hipóteses legais de dispensa existem.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-10-CA2-Q003",
+      "lote": 3,
+      "gabarito": "B",
+      "source": "### T6 — CE-GEO-10-CA2-Q003 (Clima, vegetação, relevo, geologia e solos; intermediária)\n\nDados climatológicos mensais hipotéticos de uma estação (temperatura média em °C, precipitação em mm):\n\n| Mês | Jan | Fev | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| T | 27 | 27 | 26 | 25 | 23 | 21 | 20 | 22 | 24 | 26 | 27 | 28 |\n| P | 220 | 210 | 180 | 100 | 55 | 25 | 15 | 20 | 45 | 95 | 150 | 190 |\n\nA leitura dos dados, sem impor classificação não fornecida, indica:\n\nA. amplitude térmica de 7 °C, com maiores chuvas no trimestre junho–agosto.\nB. amplitude térmica de 8 °C e concentração de chuvas entre o fim e o início do ano, com mínimo em julho.\nC. amplitude de 8 °C e distribuição uniforme de precipitação.\nD. amplitude de 28 °C e máximo pluviométrico em agosto.\nE. amplitude de 20 °C e ausência de estação menos chuvosa.\n\n**Gabarito B.** 28−20=8 °C; dezembro/janeiro/fevereiro são chuvosos; julho=15 mm é o mínimo. A erra amplitude e período; C ignora sazonalidade; D confunde máxima média com amplitude e inverte mês; E confunde mínima média com amplitude. Dados autorais hipotéticos; não rotular como normal INMET. S10 sustenta interpretação metodológica. DE pode usar barras de precipitação e linha de temperatura com eixos explícitos.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-10-CA2-Q004",
+      "lote": 3,
+      "gabarito": "E",
+      "source": "### T7 — CE-GEO-10-CA2-Q004 (Recursos naturais e aproveitamento econômico; intermediária)\n\nEm área de produção pesqueira, ventos persistentes favorecem afastamento de águas superficiais da costa; águas subsuperficiais alcançam a superfície. A maior disponibilidade de nutrientes pode sustentar cadeias alimentares marinhas. O mecanismo e a interpretação socioeconômica adequados são:\n\nA. maré meteorológica, cuja ocorrência garante pesca sustentável.\nB. subsidência atmosférica, que determina diretamente a renda dos pescadores.\nC. erosão costeira, que substitui a produção biológica por sedimentos.\nD. circulação fluvial, que explica a produtividade sem relação com o oceano.\nE. ressurgência, que pode favorecer produtividade biológica, sem garantir captura sustentável ou renda local.\n\n**Gabarito E.** Ressurgência traz águas profundas/subsuperficiais frequentemente ricas em nutrientes; manejo, esforço pesqueiro, acesso a mercados e instituições condicionam resultados. A confunde mecanismos e garante indevidamente sustentabilidade; B é processo atmosférico e não determina renda; C confunde nutrientes e erosão; D não explica o fluxo descrito. Fonte: seção 6, conceito oceanográfico; verificar referência institucional oceanográfica específica antes de atribuir bibliografia detalhada.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-11-CA2-Q001",
+      "lote": 4,
+      "gabarito": "C",
+      "source": "### T1 — CE-GEO-11-CA2-Q001 | Relevo, domínios morfoclimáticos, climatologia, hidrografia e pedologia\n\nEm fevereiro, uma imagem meteorológica hipotética mostra uma faixa persistente de nebulosidade do sul da Amazônia até o Sudeste e o Atlântico Sul. Outra faixa de nuvens acompanha a convergência dos alísios sobre o Atlântico tropical. O reconhecimento dos sistemas, respectivamente, fundamenta-se em\n\nA. ZCIT e ZCAS, pois a primeira é predominantemente diagonal NW–SE e a segunda quase zonal.\nB. ASAS e ZCIT, pois a alta subtropical é a faixa de chuva persistente.\nC. ZCAS e ZCIT, pois o primeiro sistema forma banda NW–SE e o segundo acompanha a convergência tropical.\nD. ZCAS e frente polar, pois toda convergência dos alísios corresponde a frente fria.\nE. ZCIT e ASAS, pois a alta subtropical caracteriza a convergência de alísios.\n\n**Gabarito C.** Justificativa: localização, orientação e mecanismos descritos distinguem a ZCAS da ZCIT. A inverte sistemas; B confunde anticiclone subtropical com banda de precipitação; D confunde convergência tropical e frente; E troca a faixa tropical por alta subtropical. Trata-se de situação hipotética; não é imagem observada. Fonte conceitual: teoria §2 e referência INMET herdada.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-11-CA2-Q002",
+      "lote": 4,
+      "gabarito": "A",
+      "source": "### T2 — CE-GEO-11-CA2-Q002 | Recursos naturais, aproveitamento econômico e questões ambientais\n\nDurante uma estiagem, uma bacia brasileira apresenta insuficiência de água para suprir todos os usos planejados. Um comitê discute o conflito entre abastecimento humano, dessedentação animal, irrigação e geração elétrica. Com base na Lei 9.433/1997 consolidada, a solução deve reconhecer que\n\nA. consumo humano e dessedentação animal têm prioridade na escassez, sem dispensar gestão participativa dos demais usos.\nB. a geração elétrica passou a ter prioridade absoluta devido à Lei 15.269/2025.\nC. o comitê torna-se proprietário dos corpos d’água e pode aliená-los.\nD. o enquadramento transfere ao usuário o domínio da água captada.\nE. o princípio dos usos múltiplos impede qualquer prioridade mesmo em escassez.\n\n**Gabarito A.** Justificativa: art. 1º III/IV/VI mantém prioridade e usos múltiplos; alterações de 2025 não revogaram esse fundamento. B confunde objetivo/diretriz com prioridade; C gestão não é domínio; D enquadramento diz respeito à qualidade/usos, não propriedade; E desconsidera regra de escassez. Fonte S1.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-12-CA2-Q001",
+      "lote": 4,
+      "gabarito": "D",
+      "source": "### T3 — CE-GEO-12-CA2-Q001 | Geografia do espaço industrial brasileiro\n\nDados hipotéticos de produção industrial em unidades comparáveis:\n\n| Recorte | Ano A | Ano B |\n|---|---:|---:|\n| Região tradicional | 90 | 108 |\n| Restante do país | 60 | 102 |\n| Brasil | 150 | 210 |\n\nA leitura mais adequada é:\n\nA. A produção tradicional caiu 20%, indicando fechamento de plantas.\nB. A participação tradicional subiu de 60% para 72%.\nC. A perda de participação prova queda do valor real agregado e desindustrialização estrutural.\nD. A produção tradicional aumentou 20%, mas sua participação caiu de 60% para aproximadamente 51,4%.\nE. O restante do país cresceu 20%, preservando a distribuição inicial.\n\n**Gabarito D.** Justificativa: (108−90)/90=20%; 90/150=60%; 108/210≈51,4%, queda de 8,6 pontos percentuais; restante cresceu 70%. A inverte variação; B erra denominador; C extrapola um indicador e dois momentos; E confunde ritmos. Dados hipotéticos, não estatísticas industriais reais.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-13-CA2-Q001",
+      "lote": 4,
+      "gabarito": "B",
+      "source": "### T4 — CE-GEO-13-CA2-Q001 | Geografia da população brasileira\n\nDuas localidades hipotéticas têm as seguintes estruturas etárias:\n\n| Localidade | 0–14 | 15–64 | 65+ |\n|---|---:|---:|---:|\n| A | 18% | 62% | 20% |\n| B | 28% | 62% | 10% |\n\nConsiderando razão de dependência demográfica total igual à soma de jovens e idosos dividida pela faixa 15–64, multiplicada por 100, conclui-se que\n\nA. A tem dependência total menor porque possui menos jovens.\nB. Ambas têm razão total próxima de 61,3, mas A possui maior dependência de idosos.\nC. B possui dependência total maior porque tem mais jovens.\nD. A tem 62 dependentes efetivos por 100 trabalhadores empregados.\nE. Ambas têm estrutura etária idêntica porque a faixa 15–64 coincide.\n\n**Gabarito B.** Justificativa: (18+20)/62=(28+10)/62=38/62≈0,613; dependência idosa A 20/62, B 10/62. A e C ignoram a outra faixa; D confunde convenção etária com emprego; E ignora composição interna. Tabela hipotética. Avalia leitura de duas distribuições, sem afirmar diagnóstico demográfico real.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-14-CA2-Q001",
+      "lote": 4,
+      "gabarito": "E",
+      "source": "### T5 — CE-GEO-14-CA2-Q001 | Localização, população e economia do Maranhão\n\nUma hipótese de estudo sobre um corredor de exportação no Maranhão compara duas situações fictícias: volume movimentado cresce 30%; emprego formal local aumenta 3%; fornecedores externos mantêm a maior parcela dos contratos. Qual conclusão é sustentada pelos dados?\n\nA. O crescimento portuário demonstrou distribuição proporcional de renda entre todas as comunidades.\nB. O número de empregos locais diminuiu porque cresceu menos que a movimentação.\nC. A expansão eliminou a dependência de fornecedores externos.\nD. A participação local no valor adicionado pode ser calculada exatamente pela diferença de 27 pontos percentuais.\nE. A circulação e o emprego cresceram em ritmos diferentes; avaliar o desenvolvimento exige dados adicionais sobre renda, encadeamentos e efeitos territoriais.\n\n**Gabarito E.** A confunde volume com renda; B confunde crescimento menor com queda; C contradiz a informação de contratos; D subtrai indicadores de denominadores diferentes para inferir valor adicionado. E é conclusão proporcional. Dados fictícios; nenhuma atribuição a EMAP ou município real. A fonte S13 fundamenta apenas contexto da infraestrutura.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-15-CA2-Q001",
+      "lote": 4,
+      "gabarito": "C",
+      "source": "### T6 — CE-GEO-15-CA2-Q001 | Didática, alfabetização cartográfica, raciocínio geográfico e práticas pedagógicas\n\nUma turma consegue localizar escolas no mapa do bairro, mas não explica por que algumas áreas têm menor acesso a elas. Qual intervenção trabalha mais diretamente o raciocínio de ordem/arranjo espacial, sem abandonar localização e distribuição?\n\nA. Repetir a localização de cada escola por coordenadas até que todos memorizem os pontos.\nB. Delimitar a extensão total do bairro, sem investigar os processos de acesso.\nC. Comparar distribuição das escolas, transportes, barreiras físicas e decisões de uso do solo; solicitar uma explicação baseada nessas relações.\nD. Comparar apenas os contornos de bairros para classificar suas formas geométricas.\nE. Aumentar o número de símbolos do mapa sem discutir o significado das diferenças observadas.\n\n**Gabarito C.** Justificativa: ordem analisa estruturação social do espaço; distribuição e conexão dão suporte, mas foco é explicar o arranjo e suas consequências. A trabalha localização; B extensão isolada; D semelhança formal não explica acesso; E complexidade gráfica não é compreensão. Fonte S14.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-15-CA2-Q002",
+      "lote": 4,
+      "gabarito": "A",
+      "source": "### T7 — CE-GEO-15-CA2-Q002 | Articulação com atribuições docentes (PPP, planejamento e avaliação — Anexo I)\n\nEm uma aula, estudantes respondem corretamente a uma questão de escala idêntica ao exemplo resolvido, mas erram quando os valores e o contexto mudam. A ação pedagógica coerente com avaliação formativa e recuperação é\n\nA. identificar os procedimentos equivocados, oferecer prática guiada com feedback e aplicar depois um problema novo de escala.\nB. concluir domínio a partir do primeiro acerto e avançar sem investigar a segunda tarefa.\nC. repetir somente o exemplo inicial e usar o próximo acerto como prova de aplicação autônoma.\nD. atribuir nota final com base na primeira tarefa, sem retomar dificuldades.\nE. retirar escala do currículo para evitar novos erros, independentemente dos objetivos.\n\n**Gabarito A.** Justificativa: evidência de reconhecimento não basta para aplicação; diagnóstico do erro, feedback e nova oportunidade orientam recuperação (LDB art.13/24; proposta de prática guiada e recuperação, não texto literal da lei). B ignora a evidência; C confunde repetição e transferência; D usa resultado sem intervenção; E elimina objetivo em vez de apoiar aprendizagem. Fonte S15.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-01-CA05-Q001",
+      "lote": 5,
+      "gabarito": "C",
+      "source": "### A — CE-GEO-01-CA05-Q001 — conceitos estruturantes — intermediária\nUm município possui bairros que recorrem a dois hospitais diferentes. Para planejar a oferta de serviços, uma equipe delimita áreas conforme os fluxos de atendimento, mesmo que elas cruzem divisas administrativas. Qual categoria orienta diretamente essa delimitação?\nA) Lugar, porque o vínculo afetivo define as áreas de atendimento.\nB) Paisagem, porque os equipamentos visíveis delimitam as áreas de influência.\nC) Região funcional, porque os fluxos e relações com centros organizam o recorte.\nD) Território, porque toda delimitação por fluxos equivale à soberania estatal.\nE) Espaço absoluto, porque a distância em linha reta basta para delimitar a influência.\nGabarito C. O objetivo é delimitar um recorte segundo relações funcionais. A: não se investigam afetos; B: aparência física não define fluxos; D: território pode envolver poder, mas não há equivalência automática com soberania; E: distância geométrica não basta para determinar acesso.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-01-CA05-Q002",
+      "lote": 5,
+      "gabarito": "A",
+      "source": "### B — CE-GEO-01-CA05-Q002 — conceitos estruturantes — intermediária\nUma equipe compara fotografias de uma rua tiradas em 1970 e no presente. Identifica calçamento antigo, edifícios substituídos e mudanças na vegetação. Na primeira etapa, o objetivo é reconhecer formas percebidas e marcas de diferentes tempos, antes de explicar os usos sociais atuais. Qual categoria é focalizada nessa etapa?\nA) Paisagem.\nB) Território.\nC) Região funcional.\nD) Lugar.\nE) Rede urbana.\nGabarito A. Paisagem é a dimensão de formas e marcas percebidas; a investigação posterior pode articular espaço e outras categorias. B: não é prioritariamente investigação do controle; C: não delimita área funcional; D: não é investigação da experiência vivida; E: não analisa conexões entre centros. Não afirmar que só a paisagem estuda as formas.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-02-CA05-Q001",
+      "lote": 5,
+      "gabarito": "D",
+      "source": "### C — CE-GEO-02-CA05-Q001 — semiologia-tematica — intermediária\nDados hipotéticos do mesmo ano: município X, 36 casos notificados de uma doença e 12.000 residentes; Y, 90 casos e 60.000 residentes; Z, 45 casos e 15.000 residentes. Para comparar a incidência de casos notificados por 1.000 habitantes, qual alternativa fornece taxas e método de representação adequados?\nA) X=3, Y=1,5 e Z=3; Y recebe classe mais alta por ter mais casos.\nB) X=0,3, Y=0,15 e Z=0,3; usar símbolos proporcionais aos totais como taxas por mil.\nC) X=36, Y=90, Z=45; preencher municípios por total de casos e chamar de incidência.\nD) X=3, Y=1,5 e Z=3; coroplético com mesma classe para X e Z, legenda por mil habitantes.\nE) X=3, Y=6 e Z=3; usar classes ordenadas sem informar unidade.\nGabarito D. Taxas: 36/12000×1000=3; 90/60000×1000=1,5; 45/15000×1000=3. A: Y tem mais casos mas taxa menor. B: valores por 100, não por mil. C: totais não normalizados. E: Y incorreto e legenda insuficiente. Pressupõe notificações comparáveis e população como denominador aproximado; não mede risco individual exato. Não é dado real.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    },
+    {
+      "id": "CE-GEO-02-CA05-Q002",
+      "lote": 5,
+      "gabarito": "B",
+      "source": "### D — CE-GEO-02-CA05-Q002 — linguagem-cartografica — intermediária\nGrade local hipotética, quadrículas de 1 km; norte para cima, leste à direita. P = (1,3), Q = (4,1); rio retilíneo no eixo E=3. Um caminho ortogonal permitido acompanha o eixo E de P até E=4, depois desce até Q. Qual combinação descreve a direção relativa de Q, a distância do caminho e a distância perpendicular de P ao rio?\nA) Nordeste; 5 km; 2 km.\nB) Sudeste; 5 km; 2 km.\nC) Sudeste; 3,6 km; 2 km.\nD) Sudoeste; 5 km; 1 km.\nE) Sudeste; 5 km; 3 km.\nGabarito B. Deslocamento +3 km leste, −2 km norte: sudeste; caminho ortogonal 3+2=5 km; rio em E=3 e P em E=1: 2 km. A: norte/sul invertido. C: sqrt(13)≈3,6 km é distância em linha reta, não percurso. D: leste/oeste e distância ao rio incorretos. E: distância até o eixo do rio é 2 km. EI/DE: produzir grade SVG inédita de 0–5 km nos dois eixos, P e Q nas posições indicadas, rio E=3, percurso em traço diferente, escala gráfica de 1 km, orientação N e legenda; não inserir resposta no desenho ou em título/descrição. A alternativa textual já fornece os dados de modo acessível. Validar que a grade e o texto coincidam; não usar mapa resolvido Horizonte.",
+      "status": "aguarda_validacao_final_CA",
+      "alternativasVerificadas": "ABCDE"
+    }
+  ]
+}

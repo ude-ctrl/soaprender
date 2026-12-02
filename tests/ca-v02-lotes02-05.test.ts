@@ -29,3 +29,12 @@ test('lotes 02–05: histórico, chaves, alternativas e backups', () => {
   }
   expect(revisionFor('CG-GHM-04-Q001')).toBe('ca-002-lote01');
 });
+
+test('PNRH: preserva compensação a municípios e distingue veto ao art. 24', () => {
+  for (const id of ['CE-GEO-10','CE-GEO-11']) {
+    const text = catalog.units.get(id)!.teoria_md;
+    expect(text).toMatch(/compensação a municípios/i);
+    expect(text).toMatch(/art\. 24 (?:foi |tenha sido )?vetado/i);
+    expect(text).not.toMatch(/inciso V vetado/i);
+  }
+});
