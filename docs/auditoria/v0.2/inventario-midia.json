@@ -1,0 +1,246 @@
+{
+  "questionsWithMedia": 0,
+  "cardsWithMedia": 0,
+  "theory": [
+    {
+      "unit": "CE-GEO-01",
+      "kind": "informativa-teoria",
+      "alt": "Cinco categorias geográficas aplicadas a uma mesma praça; esquema conceitual.",
+      "url": "./media/geografia-fundamentos/categorias.svg"
+    },
+    {
+      "unit": "CE-GEO-02",
+      "kind": "informativa-teoria",
+      "alt": "Mapa hipotético de Horizonte: escola a sudoeste do posto, rio no eixo E=2 km, parque no noroeste. Grade e barra de 1 km.",
+      "url": "./media/cartografia/horizonte.svg"
+    },
+    {
+      "unit": "CE-GEO-02",
+      "kind": "informativa-teoria",
+      "alt": "Rosa dos ventos e azimute de 135 graus, sudeste.",
+      "url": "./media/cartografia/azimute.svg"
+    },
+    {
+      "unit": "CE-GEO-02",
+      "kind": "informativa-teoria",
+      "alt": "Grade angular esquemática: ponto P em 20° S e 40° O; Equador e meridiano zero destacados.",
+      "url": "./media/cartografia/coordenadas.svg"
+    },
+    {
+      "unit": "CE-GEO-02",
+      "kind": "informativa-teoria",
+      "alt": "Dois solstícios com eixos terrestres paralelos inclinados: hemisfério norte voltado para o Sol em junho e hemisfério sul voltado para o Sol em dezembro.",
+      "url": "./media/cartografia/estacoes.svg"
+    },
+    {
+      "unit": "CE-GEO-02",
+      "kind": "informativa-teoria",
+      "alt": "Dois segmentos iguais representam 100 m em 1:10.000 e 10 km em 1:1.000.000.",
+      "url": "./media/cartografia/escalas.svg"
+    },
+    {
+      "unit": "CE-GEO-02",
+      "kind": "informativa-teoria",
+      "alt": "B tem mais habitantes; A tem maior densidade.",
+      "url": "./media/cartografia/tematica.svg"
+    },
+    {
+      "unit": "CE-GEO-02",
+      "kind": "informativa-teoria",
+      "alt": "Triângulo com 200 m horizontais e 40 m de desnível: declividade de 20 por cento.",
+      "url": "./media/cartografia/declividade.svg"
+    },
+    {
+      "unit": "CE-GEO-03",
+      "kind": "informativa-teoria",
+      "alt": "Crosta, manto, núcleo externo líquido e núcleo interno sólido; esquema composicional sem escala.",
+      "url": "./media/geografia-fisica/terra.svg"
+    },
+    {
+      "unit": "CE-GEO-03",
+      "kind": "informativa-teoria",
+      "alt": "Movimentos divergente, convergente e transformante; setas indicam deslocamento relativo.",
+      "url": "./media/geografia-fisica/placas.svg"
+    },
+    {
+      "unit": "CE-GEO-04",
+      "kind": "informativa-teoria",
+      "alt": "Escada de integração: livre comércio, união aduaneira, mercado comum e integração econômica e monetária.",
+      "url": "./media/geografia-humana/integracao.svg"
+    },
+    {
+      "unit": "CE-GEO-05",
+      "kind": "informativa-teoria",
+      "alt": "Comparação de organização da produção: fluxo em linha de montagem e rede flexível de fornecedores.",
+      "url": "./media/geografia-humana/producao.svg"
+    },
+    {
+      "unit": "CE-GEO-06",
+      "kind": "informativa-teoria",
+      "alt": "Comparação da geração elétrica brasileira em 2025: 86,6% renováveis e 13,4% não renováveis, por diferença do dado de não renováveis da EPE.",
+      "url": "./media/geografia-humana/energia.svg"
+    },
+    {
+      "unit": "CE-GEO-07",
+      "kind": "informativa-teoria",
+      "alt": "Cadeia agroindustrial: insumos, produção, processamento e distribuição; crédito, informação e logística conectam as etapas.",
+      "url": "./media/geografia-humana/agroindustria.svg"
+    },
+    {
+      "unit": "CE-GEO-08",
+      "kind": "informativa-teoria",
+      "alt": "Exemplo hipotético: população urbana cresce de 40 para 45 mil, mas a proporção cai de 40% para 37,5%.",
+      "url": "./media/geografia-humana/urbanizacao.svg"
+    },
+    {
+      "unit": "CE-GEO-08",
+      "kind": "informativa-teoria",
+      "alt": "Esquema hipotético: duas manchas construídas contíguas em municípios diferentes; uma terceira cidade ligada por fluxos, mas sem continuidade física.",
+      "url": "./media/geografia-humana/conurbacao.svg"
+    },
+    {
+      "unit": "CE-GEO-09",
+      "kind": "informativa-teoria",
+      "alt": "Modelo esquemático de quatro fases da transição: mortalidade cai antes da natalidade; o intervalo entre curvas representa crescimento natural.",
+      "url": "./media/geografia-humana/transicao.svg"
+    },
+    {
+      "unit": "CE-GEO-10",
+      "kind": "informativa-teoria",
+      "alt": "Horizontes hipotéticos O, A, E, B, C e rocha R; nem todos ocorrem em todos os solos.",
+      "url": "./media/geografia-fisica/solo.svg"
+    },
+    {
+      "unit": "CE-GEO-10",
+      "kind": "informativa-teoria",
+      "alt": "Precipitação 100 mm menos evapotranspiração 40 mm e escoamento 45 mm resulta em aumento de armazenamento de 15 mm.",
+      "url": "./media/geografia-fisica/balanco.svg"
+    },
+    {
+      "unit": "CE-GEO-11",
+      "kind": "informativa-teoria",
+      "alt": "Comparação conceitual entre bioma, domínio morfoclimático e cobertura da terra.",
+      "url": "./media/geografia-fisica/recortes.svg"
+    },
+    {
+      "unit": "CE-GEO-12",
+      "kind": "informativa-teoria",
+      "alt": "Esquema conceitual: o território brasileiro pode ser regionalizado por limites estaduais, formação histórico-econômica ou densidade técnico-informacional.",
+      "url": "./media/geografia-brasil/regionalizacoes.svg"
+    },
+    {
+      "unit": "CE-GEO-13",
+      "kind": "informativa-teoria",
+      "alt": "Comparação das participações da agricultura familiar no Censo Agropecuário 2017: cerca de 77% dos estabelecimentos, 23% da área e 67% das pessoas ocupadas.",
+      "url": "./media/geografia-brasil/agricultura-familiar.svg"
+    },
+    {
+      "unit": "CE-GEO-14",
+      "kind": "informativa-teoria",
+      "alt": "Esquema sem escala: topos de chapadas, vertentes, drenagem e terras baixas ilustram relações entre relevo, água e ocupação; não é perfil cartográfico real.",
+      "url": "./media/geografia-maranhao/relevo-agua.svg"
+    },
+    {
+      "unit": "CE-GEO-14",
+      "kind": "informativa-teoria",
+      "alt": "Esquema logístico sem escala, com a conexão indireta FNS–EFC em Açailândia e conexão direta EFC/FTL com Itaqui.",
+      "url": "./media/geografia-maranhao/logistica.svg"
+    },
+    {
+      "unit": "CE-GEO-15",
+      "kind": "informativa-teoria",
+      "alt": "Esquema didático de observação, representação em planta e leitura de símbolos.",
+      "url": "./media/geografia-fundamentos/cartografia-escolar.svg"
+    },
+    {
+      "unit": "CG-GHM-01",
+      "kind": "informativa-teoria",
+      "alt": "Esquema das escalas: Nordeste, Maranhão, cinco regiões intermediárias e 22 imediatas; município é recorte administrativo distinto.",
+      "url": "./media/geografia-maranhao/escalas.svg"
+    },
+    {
+      "unit": "CG-GHM-02",
+      "kind": "informativa-teoria",
+      "alt": "Relação esquemática entre chapadas, vertentes, cursos de água e terras baixas; não é perfil real do Maranhão.",
+      "url": "./media/geografia-maranhao/relevo-agua.svg"
+    },
+    {
+      "unit": "CG-GHM-03",
+      "kind": "informativa-teoria",
+      "alt": "Esquema das conexões diretas EFC e FTL e da ligação indireta da Norte-Sul via Açailândia ao Itaqui.",
+      "url": "./media/geografia-maranhao/logistica.svg"
+    },
+    {
+      "unit": "CG-GHM-04",
+      "kind": "informativa-teoria",
+      "alt": "Quadro conceitual: Ramsar reconhece áreas úmidas; UNESCO reconhece patrimônio mundial; SNUC define categorias nacionais.",
+      "url": "./media/geografia-maranhao/reconhecimentos.svg"
+    },
+    {
+      "unit": "CG-GHM-05",
+      "kind": "informativa-teoria",
+      "alt": "Linha do tempo colonial, da França Equinocial ao comércio pombalino.",
+      "url": "./media/historia-maranhao/colonial.svg"
+    },
+    {
+      "unit": "CG-GHM-06",
+      "kind": "informativa-teoria",
+      "alt": "Comparação didática entre Independência, Regência e Primeira República.",
+      "url": "./media/historia-maranhao/periodos.svg"
+    },
+    {
+      "unit": "CG-GHM-08",
+      "kind": "informativa-teoria",
+      "alt": "Três formas de reconhecimento patrimonial, com exemplos maranhenses.",
+      "url": "./media/historia-maranhao/patrimonios.svg"
+    },
+    {
+      "unit": "CG-INF-02",
+      "kind": "informativa-teoria",
+      "alt": "Referências e cópia uma coluna à direita e uma linha abaixo.",
+      "url": "./media/informatica/referencias.svg"
+    },
+    {
+      "unit": "CG-INF-04",
+      "kind": "informativa-teoria",
+      "alt": "Cadeias de restauração incremental e diferencial.",
+      "url": "./media/informatica/backup.svg"
+    },
+    {
+      "unit": "CG-RLM-01",
+      "kind": "informativa-teoria",
+      "alt": "Tabela-resumo da condicional e da negação.",
+      "url": "./media/raciocinio-logico/condicional.svg"
+    },
+    {
+      "unit": "CG-RLM-02",
+      "kind": "informativa-teoria",
+      "alt": "Deslocamento líquido em um plano cartesiano.",
+      "url": "./media/raciocinio-logico/deslocamento.svg"
+    },
+    {
+      "unit": "CG-RLM-03",
+      "kind": "informativa-teoria",
+      "alt": "Frações do total e do restante, em cinco partes.",
+      "url": "./media/raciocinio-logico/fracoes.svg"
+    },
+    {
+      "unit": "CG-RLM-04",
+      "kind": "informativa-teoria",
+      "alt": "Comparação de fatores de aumento e desconto.",
+      "url": "./media/raciocinio-logico/percentuais.svg"
+    },
+    {
+      "unit": "CG-RLM-05",
+      "kind": "informativa-teoria",
+      "alt": "Histograma didático com classes de mesma largura.",
+      "url": "./media/raciocinio-logico/histograma.svg"
+    }
+  ],
+  "inlineDiagrams": [
+    "CE-GEO-01 SpaceDiagram",
+    "CE-GEO-02 ScaleDiagram",
+    "CE-GEO-02 GisDiagram"
+  ],
+  "limitations": "Classificação estrutural, não equivalência científica/assistiva."
+}

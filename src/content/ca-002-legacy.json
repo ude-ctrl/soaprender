@@ -1,0 +1,250 @@
+{
+  "CE-GEO-03-Q004": {
+    "questao_id": "CE-GEO-03-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Em regiões de clima tropical quente e úmido, como grande parte do território brasileiro e do noroeste maranhense, a alteração das rochas e a formação de solos profundos (como Latossolos) são conduzidas predominantemente pelo",
+    "alternativas": {
+      "A": "intemperismo físico por crioclastia (congelamento de água nas fissuras).",
+      "B": "intemperismo puramente eólico, típico de climas hiperáridos.",
+      "C": "intemperismo químico, favorecido pela abundância de água e temperaturas elevadas que aceleram a decomposição dos minerais.",
+      "D": "metamorfismo regional de alta pressão na superfície do solo.",
+      "E": "tectonismo orogenético de subducção continental."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Água e temperatura favorecem hidrólise, oxidação e dissolução; a profundidade e classe de solo também dependem de outros fatores.",
+    "analise_distratores": {
+      "A": "Crioclastia ocorre em climas frios/de alta montanha.",
+      "B": "Ação eólica predomina em áreas áridas/semiáridas ou costeiras arenosas, não na formação de Latossolos profundos úmidos.",
+      "D": "Metamorfismo ocorre em profundidade na crosta, não na superfície pedológica.",
+      "E": "Orogênese é agente endógeno construtor, não decomposição superficial de rochas."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Geomorfologia geral"
+  },
+  "CE-GEO-03-Q005": {
+    "questao_id": "CE-GEO-03-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Relacionando estruturas geológicas e potencial econômico mineral, é correto afirmar que",
+    "alternativas": {
+      "A": "os escudos cristalinos pré-cambrianos concentram as principais reservas de combustíveis fósseis (petróleo e carvão mineral).",
+      "B": "as rochas magmáticas intrusivas são formadas pela compactação de sedimentos marinhos ricos em fósseis.",
+      "C": "os dobramentos modernos brasileiros são os principais produtores de minério de ferro da Serra dos Carajás.",
+      "D": "Bacias sedimentares podem abrigar combustíveis fósseis e aquíferos, enquanto muitos depósitos metálicos associam-se a terrenos cristalinos antigos.",
+      "E": "a epirogênese corresponde a choques horizontais bruscos que originam grandes cadeias de montanhas jovens."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "Essas associações são frequentes, mas não exclusivas: minérios podem ocorrer em ambientes sedimentares e água subterrânea também em rochas fraturadas.",
+    "analise_distratores": {
+      "A": "Inverte exatamente a associação econômica.",
+      "B": "Descreve rochas sedimentares, não magmáticas intrusivas.",
+      "C": "Carajás está em escudo cristalino pré-cambriano; o Brasil não possui dobramentos modernos.",
+      "E": "Epirogênese é um termo tradicional para movimentos verticais regionais; não corresponde à colisão de placas."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Composição e estrutura interna da Terra"
+  },
+  "CE-GEO-14-Q004": {
+    "questao_id": "CE-GEO-14-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Na Baixada Maranhense, campos naturais com cheias sazonais sustentam pesca e outros usos comunitários. Entre os conflitos socioambientais documentados na região, encontra-se",
+    "alternativas": {
+      "A": "à instalação de usinas nucleares e estações de esqui.",
+      "B": "o cercamento de campos alagáveis e disputas de acesso aos recursos, em contextos que incluem criação extensiva de búfalos.",
+      "C": "à extração de petróleo em águas ultraprofundas do centro da Baixada.",
+      "D": "à desertificação hiperárida por ausência absoluta de chuvas.",
+      "E": "à urbanização vertical de arranha-céus em toda a extensão dos lagos."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "O estudo de caso de Camaputiua (Cajari) documenta conflitos vinculados a cercamentos. Os efeitos da pecuária dependem do manejo e do local; não se generaliza o caso.",
+    "analise_distratores": {
+      "A": "Não corresponde aos usos em disputa no caso.",
+      "C": "Não é o conflito descrito.",
+      "D": "A área apresenta campos inundáveis.",
+      "E": "Não caracteriza o uso predominante nos campos estudados."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Questões ambientais do Maranhão"
+  },
+  "CE-GEO-14-EXP-Q004": {
+    "questao_id": "CE-GEO-14-EXP-Q004",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão inédita de treino no padrão FCC; não oficial FCC",
+    "enunciado": "A Mata dos Cocais, presente em paisagens de transição maranhenses, deve ser compreendida como",
+    "alternativas": {
+      "A": "formação vegetal associada a palmeiras, não um bioma adicional na classificação oficial do IBGE.",
+      "B": "bioma oficial independente da Amazônia e do Cerrado.",
+      "C": "formação exclusivamente marinha.",
+      "D": "unidade político-administrativa do Maranhão.",
+      "E": "sinônimo de toda a Caatinga."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Mata dos Cocais descreve formações e paisagens; o IBGE reconhece seis biomas continentais.",
+    "analise_distratores": {
+      "B": "Não é um sétimo bioma.",
+      "C": "Não é ecossistema marinho.",
+      "D": "Não tem esse caráter jurídico.",
+      "E": "Não se identifica com todo o bioma Caatinga."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Aspectos naturais: relevo, paisagens, tempo/clima, vegetação e hidrografia"
+  },
+  "CG-GHM-02-Q003": {
+    "questao_id": "CG-GHM-02-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "O Maranhão é reconhecido como um estado de transição ecológica no Brasil. A formação vegetal de ecótono situada entre a Floresta Amazônica, o Cerrado e a Caatinga, caracterizada pela expressiva ocorrência de palmeiras como o babaçu e a carnaúba, corresponde",
+    "alternativas": {
+      "A": "à Mata de Araucárias.",
+      "B": "aos Campos Sulinos (Pampas).",
+      "C": "à Floresta Ombrófila Mista.",
+      "D": "à Mata dos Cocais.",
+      "E": "à Caatinga Hiperxerófila exclusiva."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "A Mata dos Cocais é a formação vegetal de transição (ecótono) típica do Meio-Norte (Maranhão e Piauí), marcada por babaçu (mais a oeste/úmido) e carnaúba (mais a leste/seco).",
+    "analise_distratores": {
+      "A": "Típica da Região Sul do Brasil.",
+      "B": "Bioma do Rio Grande do Sul.",
+      "C": "Denominação técnica da Mata de Araucárias.",
+      "E": "Não descreve a faixa de transição de palmeiras do Maranhão."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Biomas e domínios de transição (Amazônia, Cerrado, Mata dos Cocais)"
+  },
+  "CG-GHM-02-FC005": {
+    "card_id": "CG-GHM-02-FC005",
+    "frente": "Quais biomas e faixa de transição compõem a vegetação do Maranhão?",
+    "verso": "Amazônia, Cerrado e pequena porção de Caatinga; Cocais é formação de transição, não bioma oficial.",
+    "tipo": "conceito",
+    "tags": [
+      "biomas",
+      "mata-dos-cocais"
+    ]
+  },
+  "CG-GHM-04-Q001": {
+    "questao_id": "CG-GHM-04-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "O Censo Demográfico 2022 (IBGE) realizou pela primeira vez o recenseamento específico da população quilombola no Brasil. Com base nesses resultados oficiais, sobre o Estado do Maranhão é correto afirmar que",
+    "alternativas": {
+      "A": "possui a maior proporção de população quilombola entre todas as unidades da federação (3,97%) e o segundo maior contingente absoluto do país, atrás apenas da Bahia.",
+      "B": "apresenta população quilombola inferior à média nacional de 0,65%, concentrada apenas em São Luís.",
+      "C": "ocupa o primeiro lugar absoluto no Brasil, superando a Bahia em mais de 200 mil pessoas.",
+      "D": "tem mais de 95% de sua população quilombola residindo em territórios já oficialmente titulados e delimitados.",
+      "E": "não possui municípios com mais de 20% de população autodeclarada quilombola."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Segundo o IBGE (Censo 2022), o Maranhão tem 269.168 quilombolas (3,97% da população estadual — 1º lugar proporcional no Brasil) e o 2º maior contingente absoluto (atrás da Bahia, com 397.059).",
+    "analise_distratores": {
+      "B": "O percentual estadual (3,97%) é mais de seis vezes superior à média nacional (0,65%).",
+      "C": "Inverte 1º lugar proporcional com 1º lugar absoluto.",
+      "D": "A grande maioria (240.026 de 269.168) ainda reside fora de territórios oficialmente delimitados.",
+      "E": "Alcântara (MA) possui 84,6% de população quilombola, maior proporção do Brasil."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Povos indígenas, comunidades quilombolas e populações tradicionais"
+  },
+  "CG-GHM-04-FC001": {
+    "card_id": "CG-GHM-04-FC001",
+    "frente": "Qual a posição do Maranhão no ranking nacional de população quilombola (Censo 2022)?",
+    "verso": "1º lugar PROPORCIONAL (3,97% do estado) e 2º lugar ABSOLUTO (269.168 pessoas, atrás apenas da Bahia).",
+    "tipo": "legislacao_dado",
+    "tags": [
+      "quilombolas",
+      "ibge"
+    ]
+  },
+  "CG-GHM-04-EXP-FC009": {
+    "card_id": "CG-GHM-04-EXP-FC009",
+    "frente": "Quantos quilombolas residiam fora de territórios oficialmente delimitados, na segunda apuração?",
+    "verso": "240.026 pessoas no Maranhão.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-04"
+    ]
+  },
+  "CG-GHM-07-Q004": {
+    "questao_id": "CG-GHM-07-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Instalado na década de 1980 em posição geográfica estratégica próxima à Linha do Equador, o Centro de Lançamento de Alcântara (CLA) relaciona-se historicamente a uma questão territorial sensível no Maranhão contemporâneo, referente",
+    "alternativas": {
+      "A": "ao represamento do Rio Parnaíba para construção de usina nuclear.",
+      "B": "à extração de carvão mineral no subsolo da Ilha do Maranhão.",
+      "C": "aos conflitos fundiários, reassentamentos e lutas pelo reconhecimento territorial das comunidades quilombolas locais.",
+      "D": "à substituição da língua portuguesa pelo francês no município.",
+      "E": "ao isolamento total de Alcântara em relação ao Golfão Maranhense."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "A implantação e os projetos de expansão do CLA envolveram desapropriações e reassentamentos de dezenas de comunidades quilombolas em Alcântara (município com maior proporção quilombola do Brasil).",
+    "analise_distratores": {
+      "A": "Não há usina nuclear no Rio Parnaíba.",
+      "B": "Inexistente.",
+      "D": "Absurdo histórico.",
+      "E": "Alcântara integra o Golfão Maranhense e a RGI de São Luís."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Maranhão contemporâneo e processo de redemocratização"
+  },
+  "CG-POR-03-Q002": {
+    "questao_id": "CG-POR-03-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A palavra 'planalto' (tão presente nos estudos de Geomorfologia) e a palavra 'anoitecer' são formadas, respectivamente, pelos processos de",
+    "alternativas": {
+      "A": "composição por justaposição e derivação regressiva.",
+      "B": "composição por aglutinação e derivação parassintética.",
+      "C": "derivação sufixal e composição por aglutinação.",
+      "D": "derivação imprópria e composição por justaposição.",
+      "E": "hibridismo e derivação prefixal apenas."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "'Plan-alto' vem de 'plano + alto' com perda fonética (aglutinação); 'a-noit-ecer' exige prefixo e sufixo simultâneos (não existe 'anoite' nem 'noitecer' → parassintética).",
+    "analise_distratores": {
+      "A": "Em planalto há perda do 'o' de plano.",
+      "C": "Inverte.",
+      "D": "Planalto funde dois elementos; anoitecer envolve afixos, não justaposição.",
+      "E": "Anoitecer envolve prefixo e sufixo, não apenas prefixo."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Elementos estruturais e processos de formação de palavras"
+  },
+  "CG-POR-07-Q002": {
+    "questao_id": "CG-POR-07-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Assinale a alternativa em que a pontuação está INTEGRALMENTE correta de acordo com a norma-padrão.",
+    "alternativas": {
+      "A": "Os candidatos inscritos no concurso da SEDUC-MA, realizarão a prova em abril de 2027.",
+      "B": "Na manhã da reunião, os candidatos realizaram a atividade proposta.",
+      "C": "A Fundação Carlos Chagas, banca organizadora do certame divulgou o cronograma oficial.",
+      "D": "Embora o prazo seja longo é recomendável, iniciar o treinamento discursivo imediatamente.",
+      "E": "O edital exige, que o candidato alcance média igual ou superior a seis."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Em B, o adjunto adverbial longo antecipado ('Na manhã de 4 de abril de 2027') está corretamente isolado por vírgula, sem separar sujeito e verbo nem verbo e complemento.",
+    "analise_distratores": {
+      "A": "Vírgula proibida separando o sujeito ('Os candidatos...') do verbo ('realizarão').",
+      "C": "Faltou a segunda vírgula para fechar o aposto explicativo (', banca organizadora do certame,').",
+      "D": "Falta separar a concessiva anteposta; a vírgula separa indevidamente a construção é recomendável de iniciar.",
+      "E": "Vírgula proibida entre o verbo ('exige') e seu objeto direto oracional ('que o candidato...')."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Pontuação"
+  },
+  "CE-GEO-03-LEG-GF-tectonica-FC19": {
+    "card_id": "CE-GEO-03-LEG-GF-tectonica-FC19",
+    "frente": "Magnitude x intensidade?",
+    "verso": "Magnitude = tamanho/energia; intensidade = efeitos observados localmente.",
+    "tipo": "conceito",
+    "tags": [
+      "geografia-fisica",
+      "tectonica"
+    ],
+    "status": "em_auditoria"
+  }
+}

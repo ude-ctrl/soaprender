@@ -1,6 +1,9 @@
 import { ArrowLeft, ArrowUpRight, Eye, FileText, Layers3, ListChecks, RotateCcw, Target, Type } from 'lucide-react';
 import { createPortal } from 'react-dom';
-import { useLayoutEffect, useState, type ReactNode } from 'react';
+import { useLayoutEffect, useRef, useState, type ReactNode } from 'react';
+import { getStudyIndex } from '../content/studyIndex';
+import { unitStart } from '../content/sections';
+import { SectionMenu, jumpTo } from './SectionMenu';
 import type { Item } from '../content/catalog';
 import type { Unit } from '../content/schema';
 import { useStudy } from '../store/study';
@@ -11,9 +14,10 @@ import { Confirm } from './Settings';
 const textSizes = ['compact', 'standard', 'large'] as const;
 const labels = ['Menor', 'Padrão', 'Maior'];
 
-export function UnitPage({ unit, score, settingsHost, onBack, onPractice, immersive, onImmersion }: {
+export function UnitPage({ unit, score, settingsHost, onBack, onPractice, immersive, onImmersion, intent }: {
   unit: Unit; score: number; settingsHost: HTMLDivElement | null; onBack: () => void; onPractice: (kind: Item['kind']) => void;
   immersive: boolean; onImmersion: (active: boolean) => void;
+  intent?: { unitId: string; sectionId?: string; nonce: number } | null;
 }) {
   const [tab, setTab] = useState<'theory' | 'summary'>('theory');
   const [recallRevealed, setRecallRevealed] = useState(false);
@@ -25,6 +29,17 @@ export function UnitPage({ unit, score, settingsHost, onBack, onPractice, immers
   const { area, button } = useImmersion(immersive, onImmersion);
   const keyConcept = unit.sintese_fcc.conceitos_nucleares[0];
   const recall = unit.flashcards[0];
+  const sections = getStudyIndex().sections.get(unit.topico_id) ?? [];
+  const consumed = useRef<number | undefined>(undefined);
+  const [notice, setNotice] = useState('');
+  useLayoutEffect(() => {
+    if (!intent || intent.unitId !== unit.topico_id || consumed.current === intent.nonce) return;
+    if (tab !== 'theory') { setTab('theory'); return; }
+    consumed.current = intent.nonce;
+    const target = intent.sectionId ?? unitStart(unit.topico_id);
+    if (!jumpTo(target)) { jumpTo(unitStart(unit.topico_id)); setNotice('Seção indisponível. Início da unidade aberto.'); }
+    else setNotice('');
+  }, [intent, tab, unit.topico_id]);
 
   useLayoutEffect(() => {
     const query = window.matchMedia('(max-width: 1040px)');
@@ -42,6 +57,7 @@ export function UnitPage({ unit, score, settingsHost, onBack, onPractice, immers
   }
 
   const tools = <>
+    {tab === 'theory' && !compact && !immersive && showRight && <SectionMenu sections={sections} variant="side" />}
     <div className="reader-links">
       <button onClick={() => onPractice('card')}><Layers3 size={17} /> Flashcards <ArrowUpRight size={14} /></button>
       <button onClick={() => onPractice('question')}><ListChecks size={17} /> Questões <ArrowUpRight size={14} /></button>
@@ -63,13 +79,15 @@ export function UnitPage({ unit, score, settingsHost, onBack, onPractice, immers
     </section>}
   </>;
 
-  const settings = <>
+  const textSetting = <>
     <label className="type-control"><span><Type size={16} /> Tamanho do texto</span>
       <select value={size} onChange={event => {
         const selected = textSizes.find(value => value === event.target.value);
         if (selected) setSize(selected);
       }}>{textSizes.map((value, index) => <option key={value} value={value}>{labels[index]}</option>)}</select>
     </label>
+  </>;
+  const settings = <>{textSetting}
     <button className="danger reader-reset" onClick={() => setReset(true)}><RotateCcw size={16} /> Reset desta unidade</button>
   </>;
 
@@ -80,28 +98,25 @@ export function UnitPage({ unit, score, settingsHost, onBack, onPractice, immers
         <button aria-pressed={tab === 'theory'} onClick={() => switchTab('theory')}>Teoria</button>
         <button aria-pressed={tab === 'summary'} onClick={() => switchTab('summary')}>Síntese</button>
       </div>
-      <div className="immerse-control">{button}</div>
+      <div className="immerse-control">{tab === 'theory' && (immersive || compact || !showRight) && <SectionMenu sections={sections} variant={immersive ? 'immersive' : 'inline'} />}{(immersive || !settingsHost || compact) && <details className="reader-adjustments" onKeyDown={event => { if (event.key === 'Escape' && event.currentTarget.open) { event.preventDefault(); event.stopPropagation(); event.currentTarget.open = false; event.currentTarget.querySelector('summary')?.focus(); } }}><summary>Ajustes de leitura</summary><div>{immersive ? textSetting : settings}</div></details>}{button}</div>
     </div>
-    {settingsHost && createPortal(<section className="reader-settings" aria-label="Ajustes de leitura">
+    {settingsHost && !compact && !immersive && createPortal(<section className="reader-settings" aria-label="Ajustes de leitura">
       <h2>Ajustes de leitura</h2>
       {settings}
     </section>, settingsHost)}
-    <details className="mobile-reader-settings">
-      <summary>Ajustes de leitura</summary>
-      {settings}
-    </details>
     <div className={`reader-layout ${showRight ? 'with-tools' : ''}`}>
       <ReaderPanel title="Ferramentas" open={showRight} className="reader-tools" onToggle={() =>
         compact ? setMobileRight(!mobileRight) : setRight(!right)}>{tools}</ReaderPanel>
       <article className={`reader-copy type-${size}`}>
         <header className="page-heading reader-heading">
           <p className="eyebrow">{unit.topico_id} <span>·</span> {unit.tempo_leitura_min} min de leitura</p>
-          <h1>{unit.titulo}</h1>
+          <h1 id={unitStart(unit.topico_id)} tabIndex={-1}>{unit.titulo}</h1>
           <Editorial status={unit.status} />
           <p className="muted reader-domain">{score}% de domínio estimado</p>
           <details className="reader-subtopics"><summary>Subtópicos do edital</summary><ul className="reference-list">
             {unit.edital_subtopicos.map(topic => <li key={topic}>{topic}</li>)}</ul></details>
         </header>
+        {notice && <p role="status" className="muted">{notice}</p>}
         <div>{tab === 'theory' ? <Theory unit={unit} /> : <Summary unit={unit} />}</div>
       </article>
     </div>
