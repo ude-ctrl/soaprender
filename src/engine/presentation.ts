@@ -1,15 +1,22 @@
 import { letters, type Letter } from '../content/schema';
 import type { Item } from '../content/catalog';
 import legacy from '../content/ca-002-legacy.json';
+import nextLegacy from '../content/ca-v02-lotes02-05-legacy.json';
 
 export const editorialRevision = 'ca-002-lote01';
 const originals = legacy as Record<string, unknown>;
+const nextOriginals = nextLegacy as Record<string, unknown>;
+export const nextEditorialRevision = 'ca-v02-lotes02-05-p1';
 export function revisionFor(id: string) {
-  return Object.hasOwn(originals, id) ? editorialRevision : undefined;
+  if (Object.hasOwn(originals, id)) return editorialRevision;
+  if (Object.hasOwn(nextOriginals, id)) return nextEditorialRevision;
+  return undefined;
 }
 export function historicalItem(item: Item, revision?: string): Item {
-  if (!revisionFor(item.id) || revision === editorialRevision) return item;
-  return { ...item, data: originals[item.id] } as Item;
+  const current = revisionFor(item.id);
+  if (!current || revision === current) return item;
+  const data = current === editorialRevision ? originals[item.id] : nextOriginals[item.id];
+  return { ...item, data } as Item;
 }
 
 // Stable Fisher-Yates: the existing persisted UUID + item index is the seed.
