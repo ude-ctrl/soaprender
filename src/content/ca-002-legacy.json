@@ -235,5 +235,16 @@
     },
     "dificuldade": "intermediaria",
     "subtopico": "Pontuação"
+  },
+  "CE-GEO-03-LEG-GF-tectonica-FC19": {
+    "card_id": "CE-GEO-03-LEG-GF-tectonica-FC19",
+    "frente": "Magnitude x intensidade?",
+    "verso": "Magnitude = tamanho/energia; intensidade = efeitos observados localmente.",
+    "tipo": "conceito",
+    "tags": [
+      "geografia-fisica",
+      "tectonica"
+    ],
+    "status": "em_auditoria"
   }
 }

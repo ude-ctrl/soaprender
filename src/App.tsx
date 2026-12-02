@@ -174,6 +174,7 @@ export default function App() {
         </div>
       </header>
       <main id="main-content" tabIndex={-1} className={reading ? 'site-main reader-main' : session ? 'site-main practice-main' : 'site-main'}>
+        {session && <p className="search-session-note muted">Saia da sessão para buscar conteúdo.</p>}
         {(error || checkpoints.error) && <p className="storage-error" role="alert">{error || checkpoints.error}</p>}
         {page === 'unit' && unit && <div hidden={Boolean(session)}><UnitPage key={unitId} unit={unit}
           score={mastery(unit, reviews)} settingsHost={reading && !collapsed ? settingsHost : null} onBack={() => go('map')} onPractice={practiceUnit}

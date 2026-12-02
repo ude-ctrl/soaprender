@@ -11,11 +11,16 @@ function hierarchy(sections: Section[]) {
   }
   return roots;
 }
+function readerOffset() {
+  const bar = document.querySelector('.reader-toolbar');
+  const top = document.querySelector('.topbar');
+  return Math.max(0, bar?.getBoundingClientRect().bottom ?? 0, top?.getBoundingClientRect().bottom ?? 0) + 12;
+}
 export function jumpTo(id: string) {
   const target = document.getElementById(id);
   if (!target) return false;
   target.focus({ preventScroll: true });
-  target.scrollIntoView({ block: 'start', behavior: 'instant' });
+  window.scrollTo({ top: Math.max(0, window.scrollY + target.getBoundingClientRect().top - readerOffset()), behavior: 'instant' });
   return true;
 }
 
@@ -28,8 +33,11 @@ export function SectionMenu({ sections, variant }: { sections: Section[]; varian
     function update() {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
-        const offset = variant === 'immersive' ? 76 : 130;
-        let active = headings[0]?.sectionId ?? '';
+        const offset = readerOffset() + 2;
+        let active = '';
+        if (window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 3) {
+          setCurrent(headings.at(-1)?.sectionId ?? ''); return;
+        }
         for (const section of headings) {
           const el = document.getElementById(section.sectionId);
           if (el && el.getBoundingClientRect().top <= offset) active = section.sectionId;
@@ -37,8 +45,11 @@ export function SectionMenu({ sections, variant }: { sections: Section[]; varian
         setCurrent(active);
       });
     }
+    const observer = new ResizeObserver(update);
+    const toolbar = document.querySelector('.reader-toolbar');
+    if (toolbar) observer.observe(toolbar);
     update(); window.addEventListener('scroll', update, { passive: true }); window.addEventListener('resize', update);
-    return () => { cancelAnimationFrame(frame); window.removeEventListener('scroll', update); window.removeEventListener('resize', update); };
+    return () => { observer.disconnect(); cancelAnimationFrame(frame); window.removeEventListener('scroll', update); window.removeEventListener('resize', update); };
   }, [sections, variant]);
   function list(branches: Branch[]) {
     return <ul>{branches.map(({ section, children }) => <li key={section.sectionId}>
@@ -52,5 +63,7 @@ export function SectionMenu({ sections, variant }: { sections: Section[]; varian
   if (!headings.length) return null;
   const navigation = <nav aria-label="Nesta unidade" className="section-menu">{list(hierarchy(headings))}</nav>;
   return variant === 'side' ? <section className="section-menu-panel"><h3>Nesta unidade</h3>{navigation}</section> :
-    <details ref={details} className={'section-menu-details section-menu-' + variant}><summary>Nesta unidade</summary>{navigation}</details>;
+    <details ref={details} className={'section-menu-details section-menu-' + variant} onKeyDown={event => {
+      if (event.key === 'Escape' && details.current?.open) { event.preventDefault(); event.stopPropagation(); details.current.open = false; details.current.querySelector('summary')?.focus(); }
+    }}><summary>Nesta unidade</summary>{navigation}</details>;
 }

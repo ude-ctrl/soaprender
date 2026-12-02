@@ -79,13 +79,15 @@ export function UnitPage({ unit, score, settingsHost, onBack, onPractice, immers
     </section>}
   </>;
 
-  const settings = <>
+  const textSetting = <>
     <label className="type-control"><span><Type size={16} /> Tamanho do texto</span>
       <select value={size} onChange={event => {
         const selected = textSizes.find(value => value === event.target.value);
         if (selected) setSize(selected);
       }}>{textSizes.map((value, index) => <option key={value} value={value}>{labels[index]}</option>)}</select>
     </label>
+  </>;
+  const settings = <>{textSetting}
     <button className="danger reader-reset" onClick={() => setReset(true)}><RotateCcw size={16} /> Reset desta unidade</button>
   </>;
 
@@ -96,16 +98,12 @@ export function UnitPage({ unit, score, settingsHost, onBack, onPractice, immers
         <button aria-pressed={tab === 'theory'} onClick={() => switchTab('theory')}>Teoria</button>
         <button aria-pressed={tab === 'summary'} onClick={() => switchTab('summary')}>Síntese</button>
       </div>
-      <div className="immerse-control">{immersive && tab === 'theory' && <SectionMenu sections={sections} variant="immersive" />}{button}</div>
+      <div className="immerse-control">{tab === 'theory' && (immersive || compact || !showRight) && <SectionMenu sections={sections} variant={immersive ? 'immersive' : 'inline'} />}{(immersive || !settingsHost || compact) && <details className="reader-adjustments" onKeyDown={event => { if (event.key === 'Escape' && event.currentTarget.open) { event.preventDefault(); event.stopPropagation(); event.currentTarget.open = false; event.currentTarget.querySelector('summary')?.focus(); } }}><summary>Ajustes de leitura</summary><div>{immersive ? textSetting : settings}</div></details>}{button}</div>
     </div>
-    {settingsHost && createPortal(<section className="reader-settings" aria-label="Ajustes de leitura">
+    {settingsHost && !compact && !immersive && createPortal(<section className="reader-settings" aria-label="Ajustes de leitura">
       <h2>Ajustes de leitura</h2>
       {settings}
     </section>, settingsHost)}
-    <details className="mobile-reader-settings">
-      <summary>Ajustes de leitura</summary>
-      {settings}
-    </details>
     <div className={`reader-layout ${showRight ? 'with-tools' : ''}`}>
       <ReaderPanel title="Ferramentas" open={showRight} className="reader-tools" onToggle={() =>
         compact ? setMobileRight(!mobileRight) : setRight(!right)}>{tools}</ReaderPanel>
@@ -119,7 +117,6 @@ export function UnitPage({ unit, score, settingsHost, onBack, onPractice, immers
             {unit.edital_subtopicos.map(topic => <li key={topic}>{topic}</li>)}</ul></details>
         </header>
         {notice && <p role="status" className="muted">{notice}</p>}
-        {tab === 'theory' && !immersive && (compact || !showRight) && <SectionMenu sections={sections} variant="inline" />}
         <div>{tab === 'theory' ? <Theory unit={unit} /> : <Summary unit={unit} />}</div>
       </article>
     </div>

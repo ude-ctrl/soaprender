@@ -31,3 +31,13 @@ test('mais de vinte resultados e ausência de conteúdo avaliativo no índice', 
   expect(search(index, 'corpo único')).toHaveLength(25);
   expect(search(index, 'segredoavaliativo')).toEqual([]);
 });
+
+test('contexto não multiplica seções e código exato retorna somente unidade', () => {
+  const many = { ...fixture, teoria_md: Array.from({ length: 25 }, (_, i) => '# Seção ' + i + '\ncorpo comum').join('\n') + '\n# Geodésia\ntermo exclusivo' };
+  const idx = buildIndex([many]);
+  expect(search(idx, 'CE-TEST-01')).toHaveLength(1);
+  expect(search(idx, 'cartografia')).toHaveLength(1);
+  expect(search(idx, 'cartografia geodésia').map(x => x.section?.title)).toEqual(['Geodésia']);
+  expect(search(idx, 'CE-TEST-01 geodésia').map(x => x.section?.title)).toEqual(['Geodésia']);
+  expect(search(idx, 'corpo comum')).toHaveLength(25);
+});

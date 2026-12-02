@@ -2,7 +2,7 @@ import { ArrowUpRight, Search, X } from 'lucide-react';
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { getStudyIndex } from '../content/studyIndex';
-import { normalize, search, snippet } from '../content/sections';
+import { localQuery, normalize, search, snippet } from '../content/sections';
 import { IconButton } from './LayoutControls';
 
 export function UnitSearch({ onSelect, disabled }: { onSelect: (unitId: string, sectionId?: string) => void; disabled: boolean }) {
@@ -11,7 +11,7 @@ export function UnitSearch({ onSelect, disabled }: { onSelect: (unitId: string, 
   const field = useRef<HTMLInputElement>(null);
   const priorFocus = useRef<HTMLElement | null>(null);
   const selected = useRef(false);
-  const title = useId(), help = useId();
+  const title = useId();
   const [query, setQuery] = useState('');
   const [limit, setLimit] = useState(20);
   const [opened, setOpened] = useState(false);
@@ -41,12 +41,11 @@ export function UnitSearch({ onSelect, disabled }: { onSelect: (unitId: string, 
 
   return <div className="unit-search">
     <button ref={trigger} className="search-trigger" disabled={disabled} onClick={open} aria-label="Buscar unidade ou assunto"
-      aria-keyshortcuts="Control+K Meta+K" aria-describedby={disabled ? help : undefined}
+      aria-keyshortcuts="Control+K Meta+K"
       title={disabled ? 'Saia da sessão para buscar conteúdo' : undefined}>
       <Search size={18} /><span>Buscar unidade ou assunto</span>
     </button>
     {!disabled && <kbd className="search-shortcut" aria-hidden="true">Ctrl K</kbd>}
-    {disabled && <span id={help} className="search-disabled-note">Saia da sessão para buscar conteúdo</span>}
     {createPortal(<dialog ref={dialog} className="panel search-dialog" aria-labelledby={title} onClose={() => {
       setOpened(false);
       if (!selected.current) {
@@ -62,8 +61,9 @@ export function UnitSearch({ onSelect, disabled }: { onSelect: (unitId: string, 
       {index?.limited && <p className="muted">Parte do índice de texto indisponível. A busca por metadados continua disponível.</p>}
       <p className="muted" role="status">{!hasQuery ? 'Digite um título, código ou assunto.' : matches.length ?
         matches.length + (matches.length === 1 ? ' resultado' : ' resultados') : 'Nenhum resultado. Tente outro termo ou código da unidade.'}</p>
-      <ul className="search-results">{matches.slice(0, limit).map(({ unit, section }) => {
-        const excerpt = snippet(section?.plainText ?? '', query) || snippet(unit.edital_subtopicos.join(' · '), query);
+      <ul className="search-results">{matches.slice(0, limit).map(entry => {
+        const { unit, section } = entry;
+        const excerpt = section ? snippet(section.plainText, localQuery(entry, query)) : snippet(unit.edital_subtopicos.join(' · '), query);
         return <li key={unit.topico_id + ':' + (section?.sectionId ?? 'unit')}>
           <button onClick={() => { selected.current = true; dialog.current?.close(); onSelect(unit.topico_id, section?.sectionId); }}>
             <span>{unit.titulo}<small>{unit.topico_id}{section?.title ? ' · ' + section.title : ''}</small>

@@ -78,22 +78,46 @@ export function buildIndex(units: Iterable<Source>): SearchIndex {
   });
   return { entries, limited, sections };
 }
+const connectors = new Set(['a','o','as','os','de','da','do','das','dos','e','em','na','no','nas','nos','para','por','com','um','uma']);
+const words = (value: string) => value.split(' ').filter(Boolean);
+const contains = (value: string, terms: string[]) => terms.every(term => value.includes(term));
+
+export function localQuery(entry: Entry, query: string) {
+  const phrase = normalize(query);
+  const context = [entry.id, normalize(entry.unit.titulo), entry.topics].join(' ');
+  const rest = (' ' + phrase + ' ').replace(' ' + entry.id + ' ', ' ').trim();
+  const significant = words(rest).filter(term => !connectors.has(term));
+  const unique = significant.filter(term => !context.includes(term));
+  return (unique.length ? unique : significant).join(' ');
+}
+
 export function search(index: SearchIndex, query: string) {
-  const phrase = normalize(query), terms = phrase.split(' ').filter(Boolean);
+  const phrase = normalize(query), terms = words(phrase);
   if (!terms.length) return [];
-  const every = (value: string) => terms.every(term => value.includes(term));
-  const score = (entry: Entry) => {
-    if (!entry.section && phrase === entry.id) return 0;
-    const titles = [normalize(entry.unit.titulo), normalize(entry.section?.title ?? '')];
-    if (titles.some(title => title.includes(phrase))) return 1;
-    if (every(entry.title)) return 2;
-    if (every(entry.topics)) return 3;
-    return 4;
-  };
-  return index.entries.filter(entry => every(entry.haystack)).map(entry => ({ entry, score: score(entry) }))
-    .sort((a, b) => a.score - b.score || a.entry.unitOrder - b.entry.unitOrder ||
-      (a.entry.section?.order ?? -1) - (b.entry.section?.order ?? -1) ||
-      (a.entry.section?.sectionId ?? a.entry.unit.topico_id).localeCompare(b.entry.section?.sectionId ?? b.entry.unit.topico_id))
+  const exact = index.entries.find(entry => !entry.section && phrase === entry.id);
+  if (exact) return [exact];
+  const scored: { entry: Entry; score: number }[] = [];
+  for (const entry of index.entries) {
+    if (!contains(entry.haystack, terms)) continue;
+    const title = normalize(entry.section?.title ?? entry.unit.titulo);
+    if (!entry.section) {
+      scored.push({ entry, score: title.includes(phrase) ? 1 : contains(title, terms) ? 2 : 3 });
+      continue;
+    }
+    const context = [entry.id, normalize(entry.unit.titulo), entry.topics].join(' ');
+    const rest = (' ' + phrase + ' ').replace(' ' + entry.id + ' ', ' ').trim();
+    const significant = words(rest).filter(term => !connectors.has(term));
+    const unique = significant.filter(term => !context.includes(term));
+    const local = unique.length ? unique : significant;
+    if (!local.length) continue;
+    if (unique.length ? !local.some(term => (title + ' ' + entry.body).includes(term)) :
+        !contains(title, local)) continue;
+    const localPhrase = local.join(' ');
+    scored.push({ entry, score: title.includes(localPhrase) ? 1 : contains(title, local) ? 2 : 4 });
+  }
+  return scored.sort((a, b) => a.score - b.score || a.entry.unitOrder - b.entry.unitOrder ||
+    (a.entry.section?.order ?? -1) - (b.entry.section?.order ?? -1) ||
+    (a.entry.section?.sectionId ?? a.entry.unit.topico_id).localeCompare(b.entry.section?.sectionId ?? b.entry.unit.topico_id))
     .map(({ entry }) => entry);
 }
 export function snippet(text: string, query: string) {
