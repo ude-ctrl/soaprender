@@ -53,7 +53,7 @@ export function Practice({ session, attempts, reviews, onEdit, onExit, immersive
   if (oldDraft) return <section className="panel prose" aria-label="Revisão editorial">
     <h2>Este item foi revisado</h2><p>Seu rascunho anterior foi preservado. Confira-o antes de iniciar a versão corrigida.</p>
     {session.draft.answer && <p>Escolha original {session.draft.answer}: {item.kind === 'question' && historicalItem(item).kind === 'question' &&
-      (historicalItem(item).data as typeof item.data).alternativas[session.draft.answer]}</p>}
+      (historicalItem(item, session.draft.editorialRevision).data as typeof item.data).alternativas[session.draft.answer]}</p>}
     {session.draft.excluded.length > 0 && <p>Alternativas originais eliminadas: {session.draft.excluded.join(', ')}.</p>}
     {session.draft.revealedAt !== undefined && <p>A resposta do cartão anterior já havia sido revelada.</p>}
     <button className="primary" onClick={() => onEdit(current => ({ ...current, draft: { ...emptyDraft, editorialRevision: revision } }))}>Iniciar versão revisada</button>

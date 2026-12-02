@@ -2,21 +2,32 @@ import { letters, type Letter } from '../content/schema';
 import type { Item } from '../content/catalog';
 import legacy from '../content/ca-002-legacy.json';
 import nextLegacy from '../content/ca-v02-lotes02-05-legacy.json';
+import lote06Legacy from '../content/ca-v02-lote06-legacy.json';
 
 export const editorialRevision = 'ca-002-lote01';
 const originals = legacy as Record<string, unknown>;
 const nextOriginals = nextLegacy as Record<string, unknown>;
 export const nextEditorialRevision = 'ca-v02-lotes02-05-p1';
+const lote06Originals = lote06Legacy as Record<string, unknown>;
+export const lote06Revision = 'ca-v02-lote06';
 export function revisionFor(id: string) {
-  if (Object.hasOwn(originals, id)) return editorialRevision;
+  if (Object.hasOwn(lote06Originals, id)) return lote06Revision;
   if (Object.hasOwn(nextOriginals, id)) return nextEditorialRevision;
+  if (Object.hasOwn(originals, id)) return editorialRevision;
   return undefined;
 }
 export function historicalItem(item: Item, revision?: string): Item {
   const current = revisionFor(item.id);
   if (!current || revision === current) return item;
-  const data = current === editorialRevision ? originals[item.id] : nextOriginals[item.id];
-  return { ...item, data } as Item;
+  const id = item.id;
+  // Preserve each published version; no revision denotes the earliest published text.
+  if (revision === undefined) return { ...item, data: originals[id] ?? nextOriginals[id] ?? lote06Originals[id] } as Item;
+  if (current === lote06Revision &&
+      ((revision === editorialRevision && Object.hasOwn(originals, id)) ||
+       (revision === nextEditorialRevision && Object.hasOwn(nextOriginals, id)))) {
+    return { ...item, data: lote06Originals[id] } as Item;
+  }
+  return { ...item, data: originals[id] ?? nextOriginals[id] ?? lote06Originals[id] } as Item;
 }
 
 // Stable Fisher-Yates: the existing persisted UUID + item index is the seed.
