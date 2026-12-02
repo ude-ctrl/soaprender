@@ -11,9 +11,11 @@ const draftSchema = z.object({
   confidence: z.enum(['know', 'think', 'guess']),
   revealedAt: z.number().optional(),
   deadline: z.number().optional(),
+  editorialRevision: z.string().optional(),
 });
 const sessionSchema = z.object({
   id: z.string().min(1),
+  presentationVersion: z.literal(1).optional(),
   itemIds: z.array(z.string()).min(1),
   index: z.number().int().nonnegative(),
   recovery: z.boolean(),
@@ -69,7 +71,7 @@ export function useSessionCheckpoints() {
     const key = recovery ? `review:${itemIds.join(',')}` : `${first.kind}:${first.unit.topico_id}`;
     const previous = current.current.saved[key];
     const session = previous && previous.index < previous.itemIds.length ? { ...previous, ...context } :
-      { ...context, id: crypto.randomUUID(), itemIds, index: 0, recovery, draft: emptyDraft };
+      { ...context, id: crypto.randomUUID(), presentationVersion: 1 as const, itemIds, index: 0, recovery, draft: emptyDraft };
     persist({ active: key, saved: { ...current.current.saved, [key]: session } });
   }
 

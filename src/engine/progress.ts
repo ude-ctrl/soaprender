@@ -9,6 +9,8 @@ export type Rating = typeof ratings[number];
 const date = z.number().int().min(0).max(8_640_000_000_000_000);
 const attemptSchema = z.object({
   submissionId: z.string().optional(),
+  editorialRevision: z.string().optional(),
+  presentationVersion: z.literal(1).optional(),
   choice: z.enum(letters).optional(),
   itemId: z.string().refine(id => catalog.items.has(id)),
   at: date,

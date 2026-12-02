@@ -72,11 +72,12 @@ test('retoma questão e flashcard após recarga, com rascunho e sem duplicar res
   await button(page, 'Questões FCC').click();
   await expect(question(page, 1)).toBeVisible();
   await selectAnswer(page, 'B');
-  await button(page, 'Eliminar alternativa C').click();
+  const visibleC = await page.locator('label.option:has(input[value="C"]) .letter').innerText();
+  await button(page, 'Eliminar alternativa ' + visibleC).click();
   await page.reload();
   await expect(question(page, 1)).toBeVisible();
   await expect(page.locator('input[value="B"]')).toBeChecked();
-  await expect(button(page, 'Restaurar alternativa C')).toBeVisible();
+  await expect(button(page, 'Restaurar alternativa ' + visibleC)).toBeVisible();
   await expect(feedback(page)).toHaveCount(0);
 
   await button(page, 'Confirmar resposta').click();

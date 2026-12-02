@@ -3,6 +3,7 @@ import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowRight, BookOpen, CalendarClock, ChartNoAxesCombined, Check, CheckCircle2, CircleAlert, Clock3, Eye, Layers3, Target, Trophy, Undo2, X, Zap } from 'lucide-react';
 import { catalog, type Item } from '../content/catalog';
 import { letters, type Letter } from '../content/schema';
+import { displayLetter, historicalItem, labelForFeedback, presentationOrder, revisionFor } from '../engine/presentation';
 import { day, ratings, schedule, type Rating, type Review, type StudyAttempt } from '../engine/progress';
 import { useStudy } from '../store/study';
 import { emptyDraft, type Draft, type PracticeSession } from '../store/session';
@@ -46,11 +47,24 @@ export function Practice({ session, attempts, reviews, onEdit, onExit, immersive
     <button className="primary" onClick={onExit}>Voltar</button>
   </section>;
 
+  const revision = revisionFor(item.id);
+  const oldDraft = !result && revision && session.draft.editorialRevision !== revision &&
+    (session.draft.answer !== null || session.draft.excluded.length > 0 || session.draft.revealedAt !== undefined);
+  if (oldDraft) return <section className="panel prose" aria-label="Revisão editorial">
+    <h2>Este item foi revisado</h2><p>Seu rascunho anterior foi preservado. Confira-o antes de iniciar a versão corrigida.</p>
+    {session.draft.answer && <p>Escolha original {session.draft.answer}: {item.kind === 'question' && historicalItem(item).kind === 'question' &&
+      (historicalItem(item).data as typeof item.data).alternativas[session.draft.answer]}</p>}
+    {session.draft.excluded.length > 0 && <p>Alternativas originais eliminadas: {session.draft.excluded.join(', ')}.</p>}
+    {session.draft.revealedAt !== undefined && <p>A resposta do cartão anterior já havia sido revelada.</p>}
+    <button className="primary" onClick={() => onEdit(current => ({ ...current, draft: { ...emptyDraft, editorialRevision: revision } }))}>Iniciar versão revisada</button>
+  </section>;
+  const historical = Boolean(result && revision && result.editorialRevision !== revision);
+  const shown = historical ? historicalItem(item, result?.editorialRevision) : item;
   return <div className="practice-shell" ref={area}>
-    <Prompt key={submissionId} item={item} ordinal={index + 1} total={itemIds.length} immersionControl={button}
+    <Prompt key={submissionId} item={shown} historical={historical} presentationVersion={result ? result.presentationVersion : session.presentationVersion} ordinal={index + 1} total={itemIds.length} immersionControl={button}
       previousReview={reviews.get(item.id)} arena={arena} combo={combo} recovery={session.recovery}
       draft={session.draft} submissionId={submissionId} result={result}
-      onDraft={patch => onEdit(current => ({ ...current, draft: { ...current.draft, ...patch } }))}
+      onDraft={patch => onEdit(current => ({ ...current, draft: { ...current.draft, ...patch, editorialRevision: revision } }))}
       onNext={() => {
         if (index + 1 >= itemIds.length) onImmersion(false);
         onEdit(current => ({ ...current, index: index + 1, draft: emptyDraft }));
@@ -70,13 +84,14 @@ function intervalLabel(milliseconds: number) {
 }
 
 function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, immersionControl,
-  draft, submissionId, result, onDraft, onNext }: {
+  draft, submissionId, result, onDraft, onNext, historical, presentationVersion }: {
   item: Item; ordinal: number; total: number; arena: boolean; combo: number; recovery: boolean;
-  previousReview?: Review; immersionControl: ReactNode;
+  previousReview?: Review; immersionControl: ReactNode; historical: boolean; presentationVersion?: 1;
   draft: Draft; submissionId: string; result?: StudyAttempt; onDraft: (patch: Partial<Draft>) => void; onNext: () => void;
 }) {
   const { revealedAt, excluded, confidence, deadline } = draft;
   const answer = result?.choice ?? draft.answer;
+  const order = presentationOrder(submissionId, presentationVersion);
   const [showFeedback, setShowFeedback] = useState(true);
   const [showReview, setShowReview] = useState(true);
   const [saving, setSaving] = useState(false);
@@ -118,7 +133,7 @@ function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, 
   useEffect(() => { if (revealedAt !== undefined) revealed.current?.focus(); }, [revealedAt]);
 
   function attempt(rating: Rating, at: number): StudyAttempt {
-    return { submissionId, choice: isQuestion ? answer ?? undefined : undefined, itemId: item.id, rating, at, wasRecovery: recovery, confidence: isQuestion ? confidence : undefined };
+    return { submissionId, choice: isQuestion ? answer ?? undefined : undefined, itemId: item.id, rating, at, wasRecovery: recovery, confidence: isQuestion ? confidence : undefined, editorialRevision: revisionFor(item.id), presentationVersion };
   }
 
   async function grade(rating: Rating) {
@@ -174,12 +189,14 @@ function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, 
           <Editorial status={item.unit.status} />
           {!isQuestion && <span className="card-position">{ordinal} / {total}</span>}
         </div>
+        {historical && <p role="status" className="editorial">Registro histórico: versão anterior à revisão editorial. O resultado original foi preservado. Para estudar o conteúdo corrigido, inicie nova prática.</p>}
         <h2 ref={heading} tabIndex={-1} className="prompt-title">{isQuestion ? item.data.enunciado : item.data.frente}</h2>
         {(isQuestion || revealedAt !== undefined) && <Media url={item.data.mediaUrl} caption={item.data.mediaCaption} />}
         {item.kind === 'question' ? <>
           <fieldset className="options">
             <legend className="sr-only">Escolha uma alternativa</legend>
-            {letters.map(letter => {
+            {order.map(letter => {
+              const visibleLetter = displayLetter(order, letter);
               const correct = Boolean(result) && letter === item.data.gabarito;
               const wrong = Boolean(result) && letter === answer && !correct;
               const eliminated = !result && excluded.includes(letter);
@@ -187,12 +204,12 @@ function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, 
                 <label className="option">
                   <input type="radio" name={item.id} value={letter} checked={answer === letter}
                     disabled={Boolean(result) || eliminated || saving} onChange={() => onDraft({ answer: letter })} />
-                  <span className="letter">{letter}</span><span className="option-text">{item.data.alternativas[letter]}</span>
+                  <span className="letter">{visibleLetter}</span><span className="option-text">{item.data.alternativas[letter]}</span>
                   {!result && answer === letter && <Check size={17} aria-hidden="true" />}
                   {correct && <CheckCircle2 size={18} aria-label="Resposta correta" />}
                   {wrong && <CircleAlert size={18} aria-label="Resposta incorreta" />}
                 </label>
-                {!result && <IconButton label={`${eliminated ? 'Restaurar' : 'Eliminar'} alternativa ${letter}`}
+                {!result && <IconButton label={`${eliminated ? 'Restaurar' : 'Eliminar'} alternativa ${visibleLetter}`}
                   icon={eliminated ? Undo2 : X} disabled={saving} onClick={() => {
                     if (eliminated) onDraft({ excluded: excluded.filter(value => value !== letter) });
                     else onDraft({ excluded: [...excluded, letter], answer: answer === letter ? null : answer });
@@ -243,10 +260,10 @@ function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, 
           <span>{success ? 'Resposta correta' : 'Revise esta resposta'}</span><span aria-hidden="true">{showFeedback ? '−' : '+'}</span>
         </button>
         {showFeedback && <div className="feedback-copy">
-          <h2><BookOpen size={21} /> Gabarito {item.data.gabarito}</h2><Prose>{item.data.justificativa_gabarito}</Prose>
+          <h2><BookOpen size={21} /> Gabarito {labelForFeedback(order, item.data.gabarito)}</h2>{presentationVersion === 1 && <p className="muted">As explicações mantêm as letras originais do banco, indicadas junto às alternativas apresentadas.</p>}<Prose>{item.data.justificativa_gabarito}</Prose>
           <h3>Análise dos distratores</h3>
-          <dl>{letters.filter(letter => letter !== item.data.gabarito).map(letter =>
-            <div key={letter}><dt>Alternativa {letter}</dt><dd>{item.data.analise_distratores[letter]}</dd></div>)}</dl>
+          <dl>{order.filter(letter => letter !== item.data.gabarito).map(letter =>
+            <div key={letter}><dt>Alternativa {labelForFeedback(order, letter)}</dt><dd>{item.data.analise_distratores[letter]}</dd></div>)}</dl>
           <small>{item.data.referencia_prova}</small>
         </div>}
       </aside>}
