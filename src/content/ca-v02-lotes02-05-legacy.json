@@ -1,0 +1,1597 @@
+{
+  "CE-GEO-01-Q004": {
+    "questao_id": "CE-GEO-01-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Na década de 1950, a chamada Revolução Teorético-Quantitativa (ou Nova Geografia) promoveu uma ruptura com o paradigma regional descritivo. Assinale a alternativa que apresenta corretamente o fundamento filosófico e metodológico dessa corrente.",
+    "alternativas": {
+      "A": "Neopositivismo lógico, com uso intensivo de modelos matemáticos, estatística e teoria dos sistemas na busca por padrões espaciais.",
+      "B": "Fenomenologia existencial, centrada na percepção subjetiva e nos vínculos afetivos com o lugar.",
+      "C": "Materialismo histórico-dialético, voltado à denúncia das desigualdades socioespaciais do capitalismo.",
+      "D": "Historicismo empírico, dedicado exclusivamente à descrição monográfica das paisagens rurais.",
+      "E": "Anarquismo geográfico, focado na crítica anticolonial e na autonomia comunitária."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "A Geografia Teorético-Quantitativa baseou-se no neopositivismo lógico, incorporando estatística, geometria espacial, modelos locacionais e teoria geral dos sistemas.",
+    "analise_distratores": {
+      "B": "Base da Geografia Humanista.",
+      "C": "Base da Geografia Crítica (Radical).",
+      "D": "Descrição exclusiva de paisagens rurais não caracteriza a busca de modelos e padrões espaciais.",
+      "E": "Associa-se a pioneiros como Élisée Reclus e Piotr Kropotkin, não à Revolução Quantitativa."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Correntes, temas e teorias clássicas e contemporâneas da Geografia"
+  },
+  "CE-GEO-01-FC005": {
+    "card_id": "CE-GEO-01-FC005",
+    "frente": "Qual corrente geográfica usa o neopositivismo lógico, modelos matemáticos e estatística?",
+    "verso": "Geografia teorético-quantitativa, desde os anos 1950; métodos quantitativos também podem servir a outras abordagens.",
+    "tipo": "conceito",
+    "tags": [
+      "quantitativa",
+      "correntes"
+    ]
+  },
+  "CE-GEO-01-EXP-FC011": {
+    "card_id": "CE-GEO-01-EXP-FC011",
+    "frente": "O que é topofilia?",
+    "verso": "Vínculo afetivo com o ambiente, associado a Yi-Fu Tuan.",
+    "tipo": "conceito",
+    "tags": [
+      "ce-geo-01",
+      "fundamentos"
+    ]
+  },
+  "CE-GEO-01-EXP-FC012": {
+    "card_id": "CE-GEO-01-EXP-FC012",
+    "frente": "O que distingue região de território?",
+    "verso": "Região enfatiza recorte por critérios; território, relações de poder.",
+    "tipo": "conceito",
+    "tags": [
+      "ce-geo-01",
+      "fundamentos"
+    ]
+  },
+  "CE-GEO-02-Q001": {
+    "questao_id": "CE-GEO-02-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Um município maranhense precisa elaborar dois produtos cartográficos distintos: (I) um mapa detalhado do arruamento de um bairro para planejamento de drenagem urbana; e (II) um mapa de localização do Maranhão no conjunto do território brasileiro. Em relação às escalas adequadas a esses dois produtos, é correto afirmar que",
+    "alternativas": {
+      "A": "o produto I exige escala menor (denominador maior), pois abrange grande riqueza de detalhes em área restrita.",
+      "B": "o produto I exige escala maior (denominador menor), enquanto o produto II exige escala menor (denominador maior).",
+      "C": "ambos devem utilizar escala 1:10.000.000 para preservar a proporcionalidade das quadras urbanas.",
+      "D": "ao ampliar fotograficamente o mapa II, a escala numérica impressa continuará exata, enquanto a escala gráfica perderá validade.",
+      "E": "quanto maior o denominador de uma escala numérica, maior será a precisão dos detalhes representados."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Escala é uma fração (1/N): áreas pequenas com alto detalhamento (bairro) requerem escala grande (denominador pequeno, ex.: 1:5.000); áreas extensas com poucos detalhes (Brasil) requerem escala pequena (denominador grande, ex.: 1:5.000.000).",
+    "analise_distratores": {
+      "A": "Inverte o conceito de escala grande/pequena.",
+      "C": "1:10.000.000 inviabiliza visualizar ruas ou quadras.",
+      "D": "Inverte exatamente a propriedade: a escala gráfica acompanha ampliações/reduções, enquanto a numérica perde validade.",
+      "E": "Quanto maior o denominador, menor a escala e menor o detalhamento."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Representações cartográficas, escalas e projeções"
+  },
+  "CE-GEO-02-LEG-v6-fix-56b356298605e196": {
+    "questao_id": "CE-GEO-02-LEG-v6-fix-56b356298605e196",
+    "origem": "autoral_legado_em_adaptacao",
+    "referencia_prova": "Missão Geo — questão autoral; sem atribuição à FCC",
+    "enunciado": "(Coordenadas) A: 1°S, 48°W; B: 5°S, 48°W; C: 1°S, 52°W. Qual afirmação é correta?",
+    "alternativas": {
+      "A": "B está ao norte de A.",
+      "B": "C está a leste de A.",
+      "C": "A está ao norte de B e a leste de C.",
+      "D": "A e C têm longitudes iguais.",
+      "E": "B está a oeste de C."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "1°S está ao norte de 5°S; 48°W está a leste de 52°W.",
+    "analise_distratores": {
+      "A": "B está mais ao sul. Altitude é medida vertical; longitude usa outra referência.",
+      "B": "52°W está mais a oeste. Altitude é medida vertical; longitude usa outra referência.",
+      "D": "As longitudes diferem. Altitude é medida vertical; longitude usa outra referência.",
+      "E": "48°W está a leste de 52°W. Altitude é medida vertical; longitude usa outra referência."
+    },
+    "dificuldade": "basica",
+    "subtopico": "coordenadas-gms",
+    "status": "em_auditoria",
+    "legacy_id": "v6-fix-56b356298605e196",
+    "source_unit": "cartografia-fundamentos",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_02_Cartografia_I_MATRIZ_OFICIAL_V2_6.html",
+        "legacy_id": "c_1",
+        "hash": "3f2f4788000ae8abe66c4d5688030c9ff63cee59149f0f05d00c6c62c5f754fb"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fix-ef5f6071445f1a5d": {
+    "questao_id": "CE-GEO-02-LEG-v6-fix-ef5f6071445f1a5d",
+    "origem": "autoral_legado_em_adaptacao",
+    "referencia_prova": "Missão Geo — questão autoral; sem atribuição à FCC",
+    "enunciado": "(Brasil) Qual combinação está correta?",
+    "alternativas": {
+      "A": "UTM = 15° por fuso; DETER = taxa anual",
+      "B": "UTM = 6° por fuso; PRODES = estimativa anual consolidada na Amazônia Legal",
+      "C": "GPS = todo GNSS; SIRGAS2000 = projeção",
+      "D": "coroplético = melhor para valores absolutos; vetor = grade de pixels",
+      "E": "Mercator = equivalente; Peters = conforme"
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "UTM usa 60 fusos de 6°; na Amazônia Legal, o PRODES é a referência para a estimativa anual consolidada de desmatamento.",
+    "analise_distratores": {
+      "A": "15° lembra fuso horário e DETER é alerta. Falso leste não é deslocamento físico; coordenadas de fusos diferentes não podem ser subtraídas sem compatibilização.",
+      "C": "GPS é uma constelação e SIRGAS2000 é referencial. Falso leste não é deslocamento físico; coordenadas de fusos diferentes não podem ser subtraídas sem compatibilização.",
+      "D": "As duas relações estão invertidas. Falso leste não é deslocamento físico; coordenadas de fusos diferentes não podem ser subtraídas sem compatibilização.",
+      "E": "Propriedades invertidas. Falso leste não é deslocamento físico; coordenadas de fusos diferentes não podem ser subtraídas sem compatibilização."
+    },
+    "dificuldade": "basica",
+    "subtopico": "mercator-peters-utm",
+    "status": "em_auditoria",
+    "legacy_id": "v6-fix-ef5f6071445f1a5d",
+    "source_unit": "cartografia-representacao",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_03_Cartografia_II_MATRIZ_OFICIAL_V2_6_AUDITADA.html",
+        "legacy_id": "c_4",
+        "hash": "4a60550c76fac13842bac636cb3eb24e8c1fe01cbea98b15d25bcc6d6387932d"
+      }
+    ]
+  },
+  "CE-GEO-02-FC005": {
+    "card_id": "CE-GEO-02-FC005",
+    "frente": "Qual a diferença prática entre Sensoriamento Remoto, GPS e SIG?",
+    "verso": "SR capta radiação/imagens à distância; GPS fornece coordenadas por trilateração; SIG integra e analisa camadas vetoriais/raster.",
+    "tipo": "comparacao",
+    "tags": [
+      "geotecnologias",
+      "sig"
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fc-1f5f0811a51e506f": {
+    "card_id": "CE-GEO-02-LEG-v6-fc-1f5f0811a51e506f",
+    "frente": "GNSS x GPS?",
+    "verso": "GNSS é o conjunto; GPS é uma das constelações.",
+    "tipo": "autoral_legado",
+    "tags": [
+      "gnss-referenciais",
+      "gnss"
+    ],
+    "status": "em_auditoria",
+    "legacy_id": "v6-fc-1f5f0811a51e506f",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_03_Cartografia_II_MATRIZ_OFICIAL_V2_6_AUDITADA.html",
+        "legacy_id": "C_39",
+        "hash": "f0667cd49d37fd1c54ed6619f66c3dc19236945e73ce581dfab16230ea7b5898"
+      },
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_17_Cartografia_Geotecnologias_e_Representacao_do_Espaco.html",
+        "legacy_id": "C_31",
+        "hash": "683d0ac3d31876deec863cecaccd4e0c5d467764e54aae9b85ff6e33839e4fbd"
+      }
+    ]
+  },
+  "CE-GEO-04-Q001": {
+    "questao_id": "CE-GEO-04-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Os blocos econômicos regionais distinguem-se pelo grau de integração adotado entre seus países-membros. Assinale a alternativa que associa CORRETAMENTE o bloco ao seu estágio de integração predominante.",
+    "alternativas": {
+      "A": "USMCA — União Econômica e Monetária com livre circulação irrestrita de trabalhadores e moeda comum.",
+      "B": "USMCA — Mercado Comum pleno, com abolição completa das fronteiras migratórias entre México e Estados Unidos.",
+      "C": "União Europeia — Zona de Livre Comércio simples, sem parlamento comum nem política monetária compartilhada.",
+      "D": "Mercosul — União Monetária plena, com adoção obrigatória de moeda única desde 1995.",
+      "E": "Mercosul — União Aduaneira (imperfeita), caracterizada pela eliminação gradual de tarifas internas e adoção de uma Tarifa Externa Comum (TEC) com listas de exceção."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "O Mercosul opera como União Aduaneira imperfeita: adota a Tarifa Externa Comum (TEC) frente a terceiros países, mas mantém exceções tarifárias e não possui moeda única.",
+    "analise_distratores": {
+      "A": "USMCA é Zona de Livre Comércio, sem moeda única nem livre circulação migratória.",
+      "B": "O USMCA não prevê livre circulação de pessoas.",
+      "C": "A UE é o bloco de maior integração do mundo (Mercado Comum e União Econômica/Monetária na Zona do Euro).",
+      "D": "O Mercosul não possui moeda única."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Ordem mundial, blocos econômicos, conflitos e tensões geopolíticas contemporâneas"
+  },
+  "CE-GEO-04-Q002": {
+    "questao_id": "CE-GEO-04-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "No âmbito da Organização das Nações Unidas (ONU), o Conselho de Segurança reflete a correlação de forças herdada do pós-Segunda Guerra Mundial. Os cinco membros permanentes detentores de poder de veto nesse órgão são",
+    "alternativas": {
+      "A": "Estados Unidos, Alemanha, Japão, França e Reino Unido.",
+      "B": "Estados Unidos, Rússia, China, França e Reino Unido.",
+      "C": "Estados Unidos, Rússia, China, Brasil e Índia.",
+      "D": "Estados Unidos, China, Japão, Alemanha e Rússia.",
+      "E": "Estados Unidos, França, Alemanha, Itália e Reino Unido."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Os cinco membros permanentes (P5) com poder de veto no Conselho de Segurança da ONU são Estados Unidos, Rússia (sucessora da URSS), China, França e Reino Unido.",
+    "analise_distratores": {
+      "A": "Alemanha e Japão (derrotados na 2ª Guerra) não são membros permanentes.",
+      "C": "Brasil e Índia pleiteiam reforma do Conselho, mas não possuem assento permanente.",
+      "D": "Japão e Alemanha não possuem assento permanente.",
+      "E": "Alemanha e Itália não são membros permanentes."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Corporações e organismos internacionais"
+  },
+  "CE-GEO-04-Q004": {
+    "questao_id": "CE-GEO-04-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Na Conferência de Bretton Woods (1944), foram criadas instituições financeiras multilaterais que ainda hoje estruturam a economia global. Assinale a alternativa que diferencia corretamente a função central do FMI e do Banco Mundial (BIRD).",
+    "alternativas": {
+      "A": "O FMI julga disputas tarifárias entre exportadores, enquanto o Banco Mundial comanda tropas de paz da ONU.",
+      "B": "O FMI substituiu a OMC em 1995 para regular exclusivamente o comércio de commodities agrícolas.",
+      "C": "Ambos são órgãos exclusivos do Mercosul criados na década de 1990.",
+      "D": "O Banco Mundial emite a moeda única mundial, enquanto o FMI define as fronteiras marítimas dos oceanos.",
+      "E": "O FMI atua prioritariamente na estabilidade monetária e no socorro a crises de balanço de pagamentos, enquanto o Banco Mundial financia projetos de infraestrutura e desenvolvimento de médio e longo prazo."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "FMI = estabilidade cambial/monetária e assistência em crises de liquidez/balanço de pagamentos; Banco Mundial (BIRD) = financiamento de desenvolvimento e infraestrutura.",
+    "analise_distratores": {
+      "A": "Disputas tarifárias cabem à OMC; missões de paz cabem ao Conselho de Segurança da ONU.",
+      "B": "Quem sucedeu o GATT em 1995 foi a OMC, não o FMI.",
+      "C": "Foram criados em 1944 em Bretton Woods (EUA), em escala global.",
+      "D": "Não existe moeda única mundial emitida pelo Banco Mundial."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Corporações e organismos internacionais"
+  },
+  "CE-GEO-04-Q005": {
+    "questao_id": "CE-GEO-04-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A reorganização espacial das corporações transnacionais na economia global contemporânea é marcada pela formação de cadeias globais de valor. Esse modelo caracteriza-se por",
+    "alternativas": {
+      "A": "concentrar todas as etapas produtivas, da extração mineral à montagem final, dentro de um único município.",
+      "B": "impedir a atuação de empresas estrangeiras em países emergentes.",
+      "C": "eliminar a dependência de redes de transporte marítimo e de telecomunicações.",
+      "D": "fragmentar geograficamente as etapas produtivas entre diferentes países, mantendo pesquisa, design e comando financeiro em centros estratégicos e deslocando a manufatura segundo vantagens locacionais.",
+      "E": "submeter todas as decisões empresariais ao planejamento central estatal."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "Cadeias globais de valor distribuem etapas da produção entre lugares, coordenadas por redes e relações de comando. As funções estratégicas podem concentrar-se em determinados centros, mas não necessariamente nos mesmos países em toda cadeia.",
+    "analise_distratores": {
+      "A": "Descreve o oposto (verticalização local fechada).",
+      "B": "Ocorre justamente o contrário: intensa penetração de investimentos diretos externos em emergentes.",
+      "C": "As cadeias globais dependem intensamente de conteinerização marítima, portos e TICs.",
+      "E": "Refere-se a economias planificadas, não às transnacionais capitalistas."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Corporações e organismos internacionais"
+  },
+  "CE-GEO-04-EXP-Q005": {
+    "questao_id": "CE-GEO-04-EXP-Q005",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão inédita de treino; não oficial FCC",
+    "enunciado": "Em relação ao Conselho de Segurança da ONU, considere I. Possui cinco membros permanentes. II. Todos os quinze membros têm poder de veto. III. Os dez membros não permanentes são eleitos pela Assembleia Geral. Está correto o que se afirma em",
+    "alternativas": {
+      "A": "I apenas.",
+      "B": "II apenas.",
+      "C": "I e II apenas.",
+      "D": "II e III apenas.",
+      "E": "I e III apenas."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "I e III correspondem à estrutura da Carta da ONU; o veto substantivo está associado aos membros permanentes.",
+    "analise_distratores": {
+      "A": "III também é verdadeira.",
+      "B": "II é falsa.",
+      "C": "Inclui II, que é falsa, e omite III.",
+      "D": "II é falsa e I é verdadeira."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Ordem mundial, blocos econômicos, conflitos e tensões geopolíticas contemporâneas"
+  },
+  "CE-GEO-04-FC001": {
+    "card_id": "CE-GEO-04-FC001",
+    "frente": "Qual a diferença entre Zona de Livre Comércio (USMCA) e União Aduaneira (Mercosul)?",
+    "verso": "A União Aduaneira acrescenta à ZLC uma Tarifa Externa Comum (TEC) aplicada a produtos de fora do bloco.",
+    "tipo": "comparacao",
+    "tags": [
+      "blocos",
+      "mercosul"
+    ]
+  },
+  "CE-GEO-04-FC003": {
+    "card_id": "CE-GEO-04-FC003",
+    "frente": "Qual a diferença entre FMI e Banco Mundial (BIRD)?",
+    "verso": "FMI atua em estabilidade monetária e crises de balanço de pagamentos; Banco Mundial financia projetos de desenvolvimento e infraestrutura.",
+    "tipo": "comparacao",
+    "tags": [
+      "bretton-woods",
+      "organismos"
+    ]
+  },
+  "CE-GEO-04-FC004": {
+    "card_id": "CE-GEO-04-FC004",
+    "frente": "Qual organismo sucedeu o GATT em 1995 para regular o comércio internacional?",
+    "verso": "Organização Mundial do Comércio (OMC).",
+    "tipo": "conceito",
+    "tags": [
+      "omc",
+      "comercio"
+    ]
+  },
+  "CE-GEO-04-FC005": {
+    "card_id": "CE-GEO-04-FC005",
+    "frente": "Qual a pegadinha clássica da FCC sobre o Mercosul?",
+    "verso": "Afirmar que o Mercosul já é uma União Monetária ou Mercado Comum pleno. Na prática, é uma União Aduaneira imperfeita.",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "fcc",
+      "mercosul"
+    ]
+  },
+  "CE-GEO-04-EXP-FC005": {
+    "card_id": "CE-GEO-04-EXP-FC005",
+    "frente": "Hard power e soft power?",
+    "verso": "Coerção e incentivos materiais versus capacidade de atração e influência.",
+    "tipo": "conceito",
+    "tags": [
+      "geografia-humana",
+      "ce-geo-04"
+    ]
+  },
+  "CE-GEO-04-EXP-FC010": {
+    "card_id": "CE-GEO-04-EXP-FC010",
+    "frente": "A abstenção de permanente é sempre veto?",
+    "verso": "Não. Veto é voto negativo de permanente em questão substantiva.",
+    "tipo": "conceito",
+    "tags": [
+      "geografia-humana",
+      "ce-geo-04"
+    ]
+  },
+  "CE-GEO-05-Q001": {
+    "questao_id": "CE-GEO-05-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A partir da década de 1970, a crise do modelo fordista impulsionou a difusão do Toyotismo (acumulação flexível) em escala global. Assinale a alternativa que apresenta exclusivamente características do modelo toyotista.",
+    "alternativas": {
+      "A": "Produção em massa rigidamente padronizada, grandes estoques estratégicos e tarefas repetitivas em linha fixa.",
+      "B": "Uso exclusivo de máquinas a vapor movidas a carvão mineral e concentração junto às bacias carboníferas inglesas.",
+      "C": "Produção flexível orientada pela demanda (just-in-time), estoques mínimos, trabalhador polivalente e ampliação da terceirização.",
+      "D": "Eliminação total das telecomunicações e verticalização absoluta de todas as peças em uma única fábrica.",
+      "E": "Planejamento estatal centralizado quinquenal sem participação do mercado consumidor."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "O Toyotismo caracteriza-se por produção sob demanda (just-in-time), redução drástica de estoques, controle de qualidade total, polivalência do trabalhador e terceirização em rede.",
+    "analise_distratores": {
+      "A": "Descreve o modelo Fordista clássico.",
+      "B": "Descreve a 1ª Revolução Industrial.",
+      "D": "O Toyotismo depende intensamente de TICs e horizontalização/terceirização, não de verticalização fechada.",
+      "E": "Descreve a industrialização planificada soviética."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Revoluções industriais e Revolução Técnico-Científica-Informacional"
+  },
+  "CE-GEO-05-Q002": {
+    "questao_id": "CE-GEO-05-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Na Geografia Industrial contemporânea, a localização dos chamados tecnopolos obedece a fatores locacionais distintos daqueles da indústria pesada tradicional. O fator locacional decisivo para a formação de um tecnopolo é",
+    "alternativas": {
+      "A": "a proximidade imediata de grandes jazidas de carvão mineral e ferro.",
+      "B": "a abundância de mão de obra rural barata e de baixa escolaridade.",
+      "C": "o isolamento geográfico em relação a aeroportos internacionais e redes de fibra óptica.",
+      "D": "a articulação entre universidades, centros de pesquisa e desenvolvimento (P&D), mão de obra altamente qualificada e infraestrutura informacional.",
+      "E": "a dependência exclusiva de transporte fluvial lento para escoamento de granéis."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "Tecnopolos (como o Vale do Silício ou Campinas) exigem ecossistemas de inovação: universidades de ponta, P&D, capital de risco, mão de obra qualificada e conectividade global.",
+    "analise_distratores": {
+      "A": "Fator clássico da 1ª/2ª Revolução Industrial (indústria pesada/siderurgia).",
+      "B": "Atrai indústrias tradicionais intensivas em trabalho simples, não tecnopolos.",
+      "C": "Tecnopolos exigem alta conectividade aérea e digital.",
+      "E": "Irrelevante para bens de alto valor agregado e baixo peso físico."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Fatores locacionais e tipologia industrial"
+  },
+  "CE-GEO-05-Q003": {
+    "questao_id": "CE-GEO-05-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Comparando a industrialização clássica (Inglaterra, França, EUA) com a industrialização tardia da América Latina (Brasil, México, Argentina) no século XX, identifica-se como traço distintivo da industrialização tardia por substituição de importações",
+    "alternativas": {
+      "A": "a completa autonomia tecnológica desde o século XVIII e a ausência de atuação estatal.",
+      "B": "o financiamento integral baseado em colônias ultramarinas na África e na Ásia.",
+      "C": "a prioridade exclusiva à exportação de microprocessadores desde a década de 1930.",
+      "D": "a ausência de impactos sobre o processo de urbanização e êxodo rural.",
+      "E": "a forte indução estatal na infraestrutura e na indústria de base, combinada à dependência de capital e tecnologia estrangeiros (multinacionais)."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "A industrialização tardia latino-americana apoiou-se no tripé Estado (infraestrutura/base), capital nacional (bens não duráveis) e capital estrangeiro/transnacionais (bens duráveis/tecnologia), gerando dependência tecnológica e urbanização acelerada.",
+    "analise_distratores": {
+      "A": "Característica mais próxima da industrialização pioneira, não da tardia.",
+      "B": "Característica das potências imperialistas europeias.",
+      "C": "Anacronismo; microprocessadores surgem na 3ª Revolução (pós-1970).",
+      "D": "Pelo contrário: provocou êxodo rural intenso e macrocefalia urbana."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Industrialização pioneira e tardia"
+  },
+  "CE-GEO-05-Q004": {
+    "questao_id": "CE-GEO-05-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Uma fábrica de celulose em Imperatriz (MA) e uma siderúrgica de ferro-gusa em Açailândia (MA) enquadram-se, na tipologia clássica das indústrias, como indústrias de",
+    "alternativas": {
+      "A": "bens de consumo não duráveis.",
+      "B": "bens de consumo duráveis.",
+      "C": "bens de produção (ou indústria de base).",
+      "D": "tecnologia espacial de ponta.",
+      "E": "serviços quaternários imateriais."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Siderurgia e produção de celulose transformam matérias-primas brutas em insumos básicos para outras cadeias industriais, configurando indústrias de bens de produção (base).",
+    "analise_distratores": {
+      "A": "Ex.: alimentos, bebidas, vestuário.",
+      "B": "Ex.: automóveis, eletrodomésticos.",
+      "D": "Não corresponde à siderurgia ou celulose.",
+      "E": "São atividades do setor secundário (indústria), não serviços."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Fatores locacionais e tipologia industrial"
+  },
+  "CE-GEO-05-EXP-Q004": {
+    "questao_id": "CE-GEO-05-EXP-Q004",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão inédita de treino; não oficial FCC",
+    "enunciado": "Uma indústria reduz estoques mediante entregas sincronizadas. Uma interrupção prolongada dos fornecedores pode",
+    "alternativas": {
+      "A": "aumentar automaticamente a produção.",
+      "B": "provar que o just-in-time dispensa redes.",
+      "C": "eliminar a necessidade de informação.",
+      "D": "garantir continuidade sem qualquer planejamento.",
+      "E": "afetar a produção pela redução da margem de segurança dos estoques."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "A sincronização exige confiabilidade logística e capacidade de adaptação a interrupções.",
+    "analise_distratores": {
+      "A": "Atrasos podem interromper etapas.",
+      "B": "A produção sincronizada depende de redes.",
+      "C": "Informação é central.",
+      "D": "Continuidade depende de contingência e suprimento."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Industrialização pioneira e tardia"
+  },
+  "CE-GEO-05-EXP-Q005": {
+    "questao_id": "CE-GEO-05-EXP-Q005",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão inédita de treino; não oficial FCC",
+    "enunciado": "Uma montadora contrata outra empresa no mesmo país para prestar serviços de manutenção. O fato comprova",
+    "alternativas": {
+      "A": "offshoring obrigatório.",
+      "B": "substituição integral do trabalho por robôs.",
+      "C": "terceirização de uma função, sem necessariamente deslocá-la para outro país.",
+      "D": "fim da cadeia de fornecedores.",
+      "E": "industrialização por substituição de importações."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Terceirização é contratação externa; offshoring exige deslocamento internacional.",
+    "analise_distratores": {
+      "A": "Não houve deslocamento internacional.",
+      "B": "Não há informação sobre automação.",
+      "D": "A contratação forma ou altera relações com fornecedores.",
+      "E": "Não caracteriza política industrial de substituição de importações."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Industrialização pioneira e tardia"
+  },
+  "CE-GEO-05-EXP-Q007": {
+    "questao_id": "CE-GEO-05-EXP-Q007",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão inédita de treino; não oficial FCC",
+    "enunciado": "Uma planta migra da capital para outra região, mas a sede, engenharia e decisões de investimento permanecem na capital. O caso indica",
+    "alternativas": {
+      "A": "descentralização integral do comando.",
+      "B": "fim da hierarquia urbana.",
+      "C": "ausência de mudança produtiva.",
+      "D": "desconcentração da produção sem descentralização equivalente do comando.",
+      "E": "autarquia regional."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "A localização da execução muda, mas funções estratégicas permanecem concentradas.",
+    "analise_distratores": {
+      "A": "Comando permanece na capital.",
+      "B": "A rede de comando preserva hierarquias.",
+      "C": "A planta mudou de local.",
+      "E": "As unidades continuam conectadas."
+    },
+    "dificuldade": "avancada",
+    "subtopico": "Industrialização pioneira e tardia"
+  },
+  "CE-GEO-05-EXP-Q008": {
+    "questao_id": "CE-GEO-05-EXP-Q008",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão inédita de treino; não oficial FCC",
+    "enunciado": "Para avaliar se um corredor de exportação contribui para desenvolvimento regional, a análise deve considerar",
+    "alternativas": {
+      "A": "somente volume exportado.",
+      "B": "apenas a extensão da ferrovia.",
+      "C": "exclusivamente o lucro da empresa.",
+      "D": "a inexistência de impactos em qualquer projeto industrial.",
+      "E": "encadeamentos locais, emprego, distribuição de renda, serviços e efeitos socioambientais."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "Infraestrutura e exportações não garantem por si mesmas desenvolvimento territorial amplo.",
+    "analise_distratores": {
+      "A": "Volume não mede distribuição dos benefícios.",
+      "B": "Extensão física não mede encadeamentos.",
+      "C": "Lucro não representa todos os efeitos.",
+      "D": "Projetos podem gerar impactos positivos e negativos."
+    },
+    "dificuldade": "avancada",
+    "subtopico": "Industrialização pioneira e tardia"
+  },
+  "CE-GEO-05-FC001": {
+    "card_id": "CE-GEO-05-FC001",
+    "frente": "Qual a diferença entre indústria de bens de produção (base), bens de capital e bens de consumo?",
+    "verso": "Base/intermediários: insumos para outras atividades; capital: máquinas e equipamentos produtivos; consumo: bens finais duráveis ou não duráveis.",
+    "tipo": "conceito",
+    "tags": [
+      "industria",
+      "tipologia"
+    ]
+  },
+  "CE-GEO-05-FC002": {
+    "card_id": "CE-GEO-05-FC002",
+    "frente": "Quais as matrizes energéticas centrais da 1ª e da 2ª Revoluções Industriais?",
+    "verso": "1ª Revolução (séc. XVIII): carvão mineral e vapor; 2ª Revolução (final séc. XIX): petróleo e eletricidade.",
+    "tipo": "comparacao",
+    "tags": [
+      "revolucoes-industriais"
+    ]
+  },
+  "CE-GEO-05-FC003": {
+    "card_id": "CE-GEO-05-FC003",
+    "frente": "Compare Fordismo e Toyotismo em 3 palavras-chave cada.",
+    "verso": "Fordismo: rigidez, estoques altos, produção em massa. Toyotismo: flexibilidade, just-in-time (estoques mínimos), trabalhador polivalente.",
+    "tipo": "comparacao",
+    "tags": [
+      "fordismo",
+      "toyotismo"
+    ]
+  },
+  "CE-GEO-05-FC004": {
+    "card_id": "CE-GEO-05-FC004",
+    "frente": "Qual o principal fator locacional dos tecnopolos?",
+    "verso": "Proximidade de universidades, centros de P&D, mão de obra altamente qualificada e infraestrutura informacional.",
+    "tipo": "conceito",
+    "tags": [
+      "tecnopolos",
+      "localizacao"
+    ]
+  },
+  "CE-GEO-06-Q003": {
+    "questao_id": "CE-GEO-06-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A expansão recente das energias eólica e solar fotovoltaica no Nordeste brasileiro, inclusive no Maranhão, representa um avanço relevante na descarbonização. Contudo, um desafio técnico inerente a essas duas fontes que exige investimentos em redes de transmissão e armazenamento é a",
+    "alternativas": {
+      "A": "emissão massiva de enxofre durante a operação das turbinas.",
+      "B": "dependência exclusiva de jazidas de carvão mineral.",
+      "C": "produção de rejeitos radioativos de alta persistência.",
+      "D": "intermitência na geração, uma vez que dependem da variabilidade horária e sazonal dos ventos e da radiação solar.",
+      "E": "impossibilidade física de conexão ao Sistema Interligado Nacional (SIN)."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "A geração eólica e solar varia com as condições naturais. Redes, gestão da demanda, previsão, armazenamento ou fontes complementares podem contribuir para o equilíbrio do sistema.",
+    "analise_distratores": {
+      "A": "Enxofre/chuva ácida associam-se ao carvão e derivados de petróleo.",
+      "B": "São fontes renováveis independentes de carvão.",
+      "C": "Rejeitos radioativos pertencem à energia nuclear.",
+      "E": "Ambas integram plenamente o SIN."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Energia: importância, conceitos, modelos e fontes"
+  },
+  "CE-GEO-06-Q004": {
+    "questao_id": "CE-GEO-06-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "No mercado financeiro globalizado, fluxos de capitais circulam em tempo real entre praças financeiras como Nova York, Londres, Tóquio e São Paulo. A diferença essencial entre o Investimento Estrangeiro Direto (IED) e o capital especulativo reside no fato de que o capital especulativo",
+    "alternativas": {
+      "A": "destina-se obrigatoriamente à construção de rodovias e usinas hidrelétricas de longo prazo.",
+      "B": "busca rentabilidade financeira de curto prazo em ações, títulos públicos e moedas, apresentando elevada volatilidade e rápida saída em momentos de crise.",
+      "C": "não utiliza redes de telecomunicações nem sistemas informatizados.",
+      "D": "é proibido em todos os países emergentes desde a década de 1990.",
+      "E": "corresponde exclusivamente a remessas de trabalhadores migrantes para suas famílias."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Estratégias especulativas buscam ganhos com variações de preços, juros ou câmbio. Investimento direto caracteriza relação de influência ou controle duradouro; não exige construção de nova fábrica, e nem todo investimento em carteira é especulativo.",
+    "analise_distratores": {
+      "A": "Investir em infraestrutura pode envolver capital de longo prazo, mas não define estratégias especulativas.",
+      "C": "Depende integralmente das redes digitais globais.",
+      "D": "Não há proibição universal. Regulação varia entre Estados e períodos.",
+      "E": "Remessas de migrantes são transferências pessoais, não capital financeiro especulativo."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Expansão atual do capitalismo e fluxos de capitais/transnacionais"
+  },
+  "CE-GEO-06-Q005": {
+    "questao_id": "CE-GEO-06-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Sobre a mundialização da sociedade de consumo e o fenômeno da 'glocalização' na globalização cultural, é correto afirmar que",
+    "alternativas": {
+      "A": "a difusão de marcas e padrões de consumo globais elimina todas as línguas e manifestações culturais regionais em uma geração.",
+      "B": "o consumo globalizado reduziu o volume de resíduos sólidos e a pressão sobre recursos naturais.",
+      "C": "o fluxo turístico internacional restringe-se apenas a viagens domésticas dentro de um mesmo município.",
+      "D": "processos globais interagem com especificidades locais, gerando tanto tendências de padronização do consumo quanto adaptações, hibridismos e reafirmações identitárias locais.",
+      "E": "apenas países da Europa Ocidental participam da circulação mundial de mercadorias."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "A globalização cultural não produz apenas homogeneização mecânica; envolve tensão permanente entre o global e o local (glocalização), com adaptações de mercado e resistências culturais.",
+    "analise_distratores": {
+      "A": "Exagero determinista; culturas locais resistem e se ressignificam.",
+      "B": "A sociedade de consumo ampliou a extração de recursos e a geração de resíduos.",
+      "C": "Turismo internacional é um dos maiores fluxos globais de serviços.",
+      "E": "Ásia Oriental, América do Norte e emergentes são atores centrais."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Fluxo de turistas e mundialização do consumo"
+  },
+  "CE-GEO-06-EXP-Q001": {
+    "questao_id": "CE-GEO-06-EXP-Q001",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão inédita de treino; não oficial FCC",
+    "enunciado": "Um grupo estrangeiro adquire 30% do poder de voto de uma empresa já existente, sem construir nova planta. Segundo a metodologia de investimento direto do Banco Central, a situação",
+    "alternativas": {
+      "A": "não pode ser investimento direto porque não houve construção.",
+      "B": "pode configurar relação de investimento direto pela participação no poder de voto.",
+      "C": "é obrigatoriamente remessa familiar.",
+      "D": "corresponde exclusivamente à exportação de mercadorias.",
+      "E": "é necessariamente investimento especulativo de curtíssimo prazo."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "O critério estatístico considera influência duradoura, com referência de pelo menos 10% dos votos; não exige planta nova.",
+    "analise_distratores": {
+      "A": "Aquisição de empresa existente também pode configurar investimento direto.",
+      "C": "Não é transferência pessoal.",
+      "D": "Trata-se de relação de investimento.",
+      "E": "A participação não determina finalidade especulativa."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Expansão atual do capitalismo e fluxos de capitais/transnacionais"
+  },
+  "CE-GEO-06-FC001": {
+    "card_id": "CE-GEO-06-FC001",
+    "frente": "Qual a diferença entre Matriz Energética e Matriz Elétrica?",
+    "verso": "Energética = todas as fontes para todos os usos (transportes, calor, eletricidade); Elétrica = apenas geração de energia elétrica.",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "energia",
+      "matriz"
+    ]
+  },
+  "CE-GEO-06-FC003": {
+    "card_id": "CE-GEO-06-FC003",
+    "frente": "Qual a diferença entre IED e capital especulativo?",
+    "verso": "IED envolve influência duradoura (critério estatístico de pelo menos 10% dos votos); capital especulativo procura ganhos com variações financeiras, sem ser sinônimo de todo investimento em carteira.",
+    "tipo": "comparacao",
+    "tags": [
+      "capitais",
+      "globalizacao"
+    ]
+  },
+  "CE-GEO-06-EXP-FC007": {
+    "card_id": "CE-GEO-06-EXP-FC007",
+    "frente": "Estoque e fluxo de capital?",
+    "verso": "Estoque: posição numa data; fluxo: transações durante um período.",
+    "tipo": "conceito",
+    "tags": [
+      "geografia-humana",
+      "ce-geo-06"
+    ]
+  },
+  "CE-GEO-07-Q001": {
+    "questao_id": "CE-GEO-07-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A chamada Revolução Verde, difundida a partir da segunda metade do século XX em países periféricos, transformou profundamente o espaço agrário mundial. Sobre seus efeitos socioespaciais e ambientais, é correto afirmar que",
+    "alternativas": {
+      "A": "elevou significativamente a produtividade agrícola por meio de sementes selecionadas, fertilizantes químicos, agrotóxicos e mecanização, mas favoreceu a concentração fundiária, o êxodo rural e a dependência tecnológica.",
+      "B": "eliminou completamente a fome mundial ao distribuir terras igualmente aos camponeses.",
+      "C": "proibiu o uso de insumos petroquímicos e priorizou exclusivamente a agroecologia tradicional.",
+      "D": "reduziu a integração entre agricultura e indústria ao isolar o campo das redes financeiras.",
+      "E": "impediu a expansão da fronteira agrícola sobre biomas tropicais como o Cerrado."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "O pacote de variedades melhoradas, insumos, pesquisa e irrigação elevou rendimentos em muitos contextos. Em estruturas desiguais, pôde favorecer concentração de recursos e mudanças no trabalho, além de impactos ambientais; efeitos não são universais.",
+    "analise_distratores": {
+      "B": "A fome persistiu por desigualdade de acesso e renda, não apenas por volume produtivo.",
+      "C": "Pelo contrário: baseou-se intensamente em fertilizantes sintéticos e agrotóxicos.",
+      "D": "Aprofundou a formação dos Complexos Agroindustriais (CAIs).",
+      "E": "A correção de solos e sementes adaptadas viabilizou justamente a expansão sobre o Cerrado."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Modernização agrícola e Revolução Verde"
+  },
+  "CE-GEO-07-Q003": {
+    "questao_id": "CE-GEO-07-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Um sistema agrícola tradicional típico de regiões densamente povoadas do Sul e Sudeste Asiático, caracterizado por pequenas propriedades, intensa utilização de mão de obra familiar, aproveitamento de encostas em terraços e elevada produtividade na rizicultura irrigada, denomina-se",
+    "alternativas": {
+      "A": "pecuária ultraextensiva de savana.",
+      "B": "plantation colonial.",
+      "C": "agricultura itinerante de coivara.",
+      "D": "agricultura de jardinagem.",
+      "E": "dry farming norte-americano."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "A agricultura de jardinagem asiática combina parcelas pequenas, trabalho humano muito intensivo, terraceamento/irrigação e altíssima produtividade por hectare (sobretudo arroz).",
+    "analise_distratores": {
+      "A": "Refere-se à criação extensiva de gado.",
+      "B": "Plantation baseia-se em latifúndio monocultor de exportação.",
+      "C": "Cultivos itinerantes incluem períodos de pousio e não se definem pelo uso intensivo de parcelas irrigadas permanentes.",
+      "E": "Técnica de conservação de umidade em regiões semiáridas temperadas."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Histórico, relações de produção e sistemas agrícolas"
+  },
+  "CE-GEO-07-Q004": {
+    "questao_id": "CE-GEO-07-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "No comércio agrícola internacional contemporâneo, uma das principais fontes de conflito entre países centrais (como Estados Unidos e União Europeia) e países agroexportadores periféricos/emergentes na OMC decorre",
+    "alternativas": {
+      "A": "da ausência total de produção agrícola nos Estados Unidos e na Europa.",
+      "B": "do fim completo da Política Agrícola Comum (PAC) na União Europeia na década de 1960.",
+      "C": "da recusa dos países periféricos em exportar commodities agrícolas.",
+      "D": "da proibição de exportação de soja pelo Brasil desde 1995.",
+      "E": "de subsídios e medidas comerciais que, conforme o desenho e a aplicação, podem alterar as condições de concorrência internacional."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "Apoios públicos e medidas comerciais podem influenciar custos, renda e concorrência. Medidas fitossanitárias não são automaticamente ilegítimas; é necessário avaliar suas características.",
+    "analise_distratores": {
+      "A": "EUA e UE são gigantes produtores e exportadores agrícolas.",
+      "B": "A PAC foi criada justamente na década de 1960 e segue ativa.",
+      "C": "Países periféricos/emergentes dependem fortemente da exportação de commodities.",
+      "D": "Não existe proibição geral de exportação de soja pelo Brasil desde 1995."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Agropecuária em países centrais e periféricos; complexos agroindustriais"
+  },
+  "CE-GEO-07-Q005": {
+    "questao_id": "CE-GEO-07-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A consolidação dos Complexos Agroindustriais (CAIs) altera a relação clássica entre campo e cidade na medida em que",
+    "alternativas": {
+      "A": "torna a propriedade rural autossuficiente, dispensando máquinas, bancos e agroindústrias.",
+      "B": "restringe a produção agrícola exclusivamente ao autoconsumo familiar.",
+      "C": "elimina o trabalho assalariado urbano e restaura relações feudais de servidão.",
+      "D": "impede a atuação de empresas tradings na comercialização de grãos.",
+      "E": "articula a produção agropecuária a insumos, equipamentos, processamento, distribuição, crédito e logística, reorganizando as relações campo–cidade."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "Complexos agroindustriais integram etapas antes, durante e após a produção, com relações de coordenação e poder variáveis.",
+    "analise_distratores": {
+      "A": "Descreve o oposto: dependência máxima de insumos industriais e crédito.",
+      "B": "Voltado prioritariamente ao mercado e à indústria.",
+      "C": "Não restaura feudalismo; amplia o assalariamento técnico e serviços urbanos ligados ao campo.",
+      "D": "Tradings são peças centrais dos CAIs."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Agropecuária em países centrais e periféricos; complexos agroindustriais"
+  },
+  "CE-GEO-07-EXP-Q006": {
+    "questao_id": "CE-GEO-07-EXP-Q006",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão inédita de treino; não oficial FCC",
+    "enunciado": "Uma política sanitária restringe um produto agrícola importado. Para avaliar se é barreira protecionista indevida, deve-se",
+    "alternativas": {
+      "A": "considerar toda restrição sanitária ilegal.",
+      "B": "examinar justificativa, evidência, regras e aplicação da medida.",
+      "C": "assumir que apenas países periféricos subsidiam.",
+      "D": "ignorar risco à saúde.",
+      "E": "concluir que comércio agrícola dispensa instituições."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Medidas sanitárias podem ter finalidade legítima; seu desenho e aplicação determinam avaliação.",
+    "analise_distratores": {
+      "A": "Há medidas de proteção sanitária legítimas.",
+      "C": "Subsídios ocorrem em diferentes economias.",
+      "D": "Risco sanitário é relevante.",
+      "E": "Comércio possui regras e instituições."
+    },
+    "dificuldade": "avancada",
+    "subtopico": "Agropecuária em países centrais e periféricos; complexos agroindustriais"
+  },
+  "CE-GEO-07-FC006": {
+    "card_id": "CE-GEO-07-FC006",
+    "frente": "Quais as 3 marcas históricas do sistema de Plantation?",
+    "verso": "Latifúndio, monocultura voltada à exportação e uso histórico de trabalho escravo ou precarizado.",
+    "tipo": "conceito",
+    "tags": [
+      "plantation"
+    ]
+  },
+  "CE-GEO-07-EXP-FC013": {
+    "card_id": "CE-GEO-07-EXP-FC013",
+    "frente": "Segurança alimentar equivale à produção total?",
+    "verso": "Não. Depende de acesso, renda, qualidade e regularidade.",
+    "tipo": "conceito",
+    "tags": [
+      "geografia-humana",
+      "ce-geo-07"
+    ]
+  },
+  "CE-GEO-08-Q001": {
+    "questao_id": "CE-GEO-08-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Na Geografia Urbana contemporânea, a distinção entre os conceitos de 'megacidade' e 'cidade global' baseia-se em critérios diferentes. Assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Megacidade refere-se exclusivamente ao critério demográfico (aglomerações com 10 milhões ou mais de habitantes), enquanto cidade global define-se pelo papel funcional de comando econômico, financeiro e informacional na rede mundial.",
+      "B": "Cidade global é toda cidade com 10 milhões ou mais de habitantes, independentemente de sua relevância financeira internacional.",
+      "C": "Megacidade designa apenas cidades europeias com menos de 1 milhão de habitantes.",
+      "D": "Ambos os termos são sinônimos perfeitos e exigem população superior a 20 milhões de pessoas.",
+      "E": "Cidade global refere-se unicamente à extensão territorial física da zona rural do município."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Megacidade é conceito quantitativo (ONU: 10 milhões ou mais de habitantes); Cidade Global (Saskia Sassen) é conceito qualitativo ligado à concentração de sedes transnacionais, finanças e serviços avançados.",
+    "analise_distratores": {
+      "B": "Confunde os dois conceitos.",
+      "C": "Falso; a maioria das megacidades hoje está na Ásia, América Latina e África.",
+      "D": "Não são sinônimos.",
+      "E": "Absurdo conceitual."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Formação, dinâmicas, características e transformações das cidades"
+  },
+  "CE-GEO-08-Q004": {
+    "questao_id": "CE-GEO-08-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "O crescimento horizontal contínuo das cidades de São Luís, São José de Ribamar e Paço do Lumiar, a ponto de tornar praticamente imperceptíveis no espaço construído os limites municipais entre suas malhas urbanas, exemplifica o fenômeno da",
+    "alternativas": {
+      "A": "desertificação.",
+      "B": "conurbação.",
+      "C": "insularidade isolada.",
+      "D": "desindustrialização primária.",
+      "E": "subducção urbana."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Conurbação é a unificação física das manchas urbanas de dois ou mais municípios contíguos, formando um tecido urbano contínuo.",
+    "analise_distratores": {
+      "A": "Processo ambiental de degradação de solos em regiões áridas/semiáridas.",
+      "C": "Inexiste como conceito de integração urbana.",
+      "D": "Termo alheio à junção física urbana.",
+      "E": "Termo tectônico (geologia), sem relação com urbanização."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Formação, dinâmicas, características e transformações das cidades"
+  },
+  "CE-GEO-08-Q005": {
+    "questao_id": "CE-GEO-08-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Na análise da economia urbana dos países subdesenvolvidos formulada por Milton Santos ('circuito superior' e 'circuito inferior'), o chamado circuito inferior caracteriza-se por",
+    "alternativas": {
+      "A": "atividades de pequena escala, baixa capitalização, uso intensivo de trabalho e forte presença da informalidade, voltadas ao atendimento direto da população de menor renda.",
+      "B": "atividades de capital intensivo, alta tecnologia, crédito bancário formal e controle por grandes corporações.",
+      "C": "operações exclusivas em bolsas de valores internacionais e bancos de investimento.",
+      "D": "monopólio estatal sobre serviços de telecomunicações por satélite.",
+      "E": "ausência total de circulação monetária nas cidades."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Os circuitos se diferenciam por escala, capital, técnica, crédito e organização, mas são articulados; informalidade não é sinônimo perfeito de circuito inferior.",
+    "analise_distratores": {
+      "B": "Descreve o circuito superior da economia urbana.",
+      "C": "Pertence ao circuito superior / finanças globais.",
+      "D": "Não define o circuito inferior.",
+      "E": "O circuito inferior opera intensamente com dinheiro vivo/pequeno crédito local."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Economia e serviços"
+  },
+  "CE-GEO-08-FC002": {
+    "card_id": "CE-GEO-08-FC002",
+    "frente": "O que é Conurbação?",
+    "verso": "Junção física das manchas urbanas de dois ou mais municípios vizinhos pelo crescimento horizontal contínuo.",
+    "tipo": "conceito",
+    "tags": [
+      "conurbacao"
+    ]
+  },
+  "CE-GEO-08-EXP-FC014": {
+    "card_id": "CE-GEO-08-EXP-FC014",
+    "frente": "Qual a proporção urbana brasileira no Censo 2022?",
+    "verso": "87,4%, segundo a classificação utilizada pelo IBGE.",
+    "tipo": "conceito",
+    "tags": [
+      "geografia-humana",
+      "ce-geo-08"
+    ]
+  },
+  "CE-GEO-09-Q001": {
+    "questao_id": "CE-GEO-09-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "No debate sobre o crescimento populacional do pós-Segunda Guerra Mundial, duas correntes opuseram-se quanto à relação entre demografia e desenvolvimento econômico. Assinale a alternativa que caracteriza CORRETAMENTE a teoria Reformista (ou Marxista).",
+    "alternativas": {
+      "A": "Sustenta que a população cresce em progressão geométrica e os alimentos em progressão aritmética, exigindo abstinência moral.",
+      "B": "Afirma que o elevado número de filhos é a causa direta da pobreza no Sul Global, defendendo controle rígido da natalidade.",
+      "C": "enfatiza a influência da desigualdade social e das condições de acesso à educação, saúde e direitos sobre a fecundidade, defendendo reformas socioeconômicas.",
+      "D": "Defende que apenas o esgotamento imediato dos recursos naturais determina o número de habitantes de um país.",
+      "E": "Propõe a proibição legal de migrações internacionais para conter o crescimento urbano."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Abordagens reformistas criticam a causalidade neomalthusiana e enfatizam condições sociais e desigualdades na explicação da fecundidade; não é causalidade universal única.",
+    "analise_distratores": {
+      "A": "Descreve a teoria Malthusiana clássica (1798).",
+      "B": "Descreve a teoria Neomalthusiana.",
+      "D": "Aproxima-se de uma leitura caricata do ecomalthusianismo.",
+      "E": "Não corresponde à teoria reformista."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Dinâmica, crescimento, distribuição, estrutura e teorias demográficas"
+  },
+  "CE-GEO-09-Q002": {
+    "questao_id": "CE-GEO-09-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "No modelo da Transição Demográfica, a segunda fase é marcada por uma forte aceleração do crescimento vegetativo (explosão demográfica). Esse fenômeno ocorre porque, nessa etapa,",
+    "alternativas": {
+      "A": "a taxa de natalidade despenca imediatamente antes de qualquer melhoria na saúde pública.",
+      "B": "a taxa de mortalidade cai rapidamente devido a avanços sanitários e médicos, enquanto a taxa de natalidade permanece elevada por mais tempo.",
+      "C": "a mortalidade infantil aumenta abruptamente e supera a taxa de natalidade.",
+      "D": "o saldo migratório externo anula completamente os nascimentos internos.",
+      "E": "a expectativa de vida cai para menos de 35 anos."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Na Fase 2 da transição demográfica, vacinas, antibióticos e saneamento derrubam rapidamente a mortalidade, mas os padrões culturais/familiares de natalidade alta demoram mais a cair, abrindo o hiato de crescimento.",
+    "analise_distratores": {
+      "A": "A queda da natalidade ocorre principalmente na Fase 3.",
+      "C": "Ocorre o inverso: a mortalidade cai.",
+      "D": "Crescimento vegetativo depende apenas de natalidade e mortalidade, não de migração.",
+      "E": "A expectativa de vida aumenta significativamente."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Dinâmica, crescimento, distribuição, estrutura e teorias demográficas"
+  },
+  "CE-GEO-09-Q003": {
+    "questao_id": "CE-GEO-09-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Imagine moradores de Paço do Lumiar e São José de Ribamar deslocam-se diariamente pela manhã para trabalhar ou estudar em São Luís, retornando às suas residências no fim do dia. Na Geografia da População, esse deslocamento cotidiano é classificado como movimento",
+    "alternativas": {
+      "A": "êxodo rural.",
+      "B": "de transumância.",
+      "C": "pendular.",
+      "D": "fuga de cérebros (brain drain).",
+      "E": "migração de retorno definitiva."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Movimento pendular é deslocamento recorrente entre residência e trabalho/estudo sem mudança de residência habitual.",
+    "analise_distratores": {
+      "A": "Êxodo rural é migração do campo para a cidade.",
+      "B": "Transumância designa classicamente deslocamento periódico de rebanhos e pastores.",
+      "D": "Emigração de profissionais altamente qualificados para outros países.",
+      "E": "Retorno definitivo à região de origem."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Movimentos migratórios"
+  },
+  "CE-GEO-09-Q004": {
+    "questao_id": "CE-GEO-09-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Para transportar grande volume de granéis por longa distância terrestre, supondo infraestrutura disponível e alta utilização da capacidade, tende a apresentar economia de escala o modal",
+    "alternativas": {
+      "A": "rodoviário, por ser sempre mais barato que o ferroviário acima de 1.000 km.",
+      "B": "ferroviário, pela capacidade de transportar grandes volumes; a hidrovia também pode ser vantajosa onde disponível.",
+      "C": "aeroviário, pelo baixo custo energético por tonelada transportada.",
+      "D": "transporte individual por motocicletas.",
+      "E": "dutoviário, exclusivo para grãos sólidos secos sem uso de fluidos."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Ferrovias e hidrovias frequentemente oferecem economia de escala para granéis. A comparação depende de distância, terminais, utilização, transbordo e outros custos; não existe limiar universal.",
+    "analise_distratores": {
+      "A": "O rodoviário é mais competitivo em curtas distâncias e cargas fracionadas.",
+      "C": "Aeroviário tem o maior custo por tonelada.",
+      "D": "Inviável para commodities.",
+      "E": "Dutoviário destina-se principalmente a líquidos, gases e minério em polpa (minerodutos)."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Transportes, comunicações e geografia das redes"
+  },
+  "CE-GEO-09-FC002": {
+    "card_id": "CE-GEO-09-FC002",
+    "frente": "Por que ocorre explosão demográfica na Fase 2 da Transição Demográfica?",
+    "verso": "Porque a taxa de mortalidade cai rapidamente (saúde/saneamento), enquanto a natalidade demora mais a cair.",
+    "tipo": "conceito",
+    "tags": [
+      "transicao-demografica"
+    ]
+  },
+  "CE-GEO-09-EXP-FC011": {
+    "card_id": "CE-GEO-09-EXP-FC011",
+    "frente": "Refugiado e deslocado interno?",
+    "verso": "Refúgio envolve proteção internacional e critérios legais; deslocado interno permanece no país.",
+    "tipo": "conceito",
+    "tags": [
+      "geografia-humana",
+      "ce-geo-09"
+    ]
+  },
+  "CE-GEO-10-Q002": {
+    "questao_id": "CE-GEO-10-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Durante episódios intensos do fenômeno oceânico-atmosférico El Niño (aquecimento anômalo das águas superficiais do Oceano Pacífico Equatorial), observa-se com maior frequência no território brasileiro",
+    "alternativas": {
+      "A": "inversão completa: chuvas extremas no Semiárido nordestino e seca severa no Rio Grande do Sul.",
+      "B": "congelamento permanente da Bacia Amazônica.",
+      "C": "tendência de redução das chuvas (secas) em partes do Norte e do Nordeste e aumento expressivo da pluviosidade na Região Sul.",
+      "D": "extinção das massas de ar tropicais no Atlântico Sul.",
+      "E": "formação de geleiras na Chapada das Mesas."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "El Niño modifica a circulação e pode elevar a probabilidade de redução de chuva em partes do Norte/Nordeste e aumento em setores do Sul. Impactos dependem de estação, região e outros sistemas.",
+    "analise_distratores": {
+      "A": "Descreve o padrão associado à La Niña, não ao El Niño.",
+      "B": "Absurdo climático.",
+      "D": "Falso.",
+      "E": "Absurdo climático."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Clima, vegetação, relevo, geologia e solos"
+  },
+  "CE-GEO-10-Q003": {
+    "questao_id": "CE-GEO-10-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A formação de desertos costeiros hiperáridos em latitudes tropicais, como o Deserto do Atacama (Chile/Peru) e o Deserto do Namibe (África), está diretamente associada à ação de",
+    "alternativas": {
+      "A": "correntes marítimas quentes que provocam chuvas convectivas diárias.",
+      "B": "correntes marítimas frias (como Humboldt e Benguela), que contribuem para resfriar e estabilizar a baixa atmosfera, limitando a convecção profunda.",
+      "C": "ausência de insolação tropical durante o verão.",
+      "D": "degelo contínuo da Floresta Boreal.",
+      "E": "maritimidade úmida associada a monções de verão."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Correntes frias contribuem para inversões e estabilidade atmosférica; a aridez depende também da circulação subtropical e de outros controles. Nevoeiros costeiros podem ocorrer.",
+    "analise_distratores": {
+      "A": "Correntes quentes aumentam umidade e precipitação.",
+      "C": "São regiões de alta insolação.",
+      "D": "Sem relação.",
+      "E": "Monções trazem chuvas torrenciais no verão asiático."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Clima, vegetação, relevo, geologia e solos"
+  },
+  "CE-GEO-10-Q004": {
+    "questao_id": "CE-GEO-10-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Em solos tropicais submetidos a desmatamento e chuvas intensas, a perda de nutrientes solúveis carreados verticalmente pela água de infiltração denomina-se",
+    "alternativas": {
+      "A": "permafrost.",
+      "B": "salinização.",
+      "C": "lixiviação.",
+      "D": "subducção.",
+      "E": "eutrofização glacial."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Lixiviação é a lavagem dos nutrientes minerais do horizonte superficial do solo pela água de percolação.",
+    "analise_distratores": {
+      "A": "Solo permanentemente congelado de altas latitudes.",
+      "B": "Acúmulo de sais típico de irrigação mal drenada em climas secos.",
+      "D": "Processo tectônico.",
+      "E": "Termo inadequado."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Clima, vegetação, relevo, geologia e solos"
+  },
+  "CE-GEO-10-Q005": {
+    "questao_id": "CE-GEO-10-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Sobre o fenômeno do Efeito Estufa, assinale a afirmação cientificamente correta.",
+    "alternativas": {
+      "A": "Trata-se de um mecanismo natural da atmosfera terrestre indispensável à manutenção da temperatura média adequada à vida, cujo agravamento antrópico pela queima de combustíveis fósseis e desmatamento intensifica o aquecimento global.",
+      "B": "Foi criado artificialmente no século XX pela indústria automobilística, não existindo antes da Revolução Industrial.",
+      "C": "É causado exclusivamente pelo buraco na camada de ozônio sobre a Antártida.",
+      "D": "Impede totalmente a entrada da radiação solar na superfície terrestre.",
+      "E": "Reduz a temperatura média global para abaixo de -18 °C."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Sem o efeito estufa natural, a temperatura média da Terra seria cerca de -18 °C; o problema contemporâneo é a intensificação antrópica pelo excesso de GEE.",
+    "analise_distratores": {
+      "B": "Confunde fenômeno natural com sua intensificação antrópica.",
+      "C": "Camada de ozônio (CFCs / UV) e efeito estufa (GEE / infravermelho) são fenômenos distintos.",
+      "D": "A atmosfera deixa passar radiação solar (ondas curtas) e retém parte do calor irradiado (infravermelho).",
+      "E": "-18 °C seria a temperatura SEM efeito estufa."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Recursos naturais e aproveitamento econômico"
+  },
+  "CE-GEO-10-FC006": {
+    "card_id": "CE-GEO-10-FC006",
+    "frente": "Qual a diferença entre Efeito Estufa e Destruição da Camada de Ozônio?",
+    "verso": "Efeito estufa envolve retenção de calor (infravermelho) por GEE (CO₂, CH₄); Camada de ozônio envolve filtragem de raios UV destruída por CFCs.",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "ambiente",
+      "fcc"
+    ]
+  },
+  "CE-GEO-10-EXP-FC007": {
+    "card_id": "CE-GEO-10-EXP-FC007",
+    "frente": "O que significa ΔS=P−ET−Q?",
+    "verso": "Balanço simplificado de armazenamento em bacia; termos na mesma unidade e período.",
+    "tipo": "conceito",
+    "tags": [
+      "geografia-fisica"
+    ],
+    "status": "em_auditoria"
+  },
+  "CE-GEO-11-EXP-Q004": {
+    "questao_id": "CE-GEO-11-EXP-Q004",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — inédita; não é questão oficial FCC",
+    "enunciado": "Segundo a divisão hidrográfica nacional, qual região é a maior totalmente contida no território brasileiro?",
+    "alternativas": {
+      "A": "Amazônica transnacional",
+      "B": "Paraná internacional",
+      "C": "Paraguai internacional",
+      "D": "Tocantins-Araguaia",
+      "E": "Uruguai internacional"
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "A ANA identifica Tocantins-Araguaia como maior região inteiramente brasileira.",
+    "analise_distratores": {
+      "A": "A bacia amazônica ultrapassa fronteiras.",
+      "B": "A bacia do Paraná é transnacional.",
+      "C": "O Paraguai integra sistema transnacional.",
+      "E": "O Uruguai integra sistema transnacional."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Relevo, domínios morfoclimáticos, climatologia, hidrografia e pedologia"
+  },
+  "CE-GEO-11-EXP-Q007": {
+    "questao_id": "CE-GEO-11-EXP-Q007",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — inédita; não é questão oficial FCC",
+    "enunciado": "Uma paisagem campestre do sudoeste gaúcho apresenta areais em contexto úmido. A classificação mais adequada do processo é",
+    "alternativas": {
+      "A": "desertificação obrigatória.",
+      "B": "arenização, cuja dinâmica depende de sedimentos, água, vento e uso.",
+      "C": "permafrost.",
+      "D": "laterização exclusiva.",
+      "E": "orogênese ativa."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Arenização pode ocorrer em ambiente úmido, não se reduz a desertificação de terras secas.",
+    "analise_distratores": {
+      "A": "O contexto não corresponde à definição de desertificação.",
+      "C": "Permafrost é solo ou terreno permanentemente congelado.",
+      "D": "Não descreve o processo.",
+      "E": "Não corresponde à dinâmica sedimentar superficial."
+    },
+    "dificuldade": "avancada",
+    "subtopico": "Recursos naturais, aproveitamento econômico e questões ambientais"
+  },
+  "CE-GEO-11-FC003": {
+    "card_id": "CE-GEO-11-FC003",
+    "frente": "Diferença entre Desertificação e Arenização no Brasil?",
+    "verso": "Desertificação: clima semiárido/seco (Nordeste). Arenização: clima úmido com solos arenosos (Pampa gaúcho).",
+    "tipo": "comparacao",
+    "tags": [
+      "meio-ambiente",
+      "solos"
+    ]
+  },
+  "CE-GEO-11-FC004": {
+    "card_id": "CE-GEO-11-FC004",
+    "frente": "Qual região hidrográfica é a maior totalmente contida no Brasil? Cite uma região com grandes hidrelétricas.",
+    "verso": "Tocantins-Araguaia é a maior inteiramente brasileira; Paraná abriga Itaipu e outras grandes usinas.",
+    "tipo": "conceito",
+    "tags": [
+      "hidrografia"
+    ]
+  },
+  "CE-GEO-11-FC005": {
+    "card_id": "CE-GEO-11-FC005",
+    "frente": "O que é a 'Amazônia Azul'?",
+    "verso": "Expressão para espaços marítimos de interesse e jurisdição brasileira; distingue mar territorial, ZEE e direitos sobre plataforma continental.",
+    "tipo": "conceito",
+    "tags": [
+      "aguas-oceanicas"
+    ]
+  },
+  "CE-GEO-11-FC006": {
+    "card_id": "CE-GEO-11-FC006",
+    "frente": "Por que o Brasil não possui dobramentos modernos?",
+    "verso": "O Brasil não apresenta uma cadeia orogênica jovem ativa comparável aos Andes; há crátons, cinturões antigos, bacias e sismicidade intraplaca.",
+    "tipo": "conceito",
+    "tags": [
+      "geologia-brasil"
+    ]
+  },
+  "CE-GEO-11-EXP-FC012": {
+    "card_id": "CE-GEO-11-EXP-FC012",
+    "frente": "Qual a diferença entre arenização e desertificação?",
+    "verso": "Arenização pode ocorrer em ambiente úmido; desertificação é degradação de terras secas.",
+    "tipo": "conceito",
+    "tags": [
+      "geografia-fisica"
+    ],
+    "status": "em_auditoria"
+  },
+  "CE-GEO-12-Q001": {
+    "questao_id": "CE-GEO-12-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Na regionalização geoeconômica brasileira proposta por Pedro Pinchas Geiger (1967), que divide o país em três grandes complexos regionais (Amazônia, Nordeste e Centro-Sul), o território do Estado do Maranhão",
+    "alternativas": {
+      "A": "está dividido entre o Complexo da Amazônia (porção oeste) e o Complexo do Nordeste (porção centro-leste), pois essa regionalização não se subordina aos limites político-administrativos estaduais.",
+      "B": "pertence integralmente ao Complexo do Centro-Sul por integrar o MATOPIBA.",
+      "C": "pertence integralmente ao Complexo do Nordeste, respeitando rigorosamente as divisas estaduais.",
+      "D": "está excluído dos três complexos por ser área de transição.",
+      "E": "integra a Região Concentrada proposta por Geiger."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "A divisão geoeconômica de Geiger ignora divisas estaduais: o oeste maranhense integra a Amazônia e o restante integra o Nordeste.",
+    "analise_distratores": {
+      "B": "Incorreto.",
+      "C": "Confunde Geiger (1967) com o IBGE (1970).",
+      "D": "Falso.",
+      "E": "Região Concentrada é conceito de Milton Santos e Maria Laura Silveira (2001)."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Ocupação, organização territorial e regionalizações do Brasil"
+  },
+  "CE-GEO-12-Q005": {
+    "questao_id": "CE-GEO-12-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Durante o governo de Juscelino Kubitschek (1956–1961), o Plano de Metas acelerou a industrialização brasileira ao apoiar-se no chamado tripé econômico, constituído pela articulação entre",
+    "alternativas": {
+      "A": "empresas estatais soviéticas e bancos coloniais portugueses.",
+      "B": "exclusivamente cooperativas agrárias indígenas sem capital estrangeiro.",
+      "C": "Estado (infraestrutura e energia), capital privado nacional (bens não duráveis/fornecedores) e capital transnacional (indústria automobilística e bens duráveis).",
+      "D": "apenas pequenas oficinas artesanais rurais.",
+      "E": "privatização imediata da Petrobras e fechamento da indústria automobilística."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "O modelo desenvolvimentista de JK articulou infraestrutura estatal, indústria nacional de base/insumos e entrada maciça de multinacionais de bens de consumo duráveis (sobretudo montadoras).",
+    "analise_distratores": {
+      "A": "Anacronismo geopolítico.",
+      "B": "Incorreto.",
+      "D": "Incorreto.",
+      "E": "Ocorreu o inverso."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Geografia do espaço industrial brasileiro"
+  },
+  "CE-GEO-12-FC001": {
+    "card_id": "CE-GEO-12-FC001",
+    "frente": "Qual a diferença entre os Complexos Regionais (Geiger, 1967) e as Macrorregiões do IBGE?",
+    "verso": "Geiger (Amazônia, NE, Centro-Sul) NÃO respeita divisas estaduais; IBGE (5 regiões) respeita os limites dos estados.",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "regionalizacao",
+      "geiger"
+    ]
+  },
+  "CE-GEO-12-FC006": {
+    "card_id": "CE-GEO-12-FC006",
+    "frente": "Qual foi o 'tripé' da industrialização no Plano de Metas (JK)?",
+    "verso": "Estado (infraestrutura/base) + Capital privado nacional + Capital estrangeiro/multinacionais (bens duráveis/automóveis).",
+    "tipo": "conceito",
+    "tags": [
+      "jk",
+      "industrializacao"
+    ]
+  },
+  "CE-GEO-13-Q001": {
+    "questao_id": "CE-GEO-13-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Analisando a evolução da pirâmide etária brasileira nas últimas décadas até o Censo 2022 (IBGE), observa-se uma mudança estrutural marcante caracterizada",
+    "alternativas": {
+      "A": "pela explosão demográfica rural superior ao crescimento urbano.",
+      "B": "pelo alargamento acelerado da base devido a taxas de fecundidade superiores a 6 filhos por mulher.",
+      "C": "pela redução da expectativa de vida ao nascer para menos de 50 anos.",
+      "D": "pela estagnação do número de adultos e idosos.",
+      "E": "pelo estreitamento progressivo da base (queda da fecundidade e da natalidade) e pelo alargamento do topo (aumento da expectativa de vida e da proporção de idosos)."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "O Brasil concluiu rapidamente sua transição de fecundidade, apresentando estreitamento da base (menos crianças/jovens) e envelhecimento acelerado (topo mais largo).",
+    "analise_distratores": {
+      "A": "O Brasil é > 85% urbano.",
+      "B": "Descreve o Brasil da década de 1950–1960.",
+      "C": "A expectativa de vida aumentou.",
+      "D": "O contingente de idosos é o que mais cresce proporcionalmente."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Geografia da população brasileira"
+  },
+  "CE-GEO-13-Q002": {
+    "questao_id": "CE-GEO-13-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Na formação histórica da estrutura fundiária brasileira, a Lei nº 601/1850 (Lei de Terras) desempenhou papel decisivo para a concentração da propriedade porque",
+    "alternativas": {
+      "A": "criou o conceito de módulo rural e de função social ambiental.",
+      "B": "distribuiu gratuitamente lotes de terras produtivas a todos os trabalhadores libertos em 1850.",
+      "C": "proibiu a existência de grandes latifúndios agroexportadores.",
+      "D": "restringiu a aquisição de terras devolutas à compra, ressalvadas hipóteses legais, dificultando o acesso dos trabalhadores pobres à terra.",
+      "E": "estatizou todas as fazendas de café do Vale do Paraíba."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "O art. 1º restringiu a aquisição de devolutas à compra, ressalvada a faixa de fronteira; a lei também previa legitimação de determinadas posses e revalidação de sesmarias.",
+    "analise_distratores": {
+      "A": "Isso ocorreu apenas no Estatuto da Terra (1964) e na CF/1988.",
+      "B": "Fez exatamente o oposto.",
+      "C": "Consolidou o latifúndio.",
+      "E": "Falso."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Espaço agrário brasileiro: histórico e relações"
+  },
+  "CE-GEO-13-Q004": {
+    "questao_id": "CE-GEO-13-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Nos termos dos arts. 184 a 186 da Constituição Federal de 1988, o imóvel rural que não cumpre sua função social pode, observadas as condições e ressalvas constitucionais e legais, estar sujeito à",
+    "alternativas": {
+      "A": "conversão automática em zona industrial urbana.",
+      "B": "isenção permanente de impostos federais.",
+      "C": "desapropriação por interesse social, para fins de reforma agrária.",
+      "D": "transferência obrigatória para empresas transnacionais.",
+      "E": "proibição de qualquer atividade agrícola por 100 anos."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "O art. 184 prevê desapropriação pela União por interesse social para reforma agrária, observados os arts. 185 e 186 e o regime legal aplicável; não é automática.",
+    "analise_distratores": {
+      "A": "Incorreto.",
+      "B": "Incorreto.",
+      "D": "Incorreto.",
+      "E": "Incorreto."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Espaço agrário brasileiro: histórico e relações"
+  },
+  "CE-GEO-13-EXP-Q001": {
+    "questao_id": "CE-GEO-13-EXP-Q001",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão inédita de treino no padrão FCC; não oficial FCC",
+    "enunciado": "No Censo 2022, a taxa de fecundidade total brasileira foi 1,55 filho por mulher. A interpretação correta é que",
+    "alternativas": {
+      "A": "o número de habitantes necessariamente já diminuiu.",
+      "B": "a fecundidade está abaixo da reposição aproximada, mas estrutura etária e outros componentes influenciam o crescimento.",
+      "C": "a mortalidade foi maior que a natalidade em todo município.",
+      "D": "a população idosa deixou de crescer.",
+      "E": "a natalidade é idêntica à fecundidade."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "A reposição não determina imediatamente crescimento total; importam estrutura, mortalidade e migração.",
+    "analise_distratores": {
+      "A": "Não se infere queda imediata.",
+      "C": "A taxa não demonstra isso.",
+      "D": "Pode ocorrer envelhecimento.",
+      "E": "São medidas distintas."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Geografia da população brasileira"
+  },
+  "CE-GEO-13-FC001": {
+    "card_id": "CE-GEO-13-FC001",
+    "frente": "Quais as duas principais tendências da pirâmide etária brasileira atual?",
+    "verso": "Estreitamento da base (queda da fecundidade < 2,1) e alargamento do topo (envelhecimento populacional).",
+    "tipo": "conceito",
+    "tags": [
+      "populacao-brasil"
+    ]
+  },
+  "CE-GEO-13-FC003": {
+    "card_id": "CE-GEO-13-FC003",
+    "frente": "Quais os 4 requisitos da Função Social da propriedade rural na CF/1988 (Art. 186)?",
+    "verso": "Aproveitamento racional/adequado, preservação do meio ambiente, respeito às leis trabalhistas e exploração que favoreça o bem-estar.",
+    "tipo": "legislacao_dado",
+    "tags": [
+      "funcao-social",
+      "cf88"
+    ]
+  },
+  "CE-GEO-13-EXP-FC002": {
+    "card_id": "CE-GEO-13-EXP-FC002",
+    "frente": "Qual a fecundidade total no Censo 2022?",
+    "verso": "1,55 filho por mulher, segundo divulgação do IBGE em 2025.",
+    "tipo": "conceito",
+    "tags": [
+      "geografia-brasil",
+      "ce-geo-13"
+    ]
+  },
+  "CE-GEO-13-EXP-FC014": {
+    "card_id": "CE-GEO-13-EXP-FC014",
+    "frente": "Qual a categoria de São Luís e Imperatriz na REGIC 2018?",
+    "verso": "São Luís: Capital Regional A; Imperatriz: Capital Regional C.",
+    "tipo": "conceito",
+    "tags": [
+      "geografia-brasil",
+      "ce-geo-13"
+    ]
+  },
+  "CE-GEO-14-Q005": {
+    "questao_id": "CE-GEO-14-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Sobre a exploração energética recente no interior do Estado do Maranhão (região de Santo Antônio dos Lopes e municípios vizinhos), destaca-se a produção de",
+    "alternativas": {
+      "A": "energia geotérmica de vulcões ativos em Caxias.",
+      "B": "carvão mineral antracito de alta profundidade na Ilha de São Luís.",
+      "C": "gás natural na Bacia Sedimentar do Parnaíba, abastecendo complexo termelétrico regional.",
+      "D": "xisto betuminoso na Chapada das Mesas.",
+      "E": "urânio enriquecido no Rio Preguiças."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "A exploração terrestre de gás na Bacia do Parnaíba sustenta atividades termelétricas no interior do estado.",
+    "analise_distratores": {
+      "A": "Não há vulcanismo ativo no Brasil.",
+      "B": "Inexistente.",
+      "D": "Inexistente.",
+      "E": "Inexistente."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Localização, população e economia do Maranhão"
+  },
+  "CE-GEO-14-EXP-Q008": {
+    "questao_id": "CE-GEO-14-EXP-Q008",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão inédita de treino no padrão FCC; não oficial FCC",
+    "enunciado": "A distinção entre parque nacional e área de proteção ambiental, aplicada ao Maranhão, consiste em que",
+    "alternativas": {
+      "A": "ambas as categorias proíbem todas as atividades humanas sem exceção.",
+      "B": "parques nacionais são unidades de uso sustentável.",
+      "C": "APAs não possuem regras de conservação.",
+      "D": "parques nacionais integram proteção integral, enquanto APAs integram uso sustentável, com regimes próprios.",
+      "E": "a criação de APA transfere automaticamente toda propriedade à União."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "O SNUC diferencia categorias de proteção integral e uso sustentável.",
+    "analise_distratores": {
+      "A": "As regras variam.",
+      "B": "Parques são proteção integral.",
+      "C": "APAs possuem normas.",
+      "E": "Não ocorre transferência automática de toda propriedade."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Questões ambientais do Maranhão"
+  },
+  "CE-GEO-14-FC004": {
+    "card_id": "CE-GEO-14-FC004",
+    "frente": "Que conflito de uso da terra é documentado em campos da Baixada?",
+    "verso": "Cercamentos que podem restringir acesso comunitário à pesca e outros recursos; contexto de criação animal.",
+    "tipo": "conceito",
+    "tags": [
+      "baixada-ma",
+      "conflitos"
+    ]
+  },
+  "CE-GEO-14-FC005": {
+    "card_id": "CE-GEO-14-FC005",
+    "frente": "Qual bacia estadual abastece grande parte da Grande São Luís (Sistema Italuís)?",
+    "verso": "Bacia do Rio Itapecuru.",
+    "tipo": "legislacao_dado",
+    "tags": [
+      "hidrografia-ma"
+    ]
+  },
+  "CE-GEO-14-EXP-FC005": {
+    "card_id": "CE-GEO-14-EXP-FC005",
+    "frente": "Qual categoria REGIC 2018 de São Luís e Imperatriz?",
+    "verso": "Capital Regional A e Capital Regional C, respectivamente.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "ce-geo-14"
+    ]
+  },
+  "CE-GEO-14-EXP-FC010": {
+    "card_id": "CE-GEO-14-EXP-FC010",
+    "frente": "Por que os Lençóis Maranhenses não são necessariamente um deserto climático?",
+    "verso": "Dunas coexistem com chuvas sazonais e lagoas de água doce.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "ce-geo-14"
+    ]
+  },
+  "CE-GEO-15-Q001": {
+    "questao_id": "CE-GEO-15-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Na Base Nacional Comum Curricular (BNCC), o desenvolvimento do raciocínio geográfico na educação básica apoia-se em sete princípios fundamentais. O princípio que consiste em relacionar um fenômeno geográfico (por exemplo, a expansão da soja no MATOPIBA) às redes logísticas de transporte, às dinâmicas climáticas e ao mercado internacional denomina-se",
+    "alternativas": {
+      "A": "determinismo linear.",
+      "B": "memorização mnemônica.",
+      "C": "decalque cartográfico.",
+      "D": "isolamento descritivo.",
+      "E": "conexão."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "Na BNCC, o princípio da Conexão busca identificar as interdependências e ligações entre fenômenos físicos e humanos em diferentes escalas.",
+    "analise_distratores": {
+      "A": "Não corresponde a princípio enumerado pela BNCC.",
+      "B": "Memorização não explica relações entre fenômenos.",
+      "C": "Cópia não mobiliza análise das interdependências.",
+      "D": "Isolamento contraria a investigação relacional."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Didática, alfabetização cartográfica, raciocínio geográfico e práticas pedagógicas em sala de aula"
+  },
+  "CE-GEO-15-Q002": {
+    "questao_id": "CE-GEO-15-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Para autores da Cartografia Escolar como Rosângela Doin de Almeida, a 'alfabetização cartográfica' na escola básica tem como objetivo principal",
+    "alternativas": {
+      "A": "eliminar o uso de escalas e coordenadas geográficas das aulas.",
+      "B": "substituir a compreensão dos mapas pela memorização mecânica de todas as capitais mundiais.",
+      "C": "restringir o uso de mapas exclusivamente à 3ª série do Ensino Médio.",
+      "D": "treinar os alunos a copiarem contornos cartográficos em papel vegetal sem interpretar legendas.",
+      "E": "tornar o estudante um leitor crítico e produtor consciente de representações espaciais, trabalhando noções de visão oblíqua/vertical, proporção, legenda e orientação a partir do espaço vivido."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "A alfabetização cartográfica busca formar o leitor de mapas desde os anos iniciais, passando pela construção da maquete/planta da sala de aula até mapas complexos.",
+    "analise_distratores": {
+      "A": "Escala e coordenadas são centrais.",
+      "B": "Ensino mnemônico tradicional.",
+      "C": "Inicia-se desde a Educação Infantil e Anos Iniciais.",
+      "D": "Cópia mecânica criticada pela Didática da Geografia."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Didática, alfabetização cartográfica, raciocínio geográfico e práticas pedagógicas em sala de aula"
+  },
+  "CE-GEO-15-EXP-Q008": {
+    "questao_id": "CE-GEO-15-EXP-Q008",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão inédita de treino no padrão FCC; não oficial FCC",
+    "enunciado": "Uma atividade cartográfica envolve estudante com deficiência visual. A adaptação coerente com a educação inclusiva consiste em",
+    "alternativas": {
+      "A": "oferecer representação tátil e descrição acessível, mantendo o objetivo conceitual e articulando apoios necessários.",
+      "B": "dispensar automaticamente o estudante de toda atividade geográfica.",
+      "C": "substituir o objetivo por tarefa sem relação com mapas.",
+      "D": "transferir integralmente a responsabilidade ao AEE.",
+      "E": "manter o material inacessível para garantir tratamento idêntico."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "A inclusão remove barreiras sem excluir o estudante do currículo.",
+    "analise_distratores": {
+      "B": "Dispensa exclui a aprendizagem.",
+      "C": "A adaptação deve preservar o objetivo.",
+      "D": "A responsabilidade é articulada.",
+      "E": "Igualdade formal não remove barreiras."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Articulação com atribuições docentes (PPP, planejamento e avaliação — Anexo I)"
+  },
+  "CE-GEO-15-FC006": {
+    "card_id": "CE-GEO-15-FC006",
+    "frente": "Como articular sala comum e AEE na educação inclusiva?",
+    "verso": "Promover participação e aprendizagem, remover barreiras e articular recursos e apoios com a equipe.",
+    "tipo": "legislacao_dado",
+    "tags": [
+      "inclusao",
+      "anexo-i"
+    ]
+  }
+}
