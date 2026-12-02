@@ -5,7 +5,7 @@ import snapshots from '../src/content/ca-v02-lote06-legacy.json';
 import first from '../src/content/ca-002-legacy.json';
 import second from '../src/content/ca-v02-lotes02-05-legacy.json';
 test('CA lote 06: preserva cada versão publicada e as chaves', () => {
-  expect(Object.keys(snapshots)).toHaveLength(49);
+  expect(Object.keys(snapshots)).toHaveLength(67);
   for (const id of Object.keys(snapshots)) {
     const item = catalog.items.get(id)!;
     expect(item).toBeDefined();
@@ -25,4 +25,17 @@ test('CA lote 06: preserva cada versão publicada e as chaves', () => {
   expect(catalog.bundle.unidades).toHaveLength(45);
   expect(catalog.bundle.unidades.flatMap(u => u.questoes)).toHaveLength(628);
   expect(catalog.bundle.unidades.flatMap(u => u.flashcards)).toHaveLength(1027);
+});
+
+test('Work GHM: Ramsar não exaustivo, Baixada sazonal e recortes corretos', () => {
+  const ramsar = catalog.items.get('CG-GHM-04-Q002')!;
+  const baixada = catalog.items.get('CG-GHM-02-Q005')!;
+  if (ramsar.kind !== 'question' || baixada.kind !== 'question') throw new Error('questões ausentes');
+  expect(ramsar.data.gabarito).toBe('D');
+  expect(ramsar.data.justificativa_gabarito).toMatch(/não é exaustiva/);
+  expect(baixada.data.gabarito).toBe('C');
+  expect(baixada.data.analise_distratores.A).toMatch(/sazonalidade/);
+  expect(catalog.units.get('CG-GHM-04')!.teoria_md).toContain('2337');
+  expect(catalog.units.get('CG-GHM-03')!.teoria_md).toContain('subsídios sobre produtos');
+  expect(catalog.items.has('CG-GHM-08-CA06-Q001')).toBe(false);
 });

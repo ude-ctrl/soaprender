@@ -989,5 +989,277 @@
       "literatura",
       "maria-firmina"
     ]
+  },
+  "CG-GHM-02-FC002": {
+    "card_id": "CG-GHM-02-FC002",
+    "frente": "Quais duas bacias maranhenses têm destaque para drenagem e abastecimento?",
+    "verso": "Mearim (com Pindaré e Grajaú) e Itapecuru (captação do Sistema Italuís).",
+    "tipo": "conceito",
+    "tags": [
+      "hidrografia",
+      "itapecuru",
+      "mearim"
+    ]
+  },
+  "CG-GHM-02-EXP-FC002": {
+    "card_id": "CG-GHM-02-EXP-FC002",
+    "frente": "Qual bacia sedimentar se destaca no centro-sul?",
+    "verso": "Bacia do Parnaíba.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-02"
+    ]
+  },
+  "CG-GHM-02-EXP-FC003": {
+    "card_id": "CG-GHM-02-EXP-FC003",
+    "frente": "Como se formam as escarpas e topos das chapadas?",
+    "verso": "Dissecação e erosão diferencial de rochas ao longo do tempo.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-02"
+    ]
+  },
+  "CG-GHM-02-EXP-FC004": {
+    "card_id": "CG-GHM-02-EXP-FC004",
+    "frente": "Que solos se associam a saturação hídrica?",
+    "verso": "Gleissolos.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-02"
+    ]
+  },
+  "CG-GHM-02-EXP-FC005": {
+    "card_id": "CG-GHM-02-EXP-FC005",
+    "frente": "Que classe de solo pode apresentar textura muito arenosa?",
+    "verso": "Neossolos Quartzarênicos.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-02"
+    ]
+  },
+  "CG-GHM-03-FC004": {
+    "card_id": "CG-GHM-03-FC004",
+    "frente": "O que é o MATOPIBA e qual município lidera esse polo no Maranhão?",
+    "verso": "Recorte de municípios de MA, TO, PI e BA; Balsas é polo agrícola do sul maranhense.",
+    "tipo": "conceito",
+    "tags": [
+      "matopiba",
+      "economia"
+    ]
+  },
+  "CG-GHM-03-EXP-FC010": {
+    "card_id": "CG-GHM-03-EXP-FC010",
+    "frente": "Onde se destaca a produção de gás natural terrestre?",
+    "verso": "Bacia do Parnaíba, em Santo Antônio dos Lopes e entorno.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-03"
+    ]
+  },
+  "CG-GHM-04-FC005": {
+    "card_id": "CG-GHM-04-FC005",
+    "frente": "Qual a principal UC federal de proteção integral na Amazônia maranhense?",
+    "verso": "Reserva Biológica (Rebio) do Gurupi, localizada no oeste/noroeste sob pressão do Arco do Desmatamento.",
+    "tipo": "conceito",
+    "tags": [
+      "amazonia",
+      "uc"
+    ]
+  },
+  "CG-GHM-04-EXP-FC004": {
+    "card_id": "CG-GHM-04-EXP-FC004",
+    "frente": "Qual o grupo de proteção da APA da Baixada?",
+    "verso": "Uso sustentável.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-04"
+    ]
+  },
+  "CG-GHM-04-EXP-FC008": {
+    "card_id": "CG-GHM-04-EXP-FC008",
+    "frente": "Qual o total quilombola na segunda apuração do Censo 2022?",
+    "verso": "269.168 pessoas.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-04"
+    ]
+  },
+  "CG-GHM-04-Q002": {
+    "questao_id": "CG-GHM-04-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A Convenção de Ramsar reconhece áreas úmidas de importância internacional. Entre os sítios maranhenses documentados pelo MMA, assinale o conjunto correto.",
+    "alternativas": {
+      "A": "Porto do Itaqui, APA do Maracanã e Parque Estadual do Bacanga.",
+      "B": "Parque Nacional da Chapada das Mesas, Reserva Biológica do Gurupi e Parque Estadual do Mirador.",
+      "C": "Parque Nacional dos Lençóis Maranhenses, Terra Indígena Araribóia e Serra do Penitente.",
+      "D": "APA da Baixada Maranhense, APA das Reentrâncias Maranhenses e Parque Estadual Marinho do Parcel de Manuel Luís.",
+      "E": "APA da Baixada Maranhense, Chapada das Mesas e Delta do Parnaíba."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "Os três Sítios Ramsar situados no Maranhão são: APA das Reentrâncias Maranhenses (1993), APA da Baixada Maranhense (2000) e Parque Estadual Marinho do Parcel de Manuel Luís (2000).",
+    "analise_distratores": {
+      "A": "Porto do Itaqui é complexo portuário, não área protegida Ramsar.",
+      "B": "São importantes UCs terrestres do Cerrado e da Amazônia, mas não são Sítios Ramsar.",
+      "C": "Lençóis é Patrimônio Mundial Natural da UNESCO (2024), não Sítio Ramsar.",
+      "E": "Chapada das Mesas não é área úmida Ramsar."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Questões ambientais, conservação da biodiversidade e desenvolvimento sustentável"
+  },
+  "CG-GHM-02-Q005": {
+    "questao_id": "CG-GHM-02-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Sobre o relevo e os solos do centro-sul maranhense — área onde se destaca a Chapada das Mesas e a expansão agrícola associada ao MATOPIBA — é correto afirmar que predominam",
+    "alternativas": {
+      "A": "planícies fluviomarinhas permanentemente alagadas pelas marés do Oceano Atlântico.",
+      "B": "cadeias montanhosas cristalinas de origem tectônica recente, com altitudes superiores a 2.500 metros.",
+      "C": "planaltos e chapadas associados à Bacia Sedimentar do Parnaíba, com solos como Latossolos que podem exigir correção de acidez e manejo.",
+      "D": "solos vulcânicos de alta fertilidade natural que dispensam calagem ou manejo.",
+      "E": "depressões tectônicas áridas cobertas exclusivamente por vegetação de mangue."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Rochas sedimentares e dissecação explicam formas de chapadas; aptidão agrícola depende do diagnóstico do solo, não só da classe.",
+    "analise_distratores": {
+      "A": "Descreve a Planície Costeira / Baixada no norte, não o centro-sul.",
+      "B": "Não há montanhas recentes nem altitudes acima de 2.500 m no Maranhão.",
+      "D": "Latossolos do Cerrado são intemperizados e ácidos, não vulcânicos férteis.",
+      "E": "Mangues são ecossistemas costeiros salobros, inexistentes no interior sul-maranhense."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Relevo, clima, solos e vegetação"
+  },
+  "CG-GHM-03-Q002": {
+    "questao_id": "CG-GHM-03-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Considerando o Censo 2022 e a REGIC 2018, assinale a alternativa correta sobre a população e rede urbana do Maranhão.",
+    "alternativas": {
+      "A": "Imperatriz é o segundo município mais populoso do estado e figura como Capital Regional C na REGIC 2018.",
+      "B": "Balsas possui população superior à de São Luís em razão da expansão da soja no MATOPIBA.",
+      "C": "Timon está geograficamente isolado do Estado do Piauí, não mantendo relações cotidianas com Teresina.",
+      "D": "A Região Metropolitana da Grande São Luís é composta apenas pelo município de São Luís.",
+      "E": "Nenhum município maranhense fora da Ilha do Maranhão ultrapassa 50 mil habitantes."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Imperatriz tem 273.110 habitantes no Censo 2022 e centralidade regional na REGIC 2018; população e hierarquia funcional são indicadores diferentes.",
+    "analise_distratores": {
+      "B": "Balsas tem ~101,7 mil habitantes, contra mais de 1 milhão em São Luís.",
+      "C": "Timon é conurbado a Teresina (PI), formando a RIDE Grande Teresina.",
+      "D": "A Grande Ilha inclui São Luís, São José de Ribamar, Paço do Lumiar e Raposa (além dos demais municípios da RMGSL).",
+      "E": "Vários municípios do continente ultrapassam 100 mil habitantes (Imperatriz, Timon, Caxias, Codó, Açailândia, Bacabal e Balsas)."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Dinâmica demográfica, migrações, urbanização e rede urbana"
+  },
+  "CG-GHM-03-Q004": {
+    "questao_id": "CG-GHM-03-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "No que diz respeito à atuação da fronteira agrícola do MATOPIBA no território maranhense, é correto afirmar que essa expansão ocorre predominantemente",
+    "alternativas": {
+      "A": "nos manguezais das Reentrâncias Maranhenses, voltada ao cultivo irrigado de uvas.",
+      "B": "exclusivamente na Ilha do Maranhão, substituindo toda a área urbana de São Luís.",
+      "C": "nos chapadões do Cerrado do sul e sudeste maranhense, com agricultura empresarial mecanizada de grãos (sobretudo soja) voltada à exportação.",
+      "D": "por meio do extrativismo artesanal de babaçu sem uso de mecanização ou insumos modernos.",
+      "E": "no Delta do Parnaíba, utilizando solos hidromórficos salinos para plantio de trigo."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "O MATOPIBA (Maranhão, Tocantins, Piauí e Bahia) caracteriza-se pela expansão da agricultura altamente tecnificada e mecanizada (soja, milho, algodão) sobre os chapadões do Cerrado.",
+    "analise_distratores": {
+      "A": "Manguezais não são área do MATOPIBA nem de viticultura.",
+      "B": "Absurdo geográfico.",
+      "D": "Extrativismo de babaçu é atividade tradicional da Mata dos Cocais, distinta do modelo empresarial do MATOPIBA.",
+      "E": "Solos salinos do Delta não são área de triticultura do MATOPIBA."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Agricultura, pecuária, extrativismo, indústria, mineração, comércio, serviços e turismo"
+  },
+  "CG-GHM-04-EXP-FC005": {
+    "card_id": "CG-GHM-04-EXP-FC005",
+    "frente": "O que diferencia Ramsar de UNESCO?",
+    "verso": "Ramsar reconhece áreas úmidas; UNESCO inscreve bens de patrimônio mundial.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-04"
+    ]
+  },
+  "CG-GHM-03-Q001": {
+    "questao_id": "CG-GHM-03-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Segundo a descrição da infraestrutura do Porto do Itaqui pela EMAP, sua integração ferroviária é estabelecida",
+    "alternativas": {
+      "A": "diretamente pela Estrada de Ferro Carajás e pela FTL, e indiretamente pela Ferrovia Norte-Sul via Açailândia.",
+      "B": "a Estrada de Ferro Vitória a Minas (EFVM) e a Ferrovia do Aço.",
+      "C": "a Ferrovia Oeste-Leste (FIOL) e o Ramal Ferroviário de Santos.",
+      "D": "exclusivamente rodovias vicinais não pavimentadas, sem acesso ferroviário direto.",
+      "E": "a Hidrovia Tietê-Paraná, diretamente ligada à Baía de São Marcos."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "A EMAP descreve duas ligações diretas (EFC e FTL) e uma indireta (FNS via EFC em Açailândia).",
+    "analise_distratores": {
+      "B": "EFVM e Ferrovia do Aço pertencem à Região Sudeste (MG/ES/RJ).",
+      "C": "FIOL está na Bahia e Santos em São Paulo.",
+      "D": "Contraria exatamente o diferencial multimodal do Itaqui.",
+      "E": "Tietê-Paraná localiza-se no Centro-Sul do Brasil."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Infraestrutura logística: portos e ferrovias"
+  },
+  "CG-GHM-03-Q003": {
+    "questao_id": "CG-GHM-03-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A espacialização das atividades industriais e energéticas no Maranhão apresenta polos regionais bem definidos. Assinale a associação CORRETA entre município/região e atividade produtiva de destaque.",
+    "alternativas": {
+      "A": "Balsas — polo siderúrgico de ferro-gusa e terminal portuário oceânico.",
+      "B": "São Luís — principal polo de produção mecanizada de soja do Cerrado sul-maranhense.",
+      "C": "Imperatriz — grande polo industrial de celulose articulado ao corredor ferroviário rumo ao Porto do Itaqui.",
+      "D": "Açailândia — polo turístico litorâneo das Reentrâncias Maranhenses.",
+      "E": "Barreirinhas — principal entroncamento entre a Ferrovia Norte-Sul e a Estrada de Ferro Carajás."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Imperatriz abriga um dos maiores polos de celulose do Brasil (Suzano), escoando sua produção por ferrovia até o Porto do Itaqui.",
+    "analise_distratores": {
+      "A": "Balsas é polo do agronegócio (soja) no extremo sul, sem porto oceânico nem polo siderúrgico.",
+      "B": "A soja mecanizada concentra-se no sul (Balsas), não na Ilha de São Luís.",
+      "D": "Açailândia fica no interior oeste (polo siderúrgico e entroncamento ferroviário), não no litoral.",
+      "E": "O entroncamento FNS × EFC fica em Açailândia, não em Barreirinhas (litoral oriental / Lençóis)."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Agricultura, pecuária, extrativismo, indústria, mineração, comércio, serviços e turismo"
+  },
+  "CG-GHM-03-Q005": {
+    "questao_id": "CG-GHM-03-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Ao diferenciar as infraestruturas portuárias localizadas na Baía de São Marcos (São Luís), assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O Porto do Itaqui é um porto público administrado pela Empresa Maranhense de Administração Portuária (EMAP), enquanto o Terminal Marítimo de Ponta da Madeira é um terminal privado operado pela Vale para exportação de minério de ferro.",
+      "B": "Tanto o Porto do Itaqui quanto Ponta da Madeira são administrados exclusivamente pela Marinha do Brasil para fins militares.",
+      "C": "O Porto do Itaqui opera apenas transporte fluvial de passageiros entre São Luís e Alcântara.",
+      "D": "O Terminal de Ponta da Madeira localiza-se em Imperatriz, às margens do Rio Tocantins.",
+      "E": "O Porto do Itaqui não movimenta granéis sólidos como a soja devido à baixa profundidade de seus berços."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Itaqui é o porto público organizado gerido pela EMAP (grãos, combustíveis, celulose, fertilizantes); Ponta da Madeira é o terminal de uso privado da Vale para o minério de Carajás.",
+    "analise_distratores": {
+      "B": "Ambos são complexos comerciais/exportadores de grande porte.",
+      "C": "O transporte de ferry/passageiros não resume a função de porto exportador do Itaqui.",
+      "D": "Ponta da Madeira fica em São Luís, na Baía de São Marcos.",
+      "E": "O Itaqui possui berços profundos (12 a 26 m) e bate recordes justamente na movimentação de soja/granéis sólidos."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Infraestrutura logística: portos e ferrovias"
   }
 }

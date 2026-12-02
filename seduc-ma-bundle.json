@@ -15163,6 +15163,18 @@
           "url": "https://whc.unesco.org/en/list/1611/",
           "tipo": "institucional",
           "nivel_autoridade": 3
+        },
+        {
+          "referencia_abnt": "Embrapa. SiBCS — Gleissolos.",
+          "tipo": "institucional",
+          "nivel_autoridade": 3,
+          "url": "https://www.embrapa.br/web/solos/sibcs/classificacao-de-solos/gleissolos"
+        },
+        {
+          "referencia_abnt": "Embrapa. SiBCS — Neossolos.",
+          "tipo": "institucional",
+          "nivel_autoridade": 3,
+          "url": "https://www.embrapa.br/web/solos/sibcs/classificacao-de-solos/neossolos"
         }
       ],
       "sintese_fcc": {
@@ -15338,9 +15350,9 @@
           "gabarito": "C",
           "justificativa_gabarito": "Rochas sedimentares e dissecação explicam formas de chapadas; aptidão agrícola depende do diagnóstico do solo, não só da classe.",
           "analise_distratores": {
-            "A": "Descreve a Planície Costeira / Baixada no norte, não o centro-sul.",
+            "A": "A alternativa é incorreta: não descreve as chapadas do centro-sul. Também não deve ser tomada como definição de toda a Baixada, onde campos inundáveis apresentam sazonalidade; influência de marés em setores estuarinos não torna toda a região permanentemente inundada por água marinha.",
             "B": "Não há montanhas recentes nem altitudes acima de 2.500 m no Maranhão.",
-            "D": "Latossolos do Cerrado são intemperizados e ácidos, não vulcânicos férteis.",
+            "D": "Alta fertilidade sem necessidade de manejo não decorre automaticamente de origem vulcânica ou de uma classe de solo. Nos Latossolos, acidez e nutrientes devem ser diagnosticados; a generalização dispensa indevidamente análise e conservação.",
             "E": "Mangues são ecossistemas costeiros salobros, inexistentes no interior sul-maranhense."
           },
           "dificuldade": "intermediaria",
@@ -15544,8 +15556,8 @@
         },
         {
           "card_id": "CG-GHM-02-FC002",
-          "frente": "Quais duas bacias maranhenses têm destaque para drenagem e abastecimento?",
-          "verso": "Mearim (com Pindaré e Grajaú) e Itapecuru (captação do Sistema Italuís).",
+          "frente": "Como se distinguem Mearim e Itapecuru nos exemplos de drenagem e abastecimento do Maranhão?",
+          "verso": "O sistema do Mearim inclui Pindaré e Grajaú. O Itapecuru é fonte de captação do Sistema Italuís para abastecimento de São Luís.",
           "tipo": "conceito",
           "tags": [
             "hidrografia",
@@ -15605,8 +15617,8 @@
         },
         {
           "card_id": "CG-GHM-02-EXP-FC002",
-          "frente": "Qual bacia sedimentar se destaca no centro-sul?",
-          "verso": "Bacia do Parnaíba.",
+          "frente": "Qual bacia sedimentar se destaca no centro-sul do Maranhão?",
+          "verso": "Bacia sedimentar do Parnaíba; não confundir seus limites geológicos com os da bacia hidrográfica de mesmo nome.",
           "tipo": "conceito",
           "tags": [
             "maranhao",
@@ -15615,8 +15627,8 @@
         },
         {
           "card_id": "CG-GHM-02-EXP-FC003",
-          "frente": "Como se formam as escarpas e topos das chapadas?",
-          "verso": "Dissecação e erosão diferencial de rochas ao longo do tempo.",
+          "frente": "Como a erosão ajuda a explicar as chapadas sedimentares do centro-sul maranhense?",
+          "verso": "A dissecação e a erosão diferencial modelam escarpas e formas residuais; a resistência e a disposição das rochas ajudam a explicar a preservação de topos. Não é uma explicação única para todas as chapadas do Brasil.",
           "tipo": "conceito",
           "tags": [
             "maranhao",
@@ -15625,8 +15637,8 @@
         },
         {
           "card_id": "CG-GHM-02-EXP-FC004",
-          "frente": "Que solos se associam a saturação hídrica?",
-          "verso": "Gleissolos.",
+          "frente": "Dê um exemplo de ordem de solos associada à saturação hídrica e indique um horizonte diagnóstico relevante.",
+          "verso": "Gleissolos: apresentam horizonte glei, ligado a condições de redução. A classificação exige critérios diagnósticos; apenas observar água no solo não basta, e outros solos também podem ser hidromórficos.",
           "tipo": "conceito",
           "tags": [
             "maranhao",
@@ -15635,8 +15647,8 @@
         },
         {
           "card_id": "CG-GHM-02-EXP-FC005",
-          "frente": "Que classe de solo pode apresentar textura muito arenosa?",
-          "verso": "Neossolos Quartzarênicos.",
+          "frente": "Dê um exemplo de subordem de Neossolos com textura arenosa característica.",
+          "verso": "Neossolos Quartzarênicos. Textura arenosa isolada não basta para classificar um perfil: também devem ser observados os demais critérios do SiBCS.",
           "tipo": "conceito",
           "tags": [
             "maranhao",
@@ -15792,6 +15804,18 @@
           "url": "https://whc.unesco.org/en/list/1611/",
           "tipo": "institucional",
           "nivel_autoridade": 3
+        },
+        {
+          "referencia_abnt": "IBGE. Produto Interno Bruto — PIB.",
+          "tipo": "institucional",
+          "nivel_autoridade": 3,
+          "url": "https://www.ibge.gov.br/explica/pib.php"
+        },
+        {
+          "referencia_abnt": "Brasil. Decreto 10.129/2019, art. 1º, RIDE Grande Teresina.",
+          "tipo": "institucional",
+          "nivel_autoridade": 3,
+          "url": "https://presidencia.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d10129.htm"
         }
       ],
       "sintese_fcc": {
@@ -15875,10 +15899,10 @@
           "enunciado": "Segundo a descrição da infraestrutura do Porto do Itaqui pela EMAP, sua integração ferroviária é estabelecida",
           "alternativas": {
             "A": "diretamente pela Estrada de Ferro Carajás e pela FTL, e indiretamente pela Ferrovia Norte-Sul via Açailândia.",
-            "B": "a Estrada de Ferro Vitória a Minas (EFVM) e a Ferrovia do Aço.",
-            "C": "a Ferrovia Oeste-Leste (FIOL) e o Ramal Ferroviário de Santos.",
-            "D": "exclusivamente rodovias vicinais não pavimentadas, sem acesso ferroviário direto.",
-            "E": "a Hidrovia Tietê-Paraná, diretamente ligada à Baía de São Marcos."
+            "B": "pela Estrada de Ferro Vitória a Minas e pela Ferrovia do Aço.",
+            "C": "pela Ferrovia Oeste-Leste e pelo ramal ferroviário de Santos.",
+            "D": "exclusivamente por rodovias vicinais, sem acesso ferroviário direto.",
+            "E": "pela Hidrovia Tietê-Paraná, supostamente ligada diretamente à Baía de São Marcos."
           },
           "gabarito": "A",
           "justificativa_gabarito": "A EMAP descreve duas ligações diretas (EFC e FTL) e uma indireta (FNS via EFC em Açailândia).",
@@ -15907,7 +15931,7 @@
           "justificativa_gabarito": "Imperatriz tem 273.110 habitantes no Censo 2022 e centralidade regional na REGIC 2018; população e hierarquia funcional são indicadores diferentes.",
           "analise_distratores": {
             "B": "Balsas tem ~101,7 mil habitantes, contra mais de 1 milhão em São Luís.",
-            "C": "Timon é conurbado a Teresina (PI), formando a RIDE Grande Teresina.",
+            "C": "Timon, no Maranhão, mantém forte articulação urbana com Teresina, no Piauí. Os dois municípios integram a RIDE da Grande Teresina, que inclui também outros municípios e tem instituição jurídica própria; integração funcional e delimitação legal não são conceitos equivalentes.",
             "D": "A Grande Ilha inclui São Luís, São José de Ribamar, Paço do Lumiar e Raposa (além dos demais municípios da RMGSL).",
             "E": "Vários municípios do continente ultrapassam 100 mil habitantes (Imperatriz, Timon, Caxias, Codó, Açailândia, Bacabal e Balsas)."
           },
@@ -15927,7 +15951,7 @@
             "E": "Barreirinhas — principal entroncamento entre a Ferrovia Norte-Sul e a Estrada de Ferro Carajás."
           },
           "gabarito": "C",
-          "justificativa_gabarito": "Imperatriz abriga um dos maiores polos de celulose do Brasil (Suzano), escoando sua produção por ferrovia até o Porto do Itaqui.",
+          "justificativa_gabarito": "Imperatriz abriga produção industrial de celulose da Suzano. A EMAP documenta seu transporte ferroviário até o terminal no Porto do Itaqui; a associação C descreve esse vínculo produtivo e logístico.",
           "analise_distratores": {
             "A": "Balsas é polo do agronegócio (soja) no extremo sul, sem porto oceânico nem polo siderúrgico.",
             "B": "A soja mecanizada concentra-se no sul (Balsas), não na Ilha de São Luís.",
@@ -15950,10 +15974,10 @@
             "E": "no Delta do Parnaíba, utilizando solos hidromórficos salinos para plantio de trigo."
           },
           "gabarito": "C",
-          "justificativa_gabarito": "O MATOPIBA (Maranhão, Tocantins, Piauí e Bahia) caracteriza-se pela expansão da agricultura altamente tecnificada e mecanizada (soja, milho, algodão) sobre os chapadões do Cerrado.",
+          "justificativa_gabarito": "O item trata da expansão da agricultura empresarial de grãos nas chapadas do Cerrado maranhense, associada a mecanização, insumos e redes de comercialização. O MATOPIBA é um recorte territorial de planejamento com diferentes ambientes e atividades; não equivale exclusivamente a esse modelo produtivo.",
           "analise_distratores": {
-            "A": "Manguezais não são área do MATOPIBA nem de viticultura.",
-            "B": "Absurdo geográfico.",
+            "A": "A alternativa não descreve o padrão de expansão de grãos nas chapadas do Cerrado discutido no enunciado. MATOPIBA é um recorte de planejamento, não um bioma: não se deve deduzir automaticamente que uma área pertence ou não ao recorte apenas porque contém manguezal.",
+            "B": "A expansão no sul e sudeste não se restringe à Ilha do Maranhão, nem substitui toda a área urbana de São Luís.",
             "D": "Extrativismo de babaçu é atividade tradicional da Mata dos Cocais, distinta do modelo empresarial do MATOPIBA.",
             "E": "Solos salinos do Delta não são área de triticultura do MATOPIBA."
           },
@@ -15978,7 +16002,7 @@
             "B": "Ambos são complexos comerciais/exportadores de grande porte.",
             "C": "O transporte de ferry/passageiros não resume a função de porto exportador do Itaqui.",
             "D": "Ponta da Madeira fica em São Luís, na Baía de São Marcos.",
-            "E": "O Itaqui possui berços profundos (12 a 26 m) e bate recordes justamente na movimentação de soja/granéis sólidos."
+            "E": "A EMAP documenta movimentação de grãos e outros granéis sólidos no Itaqui. A negativa absoluta de operação dessas cargas está errada; profundidades e recordes exigem referência operacional e data próprias."
           },
           "dificuldade": "intermediaria",
           "subtopico": "Infraestrutura logística: portos e ferrovias"
@@ -16201,8 +16225,8 @@
         },
         {
           "card_id": "CG-GHM-03-FC004",
-          "frente": "O que é o MATOPIBA e qual município lidera esse polo no Maranhão?",
-          "verso": "Recorte de municípios de MA, TO, PI e BA; Balsas é polo agrícola do sul maranhense.",
+          "frente": "O que é o MATOPIBA? Cite um polo agrícola maranhense desse recorte.",
+          "verso": "Recorte de planejamento que reúne municípios de Maranhão, Tocantins, Piauí e Bahia. Balsas é um exemplo de polo agrícola no sul do Maranhão; não se exige um ranking de liderança.",
           "tipo": "conceito",
           "tags": [
             "matopiba",
@@ -16321,8 +16345,8 @@
         },
         {
           "card_id": "CG-GHM-03-EXP-FC010",
-          "frente": "Onde se destaca a produção de gás natural terrestre?",
-          "verso": "Bacia do Parnaíba, em Santo Antônio dos Lopes e entorno.",
+          "frente": "Em que bacia e região do Maranhão se destaca a produção terrestre de gás natural ensinada nesta unidade?",
+          "verso": "Na Bacia do Parnaíba, na região de Santo Antônio dos Lopes e municípios próximos.",
           "tipo": "conceito",
           "tags": [
             "maranhao",
@@ -16370,7 +16394,7 @@
           ]
         }
       ],
-      "teoria_md": "# 1. População e indicadores demográficos\n\nO Censo 2022 registrou 6.776.699 habitantes no Maranhão, com densidade de 20,56 hab./km², conforme resultados atualizados em dezembro de 2023. O município de Imperatriz registrou 273.110 habitantes. Esses números têm referência censitária e não devem ser apresentados como estimativas de 2026. A população absoluta mede quantidade de residentes; a densidade divide o contingente pela área; a distribuição mostra como as pessoas se localizam.\n\nA transição demográfica envolve mudanças de mortalidade, fecundidade e estrutura etária. A queda de fecundidade pode reduzir o ritmo de crescimento, mas não determina sozinha redução do número de moradores. O saldo migratório e a composição etária também importam. Um município pode receber migrantes e, simultaneamente, perder outros moradores.\n\nA comparação entre indicadores de municípios exige atenção ao tamanho da área, às fronteiras e à data. O número de residentes de São Luís, por exemplo, não equivale à população de toda a sua região metropolitana. Uma concentração urbana formada por vários municípios requer recorte próprio.\n\n# 2. Migração, urbanização e centralidade\n\nA ocupação contemporânea está relacionada à expansão rodoviária, grandes projetos, busca de trabalho, acesso a terras, serviços e redes familiares. Imperatriz reforçou sua centralidade no sudoeste com o eixo da BR-010. São Luís reúne funções administrativas, de comércio, saúde, educação e atividades portuárias. Timon mantém vínculos funcionais com Teresina, no Piauí.\n\nMigração envolve mudança de residência habitual, ao passo que mobilidade pendular descreve deslocamentos recorrentes, como viagens para trabalho ou estudo, sem mudança residencial. Urbanização é aumento da proporção de população urbana; crescimento urbano é aumento do contingente urbano. Não se deve inferir um a partir do outro sem conhecer o total populacional.\n\nA REGIC 2018, publicada pelo IBGE em 2020, classifica São Luís como Capital Regional A e Imperatriz como Capital Regional C. Região Metropolitana da Grande São Luís é recorte jurídico distinto. Chamar a capital de metrópole em sentido coloquial ou legal não a torna integrante do nível Metrópoles da REGIC.\n\nCaxias, Bacabal, Santa Inês, Balsas e outros centros organizam redes diferenciadas de comércio e serviços. A influência funcional depende dos fluxos e da complexidade de funções, não apenas do tamanho populacional.\n\n# 3. Agropecuária, extrativismo e pesca\n\nO sul maranhense, particularmente o eixo de Balsas, insere-se na expansão da agricultura empresarial mecanizada do Cerrado. MATOPIBA é recorte de planejamento que reúne municípios de quatro estados: Maranhão, Tocantins, Piauí e Bahia. Não representa um bioma nem a soma de todo o território dos quatro estados.\n\nSoja, milho e algodão são exemplos de cultivos associados a cadeias comerciais de maior escala. A expansão resulta de pesquisa, crédito, infraestrutura, mercados e condições de relevo e solos, não de fertilidade natural uniforme. O crescimento da produção pode ocorrer por ampliação de área, aumento de produtividade ou ambos.\n\nA pecuária bovina, as unidades familiares, a mandioca, o arroz e outros cultivos têm importância em diferentes municípios. O extrativismo de babaçu relaciona-se à renda de famílias e ao trabalho das quebradeiras de coco. A pesca artesanal em rios, campos inundáveis e litoral conecta economia, cultura e ecologia.\n\nAgricultura familiar é categoria relativa às características da unidade produtiva; agronegócio refere-se à cadeia de produção, insumos, processamento e comercialização. Os conceitos podem se sobrepor. É inadequado atribuir porcentagem de toda produção alimentar ou de todos os empregos a um grupo sem fonte e denominador.\n\n# 4. Indústria, mineração, energia, comércio e serviços\n\nSão Luís concentra atividades industriais e portuárias, incluindo alumina e alumínio. Imperatriz possui produção de celulose; Açailândia relaciona-se à siderurgia e ao entroncamento ferroviário. Santo Antônio dos Lopes e entorno integram o complexo de gás natural terrestre da Bacia do Parnaíba, com geração termelétrica. Esses exemplos não significam especialização exclusiva de cada município.\n\nA mineração de Carajás, no Pará, está integrada à economia maranhense pelo transporte ferroviário e pela exportação em São Luís. É preciso distinguir a origem do minério, o local de transformação industrial e o ponto de embarque. Movimentação de um terminal não equivale automaticamente a produção mineral local.\n\nComércio e serviços atendem consumo, gestão pública, saúde, ensino, transporte e atividades empresariais. Um centro regional pode apresentar grande relevância funcional sem possuir a maior produção industrial do estado.\n\nO PIB mede valor adicionado da produção econômica em um período; PIB por habitante é uma média e não distribuição da renda. Exportação mede valores de bens enviados ao exterior, e tonelagem portuária mede massa movimentada. Nenhum desses indicadores isoladamente prova redução de pobreza ou desigualdade. Para valores monetários, indique ano de referência, preço nominal ou real e fonte. A cifra de PIB sem ano de referência confirmado do bundle anterior não foi mantida.\n\n# 5. Turismo, patrimônio e integração econômica\n\nO Centro Histórico de São Luís integra o Patrimônio Mundial cultural da UNESCO; os Lençóis Maranhenses integram a lista natural desde 2024. A Chapada das Mesas e o Delta do Parnaíba são outros espaços relevantes para turismo de natureza. A distinção cultural/natural é importante: o reconhecimento de um bem não torna todo o município ou toda a região automaticamente patrimônio mundial.\n\nO turismo pode gerar trabalho em hospedagem, alimentação, transporte, guias e serviços. Contudo, a expansão sem planejamento pode pressionar água, resíduos, moradia e ecossistemas frágeis. A capacidade de visitação, normas de unidades de conservação, mobilidade e participação comunitária são elementos da gestão territorial.\n\nPatrimônio cultural, paisagem natural e infraestrutura econômica articulam-se, mas possuem critérios distintos de reconhecimento e proteção. Um sítio protegido pode ter regras específicas para uso público que não se resumem à promoção turística.\n\n# 6. Portos, ferrovias e o corredor Centro-Norte\n\nO Porto do Itaqui é porto público administrado pela EMAP, localizado na Baía de São Marcos. O Terminal Marítimo de Ponta da Madeira é instalação privada operada pela Vale, ligada ao embarque de minério de ferro de Carajás. Outros terminais compõem a rede portuária da região. Não se deve tratar o nome Itaqui como sinônimo de todos os terminais de São Luís.\n\nSegundo a EMAP, o Itaqui tem ligação ferroviária direta com a Estrada de Ferro Carajás (EFC) e a ferrovia FTL. A Ferrovia Norte-Sul (FNS) conecta-se indiretamente ao porto, pelo entroncamento com a EFC em Açailândia. A conexão permite articular cargas de diferentes origens. As cargas podem circular por mais de um terminal e operador, conforme suas características.\n\n![Esquema das conexões diretas EFC e FTL e da ligação indireta da Norte-Sul via Açailândia ao Itaqui.](./media/geografia-maranhao/logistica.svg)\n\nO termo Arco Norte reúne corredores e instalações de exportação na porção setentrional do Brasil. Não é um único porto nem uma única ferrovia. A vantagem logística depende da origem da carga, distância, capacidade, transbordos, tarifas e destino.\n\nA ampliação de infraestrutura favorece fluxos e atividades, mas seus resultados sociais dependem de encadeamentos produtivos, emprego, tributação, políticas públicas e mitigação de impactos. Uma estrada pode integrar mercados distantes e, ainda assim, comunidades próximas terem acesso precário a serviços.\n\nRecuperação: distinga população municipal de área metropolitana; explique a centralidade de Imperatriz e Timon; associe os polos econômicos; compare Itaqui e Ponta da Madeira e descreva a conexão indireta da Norte-Sul."
+      "teoria_md": "# 1. População e indicadores demográficos\n\nO Censo 2022 registrou 6.776.699 habitantes no Maranhão, com densidade de 20,56 hab./km², conforme resultados atualizados em dezembro de 2023. O município de Imperatriz registrou 273.110 habitantes. Esses números têm referência censitária e não devem ser apresentados como estimativas de 2026. A população absoluta mede quantidade de residentes; a densidade divide o contingente pela área; a distribuição mostra como as pessoas se localizam.\n\nA transição demográfica envolve mudanças de mortalidade, fecundidade e estrutura etária. A queda de fecundidade pode reduzir o ritmo de crescimento, mas não determina sozinha redução do número de moradores. O saldo migratório e a composição etária também importam. Um município pode receber migrantes e, simultaneamente, perder outros moradores.\n\nA comparação entre indicadores de municípios exige atenção ao tamanho da área, às fronteiras e à data. O número de residentes de São Luís, por exemplo, não equivale à população de toda a sua região metropolitana. Uma concentração urbana formada por vários municípios requer recorte próprio.\n\n# 2. Migração, urbanização e centralidade\n\nA ocupação contemporânea está relacionada à expansão rodoviária, grandes projetos, busca de trabalho, acesso a terras, serviços e redes familiares. Imperatriz reforçou sua centralidade no sudoeste com o eixo da BR-010. São Luís reúne funções administrativas, de comércio, saúde, educação e atividades portuárias. Timon mantém vínculos funcionais com Teresina, no Piauí.\n\nMigração envolve mudança de residência habitual, ao passo que mobilidade pendular descreve deslocamentos recorrentes, como viagens para trabalho ou estudo, sem mudança residencial. Urbanização é aumento da proporção de população urbana; crescimento urbano é aumento do contingente urbano. Não se deve inferir um a partir do outro sem conhecer o total populacional.\n\nA REGIC 2018, publicada pelo IBGE em 2020, classifica São Luís como Capital Regional A e Imperatriz como Capital Regional C. Região Metropolitana da Grande São Luís é recorte jurídico distinto. Chamar a capital de metrópole em sentido coloquial ou legal não a torna integrante do nível Metrópoles da REGIC.\n\nCaxias, Bacabal, Santa Inês, Balsas e outros centros organizam redes diferenciadas de comércio e serviços. A influência funcional depende dos fluxos e da complexidade de funções, não apenas do tamanho populacional.\n\n# 3. Agropecuária, extrativismo e pesca\n\nO sul maranhense, particularmente o eixo de Balsas, insere-se na expansão da agricultura empresarial mecanizada do Cerrado. MATOPIBA é recorte de planejamento que reúne municípios de quatro estados: Maranhão, Tocantins, Piauí e Bahia. Não representa um bioma nem a soma de todo o território dos quatro estados.\n\nSoja, milho e algodão são exemplos de cultivos associados a cadeias comerciais de maior escala. A expansão resulta de pesquisa, crédito, infraestrutura, mercados e condições de relevo e solos, não de fertilidade natural uniforme. O crescimento da produção pode ocorrer por ampliação de área, aumento de produtividade ou ambos.\n\nA pecuária bovina, as unidades familiares, a mandioca, o arroz e outros cultivos têm importância em diferentes municípios. O extrativismo de babaçu relaciona-se à renda de famílias e ao trabalho das quebradeiras de coco. A pesca artesanal em rios, campos inundáveis e litoral conecta economia, cultura e ecologia.\n\nAgricultura familiar é categoria relativa às características da unidade produtiva; agronegócio refere-se à cadeia de produção, insumos, processamento e comercialização. Os conceitos podem se sobrepor. É inadequado atribuir porcentagem de toda produção alimentar ou de todos os empregos a um grupo sem fonte e denominador.\n\n# 4. Indústria, mineração, energia, comércio e serviços\n\nSão Luís concentra atividades industriais e portuárias, incluindo alumina e alumínio. Imperatriz possui produção de celulose; Açailândia relaciona-se à siderurgia e ao entroncamento ferroviário. Santo Antônio dos Lopes e entorno integram o complexo de gás natural terrestre da Bacia do Parnaíba, com geração termelétrica. Esses exemplos não significam especialização exclusiva de cada município.\n\nA mineração de Carajás, no Pará, está integrada à economia maranhense pelo transporte ferroviário e pela exportação em São Luís. É preciso distinguir a origem do minério, o local de transformação industrial e o ponto de embarque. Movimentação de um terminal não equivale automaticamente a produção mineral local.\n\nComércio e serviços atendem consumo, gestão pública, saúde, ensino, transporte e atividades empresariais. Um centro regional pode apresentar grande relevância funcional sem possuir a maior produção industrial do estado.\n\nPela ótica da produção, o PIB a preços de mercado corresponde à soma dos valores adicionados das atividades a preços básicos, acrescida dos impostos sobre produtos e descontados os subsídios sobre produtos, em determinado período. Valor adicionado é o valor da produção menos o consumo intermediário; não se somam todas as vendas sucessivas da cadeia. PIB por habitante é uma média e não revela, sozinho, como a renda está distribuída. Exportação mede valores de bens enviados ao exterior, e tonelagem portuária mede massa movimentada. Nenhum desses indicadores isoladamente prova redução de pobreza ou desigualdade. Para valores monetários, indique ano de referência, preço nominal ou real e fonte. A cifra de PIB sem ano de referência confirmado do bundle anterior não foi mantida.\n\n# 5. Turismo, patrimônio e integração econômica\n\nO Centro Histórico de São Luís integra o Patrimônio Mundial cultural da UNESCO; os Lençóis Maranhenses integram a lista natural desde 2024. A Chapada das Mesas e o Delta do Parnaíba são outros espaços relevantes para turismo de natureza. A distinção cultural/natural é importante: o reconhecimento de um bem não torna todo o município ou toda a região automaticamente patrimônio mundial.\n\nO turismo pode gerar trabalho em hospedagem, alimentação, transporte, guias e serviços. Contudo, a expansão sem planejamento pode pressionar água, resíduos, moradia e ecossistemas frágeis. A capacidade de visitação, normas de unidades de conservação, mobilidade e participação comunitária são elementos da gestão territorial.\n\nPatrimônio cultural, paisagem natural e infraestrutura econômica articulam-se, mas possuem critérios distintos de reconhecimento e proteção. Um sítio protegido pode ter regras específicas para uso público que não se resumem à promoção turística.\n\n# 6. Portos, ferrovias e o corredor Centro-Norte\n\nO Porto do Itaqui é porto público administrado pela EMAP, localizado na Baía de São Marcos. O Terminal Marítimo de Ponta da Madeira é instalação privada operada pela Vale, ligada ao embarque de minério de ferro de Carajás. Outros terminais compõem a rede portuária da região. Não se deve tratar o nome Itaqui como sinônimo de todos os terminais de São Luís.\n\nSegundo a EMAP, o Itaqui tem ligação ferroviária direta com a Estrada de Ferro Carajás (EFC) e a ferrovia FTL. A Ferrovia Norte-Sul (FNS) conecta-se indiretamente ao porto, pelo entroncamento com a EFC em Açailândia. A conexão permite articular cargas de diferentes origens. As cargas podem circular por mais de um terminal e operador, conforme suas características.\n\n![Esquema das conexões diretas EFC e FTL e da ligação indireta da Norte-Sul via Açailândia ao Itaqui.](./media/geografia-maranhao/logistica.svg)\n\nO termo Arco Norte reúne corredores e instalações de exportação na porção setentrional do Brasil. Não é um único porto nem uma única ferrovia. A vantagem logística depende da origem da carga, distância, capacidade, transbordos, tarifas e destino.\n\nA ampliação de infraestrutura favorece fluxos e atividades, mas seus resultados sociais dependem de encadeamentos produtivos, emprego, tributação, políticas públicas e mitigação de impactos. Uma estrada pode integrar mercados distantes e, ainda assim, comunidades próximas terem acesso precário a serviços.\n\nRecuperação: distinga população municipal de área metropolitana; explique a centralidade de Imperatriz e Timon; associe os polos econômicos; compare Itaqui e Ponta da Madeira e descreva a conexão indireta da Norte-Sul."
     },
     {
       "schema_version": "2.0.0",
@@ -16451,6 +16475,12 @@
           "url": "https://www.gov.br/inss/pt-br/noticias/inss-participa-de-acao-voltada-as-comunidades-indigenas-do-maranhao",
           "tipo": "institucional",
           "nivel_autoridade": 3
+        },
+        {
+          "referencia_abnt": "Ramsar Sites Information Service. Sítio 2337, Estuário do Amazonas e seus Manguezais (designação de 2018).",
+          "tipo": "institucional",
+          "nivel_autoridade": 3,
+          "url": "https://rsis.ramsar.org/ris/2337"
         }
       ],
       "sintese_fcc": {
@@ -16569,11 +16599,11 @@
             "E": "APA da Baixada Maranhense, Chapada das Mesas e Delta do Parnaíba."
           },
           "gabarito": "D",
-          "justificativa_gabarito": "Os três Sítios Ramsar situados no Maranhão são: APA das Reentrâncias Maranhenses (1993), APA da Baixada Maranhense (2000) e Parque Estadual Marinho do Parcel de Manuel Luís (2000).",
+          "justificativa_gabarito": "Baixada Maranhense, Reentrâncias Maranhenses e Parcel de Manuel Luís são sítios Ramsar, portanto D é o conjunto correto entre as alternativas. A lista não é exaustiva: o sítio interestadual Estuário do Amazonas e seus Manguezais, designado em 2018, também abrange o Maranhão. Não confundir um sítio internacional composto por várias áreas com uma única categoria nacional de unidade de conservação.",
           "analise_distratores": {
             "A": "Porto do Itaqui é complexo portuário, não área protegida Ramsar.",
             "B": "São importantes UCs terrestres do Cerrado e da Amazônia, mas não são Sítios Ramsar.",
-            "C": "Lençóis é Patrimônio Mundial Natural da UNESCO (2024), não Sítio Ramsar.",
+            "C": "A alternativa reúne instrumentos e lugares diferentes; a inscrição dos Lençóis no Patrimônio Mundial não transforma automaticamente o conjunto listado em sítios Ramsar. UNESCO e Ramsar podem coexistir, mas uma designação não implica a outra.",
             "E": "Chapada das Mesas não é área úmida Ramsar."
           },
           "dificuldade": "intermediaria",
@@ -16876,8 +16906,8 @@
         },
         {
           "card_id": "CG-GHM-04-FC005",
-          "frente": "Qual a principal UC federal de proteção integral na Amazônia maranhense?",
-          "verso": "Reserva Biológica (Rebio) do Gurupi, localizada no oeste/noroeste sob pressão do Arco do Desmatamento.",
+          "frente": "Qual reserva biológica federal protege remanescentes de floresta amazônica no oeste/noroeste do Maranhão?",
+          "verso": "Reserva Biológica do Gurupi. Sua categoria pertence ao grupo de proteção integral do SNUC.",
           "tipo": "conceito",
           "tags": [
             "amazonia",
@@ -16926,8 +16956,8 @@
         },
         {
           "card_id": "CG-GHM-04-EXP-FC004",
-          "frente": "Qual o grupo de proteção da APA da Baixada?",
-          "verso": "Uso sustentável.",
+          "frente": "A APA da Baixada Maranhense pertence a qual grupo do SNUC?",
+          "verso": "Uso sustentável; a categoria admite utilização regulada e pode abranger terras públicas e privadas.",
           "tipo": "conceito",
           "tags": [
             "maranhao",
@@ -16936,8 +16966,8 @@
         },
         {
           "card_id": "CG-GHM-04-EXP-FC005",
-          "frente": "O que diferencia Ramsar de UNESCO?",
-          "verso": "Ramsar reconhece áreas úmidas; UNESCO inscreve bens de patrimônio mundial.",
+          "frente": "Designação Ramsar e inscrição na Lista do Patrimônio Mundial são a mesma coisa?",
+          "verso": "Não. Ramsar reconhece áreas úmidas de importância internacional; a Lista do Patrimônio Mundial reconhece bens de valor universal excepcional. Os reconhecimentos podem coexistir, e a UNESCO atua também em outros programas.",
           "tipo": "conceito",
           "tags": [
             "maranhao",
@@ -16966,8 +16996,8 @@
         },
         {
           "card_id": "CG-GHM-04-EXP-FC008",
-          "frente": "Qual o total quilombola na segunda apuração do Censo 2022?",
-          "verso": "269.168 pessoas.",
+          "frente": "Qual foi o total de pessoas quilombolas no Maranhão na segunda apuração do Censo 2022?",
+          "verso": "269.168 pessoas; o recorte é o Maranhão, não o total nacional.",
           "tipo": "conceito",
           "tags": [
             "maranhao",
@@ -17035,7 +17065,7 @@
           ]
         }
       ],
-      "teoria_md": "# 1. Pressões ambientais e diversidade territorial\n\nAs questões ambientais do Maranhão variam conforme ecossistemas, atividades produtivas, distribuição da terra e infraestrutura. No oeste amazônico, retirada de vegetação, exploração ilegal de madeira, incêndios e expansão de usos agropecuários podem fragmentar remanescentes e ameaçar a biodiversidade. Na Reserva Biológica do Gurupi, a proteção de florestas relaciona-se também à conectividade ecológica com áreas vizinhas.\n\nNo Cerrado, alterações de uso da terra podem afetar nascentes, infiltração, erosão e qualidade da água. A intensidade dos impactos depende da cobertura, do manejo e das características do solo. A perda de vegetação nativa e a fragmentação de habitats não são consequências inevitáveis de toda atividade agrícola, mas riscos que exigem avaliação e controle.\n\nNa Baixada Maranhense, cheias sazonais sustentam campos alagáveis e usos pesqueiros. Cercamentos e criação extensiva de animais podem gerar disputas de acesso e modificar condições ambientais em determinados locais. No litoral, ocupação urbana, resíduos, alteração de manguezais e pressão sobre recursos pesqueiros constituem outros desafios. Identificar o processo e a escala é melhor que generalizar uma única causa para todo o estado.\n\n# 2. Conservação e desenvolvimento sustentável\n\nBiodiversidade inclui variedade genética, de espécies e de ecossistemas. Conservar não significa apenas contabilizar hectares; a qualidade do habitat, a conectividade, a fiscalização e as condições sociais também importam. Restauração de áreas degradadas e corredores ecológicos podem favorecer processos ambientais, mas resultados dependem de contexto e acompanhamento.\n\nA Lei 9.985/2000 institui o Sistema Nacional de Unidades de Conservação (SNUC). As categorias de proteção integral priorizam preservação, admitindo em regra uso indireto dos recursos naturais, conforme exceções legais. As de uso sustentável conciliam conservação com formas reguladas de utilização.\n\n| Categoria | Grupo | Exemplo maranhense |\n|---|---|---|\n| Parque nacional | Proteção integral | Lençóis Maranhenses e Chapada das Mesas |\n| Reserva biológica | Proteção integral | Gurupi |\n| Área de proteção ambiental | Uso sustentável | Baixada e Reentrâncias Maranhenses |\n\nNão confunda proteção integral com proibição de toda presença humana. Visitação, pesquisa e educação ambiental obedecem a regras que variam por categoria. APA pode abranger terras públicas e privadas e possui normas de uso e ocupação. Desenvolvimento sustentável exige avaliar simultaneamente efeitos econômicos, ambientais e sociais, com horizonte de longo prazo.\n\n# 3. Áreas úmidas, Ramsar e patrimônio mundial\n\nÁreas úmidas incluem ecossistemas em que a presença de água permanente ou sazonal condiciona processos ecológicos. Elas podem armazenar água, abrigar espécies, sustentar pesca e regular fluxos. A inundação natural de campos não é, por si só, degradação.\n\nA Convenção de Ramsar reconhece áreas úmidas de importância internacional. Entre os sítios maranhenses documentados pelo Ministério do Meio Ambiente estão a APA das Reentrâncias Maranhenses (manguezais e estuários), a APA da Baixada Maranhense (campos inundáveis e lagos) e o Parque Estadual Marinho do Parcel de Manuel Luís (ambientes recifais marinhos).\n\n![Quadro conceitual: Ramsar reconhece áreas úmidas; UNESCO reconhece patrimônio mundial; SNUC define categorias nacionais.](./media/geografia-maranhao/reconhecimentos.svg)\n\nO Parque Nacional dos Lençóis Maranhenses foi inscrito no Patrimônio Mundial natural da UNESCO em 2024. O reconhecimento UNESCO, a designação Ramsar e a categoria jurídica de unidade de conservação não são sinônimos. A mesma área pode reunir mais de um reconhecimento, e a designação internacional não substitui as regras nacionais.\n\n# 4. Povos indígenas: diversidade e direitos territoriais\n\nO Maranhão abriga diversos povos indígenas, entre eles Guajajara/Tenetehara, Awá-Guajá, Ka'apor, Krikati e outros povos Timbira. Denominações coletivas não devem apagar diferenças de língua, história, organização social ou território. Terras indígenas como Araribóia, Caru e Alto Turiaçu são referências geográficas importantes.\n\nO Censo 2022 investigou pertencimento indígena e localização da residência; as inovações metodológicas e ampliações de cobertura afetam a comparabilidade com censos anteriores. O governo federal divulgou 57.214 pessoas indígenas no Maranhão em notícia do INSS de 2026 referente ao Censo 2022; outra publicação institucional usa 57.166. Registre o produto estatístico, a edição e o recorte antes de usar valores exatos; não trate a divergência como crescimento populacional.\n\nPessoas indígenas vivem dentro e fora de terras indígenas, em situações urbanas e rurais. O total censitário não equivale ao número de aldeias ou terras demarcadas. A Constituição reconhece direitos originários sobre as terras tradicionalmente ocupadas; o estudo deve distinguir reconhecimento, delimitação, demarcação e proteção efetiva.\n\n# 5. Quilombolas: interpretar dados e territorialidades\n\nO Censo 2022 investigou especificamente a população quilombola pela primeira vez em um levantamento censitário nacional. Na primeira divulgação, o IBGE registrou 269.074 pessoas quilombolas no Maranhão. O portal O Brasil Quilombola apresenta, na segunda apuração, 240.026 residentes fora e 29.142 dentro de territórios oficialmente delimitados, totalizando 269.168.\n\nNa segunda apuração, o Maranhão tem a maior proporção estadual de população quilombola, cerca de 3,97%, e o segundo maior contingente absoluto, após a Bahia. Não confunda posição por percentual com posição por número de pessoas. A primeira divulgação identificou Alcântara com 84,57% da população quilombola, cerca de 84,6%; cite essa edição ao utilizar o percentual.\n\nTerritório quilombola oficialmente delimitado não é necessariamente território titulado. A residência fora de uma área delimitada não retira identidade quilombola. A análise fundiária envolve direitos coletivos, modos de vida, reconhecimento, regularização e conflitos. O caso de Alcântara e o centro de lançamento ilustra a necessidade de conciliar projetos estatais com direitos territoriais; ver a contextualização jurídica em CE-GEO-14.\n\n# 6. Populações tradicionais, extrativismo e gestão participativa\n\nO Decreto 6.040/2007 instituiu a política nacional voltada a povos e comunidades tradicionais, reconhecendo grupos culturalmente diferenciados e seus modos de organização e relação com territórios e recursos. Não existe um único padrão de vida tradicional: práticas, atividades e formas de identificação variam.\n\nAs quebradeiras de coco babaçu constituem referência de organização extrativista e protagonismo feminino. O acesso aos babaçuais permite a produção de alimentos, óleo, artesanato e outros produtos, além de renda. Leis locais do Babaçu Livre tratam de acesso e proteção em determinados municípios; a existência de uma norma municipal não torna seu texto automaticamente aplicável a todo o Maranhão.\n\nPescadores artesanais, comunidades ribeirinhas, quilombolas e povos indígenas participam de diferentes redes socioambientais. A conservação pode se beneficiar de conhecimento local, participação e gestão compartilhada, respeitados os direitos e as regras aplicáveis a cada categoria territorial. Não se deve pressupor que qualquer atividade tradicional seja automaticamente isenta de impacto, nem que comunidades sejam obstáculos à conservação.\n\nExemplo: um plano para campos alagáveis deve considerar dinâmica de cheia e vazante, acesso à pesca, manejo de animais, direitos de uso e qualidade da água. Uma solução que melhora um indicador econômico, mas restringe acesso comunitário sem avaliar consequências, não demonstra sustentabilidade.\n\nRecuperação: diferencie Ramsar, UNESCO e SNUC; compare os ambientes de Gurupi, Baixada e Parcel de Manuel Luís; explique diferença entre total e proporção de quilombolas; identifique o sentido das leis do Babaçu Livre.\n\nPara os acontecimentos recentes de regularização quilombola, consulte a seção 6 de CG-GHM-08 (atualização de 02/12/2026).\n"
+      "teoria_md": "# 1. Pressões ambientais e diversidade territorial\n\nAs questões ambientais do Maranhão variam conforme ecossistemas, atividades produtivas, distribuição da terra e infraestrutura. No oeste amazônico, retirada de vegetação, exploração ilegal de madeira, incêndios e expansão de usos agropecuários podem fragmentar remanescentes e ameaçar a biodiversidade. Na Reserva Biológica do Gurupi, a proteção de florestas relaciona-se também à conectividade ecológica com áreas vizinhas.\n\nNo Cerrado, alterações de uso da terra podem afetar nascentes, infiltração, erosão e qualidade da água. A intensidade dos impactos depende da cobertura, do manejo e das características do solo. A perda de vegetação nativa e a fragmentação de habitats não são consequências inevitáveis de toda atividade agrícola, mas riscos que exigem avaliação e controle.\n\nNa Baixada Maranhense, cheias sazonais sustentam campos alagáveis e usos pesqueiros. Cercamentos e criação extensiva de animais podem gerar disputas de acesso e modificar condições ambientais em determinados locais. No litoral, ocupação urbana, resíduos, alteração de manguezais e pressão sobre recursos pesqueiros constituem outros desafios. Identificar o processo e a escala é melhor que generalizar uma única causa para todo o estado.\n\n# 2. Conservação e desenvolvimento sustentável\n\nBiodiversidade inclui variedade genética, de espécies e de ecossistemas. Conservar não significa apenas contabilizar hectares; a qualidade do habitat, a conectividade, a fiscalização e as condições sociais também importam. Restauração de áreas degradadas e corredores ecológicos podem favorecer processos ambientais, mas resultados dependem de contexto e acompanhamento.\n\nA Lei 9.985/2000 institui o Sistema Nacional de Unidades de Conservação (SNUC). As categorias de proteção integral priorizam preservação, admitindo em regra uso indireto dos recursos naturais, conforme exceções legais. As de uso sustentável conciliam conservação com formas reguladas de utilização.\n\n| Categoria | Grupo | Exemplo maranhense |\n|---|---|---|\n| Parque nacional | Proteção integral | Lençóis Maranhenses e Chapada das Mesas |\n| Reserva biológica | Proteção integral | Gurupi |\n| Área de proteção ambiental | Uso sustentável | Baixada e Reentrâncias Maranhenses |\n\nNão confunda proteção integral com proibição de toda presença humana. Visitação, pesquisa e educação ambiental obedecem a regras que variam por categoria. APA pode abranger terras públicas e privadas e possui normas de uso e ocupação. Desenvolvimento sustentável exige avaliar simultaneamente efeitos econômicos, ambientais e sociais, com horizonte de longo prazo.\n\n# 3. Áreas úmidas, Ramsar e patrimônio mundial\n\nÁreas úmidas incluem ecossistemas em que a presença de água permanente ou sazonal condiciona processos ecológicos. Elas podem armazenar água, abrigar espécies, sustentar pesca e regular fluxos. A inundação natural de campos não é, por si só, degradação.\n\nA Convenção de Ramsar reconhece áreas úmidas de importância internacional. Entre os sítios maranhenses documentados pelo Ministério do Meio Ambiente estão a APA das Reentrâncias Maranhenses (manguezais e estuários), a APA da Baixada Maranhense (campos inundáveis e lagos) e o Parque Estadual Marinho do Parcel de Manuel Luís (ambientes recifais marinhos).\n\nEsses exemplos não esgotam as designações que abrangem o estado. A lista oficial da Convenção inclui também o sítio Estuário do Amazonas e seus Manguezais, nº 2337, designado em 19 de março de 2018, com abrangência interestadual incluindo Amapá, Pará e Maranhão. Ao contar sítios, diferencie áreas integralmente estaduais de sítios interestaduais e registre a data da lista consultada.\n\n![Quadro conceitual: Ramsar reconhece áreas úmidas; UNESCO reconhece patrimônio mundial; SNUC define categorias nacionais.](./media/geografia-maranhao/reconhecimentos.svg)\n\nO Parque Nacional dos Lençóis Maranhenses foi inscrito no Patrimônio Mundial natural da UNESCO em 2024. O reconhecimento UNESCO, a designação Ramsar e a categoria jurídica de unidade de conservação não são sinônimos. A mesma área pode reunir mais de um reconhecimento, e a designação internacional não substitui as regras nacionais.\n\n# 4. Povos indígenas: diversidade e direitos territoriais\n\nO Maranhão abriga diversos povos indígenas, entre eles Guajajara/Tenetehara, Awá-Guajá, Ka'apor, Krikati e outros povos Timbira. Denominações coletivas não devem apagar diferenças de língua, história, organização social ou território. Terras indígenas como Araribóia, Caru e Alto Turiaçu são referências geográficas importantes.\n\nO Censo 2022 investigou pertencimento indígena e localização da residência; as inovações metodológicas e ampliações de cobertura afetam a comparabilidade com censos anteriores. O governo federal divulgou 57.214 pessoas indígenas no Maranhão em notícia do INSS de 2026 referente ao Censo 2022; outra publicação institucional usa 57.166. Registre o produto estatístico, a edição e o recorte antes de usar valores exatos; não trate a divergência como crescimento populacional.\n\nPessoas indígenas vivem dentro e fora de terras indígenas, em situações urbanas e rurais. O total censitário não equivale ao número de aldeias ou terras demarcadas. A Constituição reconhece direitos originários sobre as terras tradicionalmente ocupadas; o estudo deve distinguir reconhecimento, delimitação, demarcação e proteção efetiva.\n\n# 5. Quilombolas: interpretar dados e territorialidades\n\nO Censo 2022 investigou especificamente a população quilombola pela primeira vez em um levantamento censitário nacional. Na primeira divulgação, o IBGE registrou 269.074 pessoas quilombolas no Maranhão. O portal O Brasil Quilombola apresenta, na segunda apuração, 240.026 residentes fora e 29.142 dentro de territórios oficialmente delimitados, totalizando 269.168.\n\nNa segunda apuração, o Maranhão tem a maior proporção estadual de população quilombola, cerca de 3,97%, e o segundo maior contingente absoluto, após a Bahia. Não confunda posição por percentual com posição por número de pessoas. A primeira divulgação identificou Alcântara com 84,57% da população quilombola, cerca de 84,6%; cite essa edição ao utilizar o percentual.\n\nTerritório quilombola oficialmente delimitado não é necessariamente território titulado. A residência fora de uma área delimitada não retira identidade quilombola. A análise fundiária envolve direitos coletivos, modos de vida, reconhecimento, regularização e conflitos. O caso de Alcântara e o centro de lançamento ilustra a necessidade de conciliar projetos estatais com direitos territoriais; ver a contextualização jurídica em CE-GEO-14.\n\n# 6. Populações tradicionais, extrativismo e gestão participativa\n\nO Decreto 6.040/2007 instituiu a política nacional voltada a povos e comunidades tradicionais, reconhecendo grupos culturalmente diferenciados e seus modos de organização e relação com territórios e recursos. Não existe um único padrão de vida tradicional: práticas, atividades e formas de identificação variam.\n\nAs quebradeiras de coco babaçu constituem referência de organização extrativista e protagonismo feminino. O acesso aos babaçuais permite a produção de alimentos, óleo, artesanato e outros produtos, além de renda. Leis locais do Babaçu Livre tratam de acesso e proteção em determinados municípios; a existência de uma norma municipal não torna seu texto automaticamente aplicável a todo o Maranhão.\n\nPescadores artesanais, comunidades ribeirinhas, quilombolas e povos indígenas participam de diferentes redes socioambientais. A conservação pode se beneficiar de conhecimento local, participação e gestão compartilhada, respeitados os direitos e as regras aplicáveis a cada categoria territorial. Não se deve pressupor que qualquer atividade tradicional seja automaticamente isenta de impacto, nem que comunidades sejam obstáculos à conservação.\n\nExemplo: um plano para campos alagáveis deve considerar dinâmica de cheia e vazante, acesso à pesca, manejo de animais, direitos de uso e qualidade da água. Uma solução que melhora um indicador econômico, mas restringe acesso comunitário sem avaliar consequências, não demonstra sustentabilidade.\n\nRecuperação: diferencie Ramsar, UNESCO e SNUC; compare os ambientes de Gurupi, Baixada e Parcel de Manuel Luís; explique diferença entre total e proporção de quilombolas; identifique o sentido das leis do Babaçu Livre.\n\nPara os acontecimentos recentes de regularização quilombola, consulte a seção 6 de CG-GHM-08 (atualização de 02/12/2026).\n"
     },
     {
       "schema_version": "2.0.0",
