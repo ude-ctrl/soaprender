@@ -85,3 +85,5 @@ Fontes conforme relatório CA: Acordo Ortográfico Decreto 6.583/2008 (Bases VII
 - CG-POR-08-EXP-Q008
 ## Aceitação
 Testes direcionados lote07: snapshots e chaves, inventário, candidatas ausentes, determinações executivas, regras ortográficas e escopo normativo. CI principal/compatibilidade a conferir após envio. Sem modificação de interface, storage ou backup; histórico de lotes anteriores intacto, conjuntos disjuntos. Merge/publicação exigem autorização específica após CI. Lacunas de transferência, revisão bibliográfica e inclusão de candidatas permanecem separadas.
+
+Revisão dirigida pós-envio: nota de elipse posicionada após a última linha da tabela POR07, preservando a renderização Markdown; teste de continuidade da tabela acrescentado. Nenhum outro campo alterado nesta revisão.

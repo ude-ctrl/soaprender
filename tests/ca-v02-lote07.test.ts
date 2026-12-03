@@ -40,3 +40,8 @@ test('determinações executivas e escopo da norma', () => {
   expect(catalog.units.get('CG-POR-08')!.teoria_md).toContain('art. 1º, §3º');
   expect(catalog.units.get('CG-POR-03')!.teoria_md).toContain('elétron/elétrons');
 });
+
+test('preserva a tabela de orações adverbiais e a nota fora dela', () => {
+  const theory = catalog.units.get('CG-POR-07')!.teoria_md;
+  expect(theory).toContain('| Comparação | Trabalhou como um pesquisador trabalha. |\n| Conformidade | Agiu conforme a equipe orientou. |\n\nA oração comparativa');
+});
