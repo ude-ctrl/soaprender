@@ -1,0 +1,559 @@
+{
+  "CG-INF-02-Q004": {
+    "questao_id": "CG-INF-02-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Considere a fórmula no Excel em português: =SE(A1>=6; \"Aprovado\"; \"Reprovado\"). Se na célula A1 estiver digitado o valor 5,9, o resultado exibido será",
+    "alternativas": {
+      "A": "5,9.",
+      "B": "Aprovado.",
+      "C": "Reprovado.",
+      "D": "VERDADEIRO.",
+      "E": "#ERRO!"
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Como 5,9 >= 6 é FALSO, a função SE retorna o terceiro argumento ('Reprovado').",
+    "analise_distratores": {
+      "A": "Não retorna o número.",
+      "B": "Seria para valores >= 6.",
+      "D": "Retorna o texto especificado.",
+      "E": "Sintaxe está correta."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Editores de texto, planilhas e apresentações (Office e Google Workspace)"
+  },
+  "CG-INF-02-FC005": {
+    "card_id": "CG-INF-02-FC005",
+    "frente": "Qual a sintaxe da função =SE() em português?",
+    "verso": "=SE(condição; valor_se_verdadeiro; valor_se_falso).",
+    "tipo": "conceito",
+    "tags": [
+      "excel"
+    ]
+  },
+  "CG-INF-02-Q001": {
+    "questao_id": "CG-INF-02-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Em uma planilha configurada com funções em português e ponto e vírgula como separador de argumentos, A1=10, A2=20 e A3=30. O resultado de =SOMA(A1;A3) é",
+    "alternativas": {
+      "A": "60.",
+      "B": "30.",
+      "C": "40.",
+      "D": "50.",
+      "E": "20."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "O ponto e vírgula (;) separa argumentos individuais: soma apenas A1 (10) + A3 (30) = 40. (Para somar de A1 até A3 seria =SOMA(A1:A3) = 60.)",
+    "analise_distratores": {
+      "A": "Resultado de =SOMA(A1:A3) com dois pontos.",
+      "B": "Apenas A3.",
+      "D": "A2+A3.",
+      "E": "Média de A1..A3."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Editores de texto, planilhas e apresentações (Office e Google Workspace)"
+  },
+  "CG-INF-04-Q004": {
+    "questao_id": "CG-INF-04-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Ao configurar a Autenticação Multifator (MFA) em sua conta institucional, o usuário combina dois ou mais fatores de categorias distintas. Um exemplo válido de MFA é exigir",
+    "alternativas": {
+      "A": "desativar o firewall e o antivírus.",
+      "B": "apenas duas senhas digitadas no mesmo campo.",
+      "C": "somente o nome completo do usuário sem senha.",
+      "D": "senha pessoal (algo que sabe) + código temporário gerado em aplicativo no celular (algo que tem).",
+      "E": "usar a mesma senha fraca em todos os sites."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "MFA exige fatores de categorias distintas (conhecimento + posse + inerência/biometria).",
+    "analise_distratores": {
+      "A": "Incorreto.",
+      "B": "Duas senhas pertencem ao mesmo fator (conhecimento).",
+      "C": "Inseguro e não é MFA.",
+      "E": "Má prática."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Defesas: antivírus, firewall, senhas seguras, MFA e backup"
+  },
+  "CG-INF-04-Q002": {
+    "questao_id": "CG-INF-04-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "O tipo de código malicioso (malware) que torna inacessíveis os arquivos armazenados em um equipamento — geralmente por meio de criptografia — e exige pagamento de resgate para devolver o acesso é o",
+    "alternativas": {
+      "A": "captchaware.",
+      "B": "adware.",
+      "C": "cookie.",
+      "D": "antivírus.",
+      "E": "ransomware."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "Ransomware criptografa os arquivos da vítima e cobra resgate pela chave de decifração.",
+    "analise_distratores": {
+      "A": "Inexistente.",
+      "B": "Exibe propagandas.",
+      "C": "Arquivo de navegador para sessões/preferências.",
+      "D": "Software de proteção."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Ameaças digitais: vírus, malware, phishing e engenharia social"
+  },
+  "CG-INF-04-FC003": {
+    "card_id": "CG-INF-04-FC003",
+    "frente": "O que é Phishing?",
+    "verso": "Golpe de engenharia social por e-mail/SMS/site falso imitando entidade confiável para roubar senhas e dados.",
+    "tipo": "conceito",
+    "tags": [
+      "phishing"
+    ]
+  },
+  "CG-INF-04-FC005": {
+    "card_id": "CG-INF-04-FC005",
+    "frente": "Quais os 3 fatores possíveis na Autenticação Multifator (MFA)?",
+    "verso": "Algo que você SABE (senha), algo que você TEM (token/celular) e algo que você É (biometria).",
+    "tipo": "conceito",
+    "tags": [
+      "mfa"
+    ]
+  },
+  "CG-INF-04-Q005": {
+    "questao_id": "CG-INF-04-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Sobre a função de um Firewall e dos procedimentos de Backup, assinale a afirmação correta.",
+    "alternativas": {
+      "A": "O firewall atua filtrando o tráfego de rede conforme regras de acesso, complementando (e não substituindo) o antivírus e o backup offline.",
+      "B": "O firewall substitui completamente o backup de arquivos em caso de falha física do SSD.",
+      "C": "Um backup armazenado apenas na mesma pasta do disco local protege integralmente contra perda física do computador.",
+      "D": "O backup incremental copia todos os arquivos do disco inteiro todas as noites, independentemente de terem sido alterados.",
+      "E": "Senhas seguras devem usar datas de nascimento e nomes próprios curtos."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Segurança em camadas exige firewall (rede), antivírus (endpoint/arquivos), MFA (acesso) e backup externo/offline (recuperação).",
+    "analise_distratores": {
+      "B": "Firewall não recupera dados perdidos.",
+      "C": "Cópia no mesmo disco fica exposta à falha física e a ataques que atinjam o local.",
+      "D": "Esse é o backup Completo/Full.",
+      "E": "Senhas seguras devem ser longas, únicas e complexas."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Defesas: antivírus, firewall, senhas seguras, MFA e backup"
+  },
+  "CG-INF-04-FC006": {
+    "card_id": "CG-INF-04-FC006",
+    "frente": "Diferença entre Backup Incremental e Diferencial?",
+    "verso": "Incremental: copia só o que mudou desde o último backup (de qualquer tipo); Diferencial: copia tudo que mudou desde o último backup Completo.",
+    "tipo": "comparacao",
+    "tags": [
+      "backup"
+    ]
+  },
+  "CG-INF-04-FC002": {
+    "card_id": "CG-INF-04-FC002",
+    "frente": "O que faz um Ransomware e qual a melhor defesa contra ele?",
+    "verso": "Restringe acesso e exige resgate; reduzir risco com camadas de proteção e backups independentes, preferencialmente offline/imutáveis.",
+    "tipo": "conceito",
+    "tags": [
+      "ransomware",
+      "backup"
+    ]
+  },
+  "CG-INF-05-FC003": {
+    "card_id": "CG-INF-05-FC003",
+    "frente": "Diferença entre Controlador, Operador e Encarregado (DPO) na LGPD?",
+    "verso": "Controlador decide; operador trata em seu nome; encarregado faz comunicação com titulares e ANPD. Art. 5º, VIII, redação de 2026: indicação pelo controlador e operador; observar regulamentação.",
+    "tipo": "conceito",
+    "tags": [
+      "lgpd",
+      "agentes"
+    ]
+  },
+  "CG-INF-05-EXP-FC010": {
+    "card_id": "CG-INF-05-EXP-FC010",
+    "frente": "Encarregado, art. 5º VIII atualizado",
+    "verso": "Indicado pelo controlador e operador; canal de comunicação nos termos legais.",
+    "tipo": "conceito",
+    "tags": [
+      "informatica",
+      "cg-inf-05"
+    ]
+  },
+  "CG-INF-05-Q003": {
+    "questao_id": "CG-INF-05-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — baseada na Lei nº 13.709/2018 (LGPD)",
+    "enunciado": "Segundo a Lei nº 13.709/2018 (LGPD), enquadra-se na definição legal de 'dado pessoal sensível', exigindo proteção reforçada,",
+    "alternativas": {
+      "A": "o número de protocolo público de um edital estadual.",
+      "B": "qualquer dado previamente anonimizado de forma irreversível.",
+      "C": "o endereço comercial institucional de uma secretaria estadual.",
+      "D": "dado de saúde de pessoa identificada ou identificável.",
+      "E": "o código postal (CEP) isolado de uma avenida comercial."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "Informação de saúde vinculada a pessoa natural é dado pessoal sensível (art. 5º, II).",
+    "analise_distratores": {
+      "A": "Número de protocolo institucional, isoladamente, não revela categoria sensível.",
+      "B": "Dados anonimizados irreversíveis não são considerados dados pessoais pela LGPD (Art. 12).",
+      "C": "Endereço de órgão público não é dado pessoal sensível.",
+      "E": "CEP de avenida isoladamente não revela categoria sensível."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)"
+  },
+  "CG-INF-05-Q002": {
+    "questao_id": "CG-INF-05-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — baseada na Lei nº 13.709/2018 (LGPD)",
+    "enunciado": "Nos termos da Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD), o princípio que determina a limitação do tratamento ao mínimo necessário para a realização de suas finalidades, com abrangência dos dados pertinentes, proporcionais e não excessivos, é o princípio da",
+    "alternativas": {
+      "A": "interoperabilidade.",
+      "B": "não discriminação.",
+      "C": "livre iniciativa.",
+      "D": "necessidade.",
+      "E": "publicidade irrestrita."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "No Art. 6º, III da LGPD, o princípio da necessidade impõe a limitação do tratamento ao mínimo necessário para alcançar a finalidade informada.",
+    "analise_distratores": {
+      "A": "Conceito central da Lei do Governo Digital (Lei nº 14.129/2021).",
+      "B": "Não discriminação proíbe o tratamento para fins discriminatórios ilícitos ou abusivos.",
+      "C": "É fundamento da lei (Art. 2º), não o princípio da minimização de dados.",
+      "E": "Não é princípio da LGPD."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)"
+  },
+  "CG-INF-05-EXP-Q005": {
+    "questao_id": "CG-INF-05-EXP-Q005",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão autoral de treino; não é questão oficial FCC",
+    "enunciado": "A coleta de somente informações pertinentes à finalidade administrativa, sem exigir dados excessivos, concretiza mais diretamente o princípio da",
+    "alternativas": {
+      "A": "interoperabilidade.",
+      "B": "publicidade irrestrita.",
+      "C": "livre iniciativa.",
+      "D": "disponibilidade.",
+      "E": "necessidade."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "Necessidade limita o tratamento ao mínimo pertinente e proporcional.",
+    "analise_distratores": {
+      "A": "É conceito de integração.",
+      "B": "Não autoriza coleta ilimitada.",
+      "C": "É fundamento da LGPD, não minimização.",
+      "D": "É atributo de segurança."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)"
+  },
+  "CG-INF-01-Q001": {
+    "questao_id": "CG-INF-01-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "No ambiente Windows, quando o usuário seleciona um arquivo no Explorador de Arquivos e pressiona simultaneamente as teclas Shift + Delete, o arquivo é",
+    "alternativas": {
+      "A": "enviado para a Lixeira para possível restauração posterior.",
+      "B": "movido para a pasta Documentos.",
+      "C": "renomeado automaticamente.",
+      "D": "excluído sem ser enviado para a Lixeira, mediante confirmação se configurada.",
+      "E": "compactado em formato ZIP."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "No Explorador de Arquivos, Shift+Delete exclui sem passar pela Lixeira. Confirmação depende da configuração; não é garantia de apagamento seguro.",
+    "analise_distratores": {
+      "A": "Delete simples pode enviar à Lixeira, quando aplicável; Shift+Delete a ignora.",
+      "B": "O atalho não é operação de mover.",
+      "C": "Renomear é F2.",
+      "E": "O atalho não compacta."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Ambiente Windows e gerenciamento de arquivos/pastas"
+  },
+  "CG-INF-01-FC002": {
+    "card_id": "CG-INF-01-FC002",
+    "frente": "O que faz o atalho Shift + Delete no Windows?",
+    "verso": "Exclui o arquivo diretamente sem enviá-lo para a Lixeira.",
+    "tipo": "conceito",
+    "tags": [
+      "windows",
+      "atalhos"
+    ]
+  },
+  "CG-INF-01-Q002": {
+    "questao_id": "CG-INF-01-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Em relação às memórias de um computador, assinale a alternativa que apresenta uma memória VOLÁTIL, cujo conteúdo é perdido quando o equipamento é desligado.",
+    "alternativas": {
+      "A": "Memória RAM.",
+      "B": "SSD (Solid State Drive).",
+      "C": "Memória ROM.",
+      "D": "Disco Rígido (HD) magnético.",
+      "E": "Pendrive USB."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "A memória RAM é volátil e mantém os dados em execução apenas enquanto há alimentação elétrica.",
+    "analise_distratores": {
+      "B": "Não volátil.",
+      "C": "Não volátil (somente leitura).",
+      "D": "Não volátil.",
+      "E": "Não volátil."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Conceitos básicos de hardware e software"
+  },
+  "CG-INF-01-Q003": {
+    "questao_id": "CG-INF-01-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Assinale a alternativa que contém APENAS dispositivos classificados exclusivamente como periféricos de ENTRADA de dados.",
+    "alternativas": {
+      "A": "Mouse, projetor multimídia e caixa de som.",
+      "B": "Monitor comum, impressora jato de tinta e caixa de som.",
+      "C": "Teclado, monitor comum e impressora.",
+      "D": "Teclado, mouse e scanner.",
+      "E": "Scanner, projetor e fone de ouvido."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "Teclado, mouse e scanner apenas enviam informações do usuário/meio externo para o computador (entrada).",
+    "analise_distratores": {
+      "A": "Mistura entrada e saída.",
+      "B": "Apenas saída.",
+      "C": "Mistura entrada e saída.",
+      "E": "Mistura entrada e saída."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Dispositivos de entrada, saída e armazenamento"
+  },
+  "CG-INF-01-FC004": {
+    "card_id": "CG-INF-01-FC004",
+    "frente": "Quais os 9 caracteres proibidos em nomes de arquivos no Windows?",
+    "verso": "\\ / : * ? \" < > |",
+    "tipo": "legislacao_dado",
+    "tags": [
+      "windows",
+      "arquivos"
+    ]
+  },
+  "CG-INF-02-Q002": {
+    "questao_id": "CG-INF-02-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Ao enviar um e-mail institucional pelo Gmail ou Outlook para 80 candidatos convocados, o servidor deseja evitar que cada candidato visualize os endereços de e-mail dos demais destinatários. Para isso, ele deve inserir os endereços no campo",
+    "alternativas": {
+      "A": "Anexo.",
+      "B": "CC (Cópia Carbono).",
+      "C": "Assunto.",
+      "D": "Para (To).",
+      "E": "CCO (Cópia Oculta / Bcc)."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "O campo CCO (Cópia Oculta) oculta os endereços dos destinatários uns dos outros, protegendo dados pessoais.",
+    "analise_distratores": {
+      "A": "Arquivos anexados.",
+      "B": "CC deixa todos os endereços visíveis.",
+      "C": "Título da mensagem.",
+      "D": "Para deixa todos visíveis entre si."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Correio eletrônico (Gmail e Outlook)"
+  },
+  "CG-INF-02-FC003": {
+    "card_id": "CG-INF-02-FC003",
+    "frente": "Qual a diferença entre CC e CCO no e-mail?",
+    "verso": "CC deixa destinatários visíveis; CCO oculta os inseridos nesse campo dos demais na mensagem original.",
+    "tipo": "conceito",
+    "tags": [
+      "email"
+    ]
+  },
+  "CG-INF-02-EXP-FC012": {
+    "card_id": "CG-INF-02-EXP-FC012",
+    "frente": "Anexo × link",
+    "verso": "Cópia enviada × referência a recurso com permissões próprias.",
+    "tipo": "conceito",
+    "tags": [
+      "informatica",
+      "cg-inf-02"
+    ]
+  },
+  "CG-INF-02-EXP-FC013": {
+    "card_id": "CG-INF-02-EXP-FC013",
+    "frente": "Responder a todos",
+    "verso": "Inclui destinatários pertinentes, além do remetente.",
+    "tipo": "conceito",
+    "tags": [
+      "informatica",
+      "cg-inf-02"
+    ]
+  },
+  "CG-INF-03-Q005": {
+    "questao_id": "CG-INF-03-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Na infraestrutura da Internet, o protocolo ou serviço responsável por traduzir um endereço amigável como 'www.concursosfcc.com.br' para o respectivo endereço IP numérico do servidor é o",
+    "alternativas": {
+      "A": "DNS.",
+      "B": "SMTP.",
+      "C": "POP3.",
+      "D": "USB.",
+      "E": "PNG."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "DNS (Domain Name System) realiza a resolução de nomes de domínio para endereços IP.",
+    "analise_distratores": {
+      "B": "Envio de e-mail.",
+      "C": "Recebimento de e-mail.",
+      "D": "Barramento/porta física.",
+      "E": "Formato de imagem."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Conceitos básicos de internet e intranet"
+  },
+  "CG-INF-03-Q004": {
+    "questao_id": "CG-INF-03-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "No Google Chrome, Microsoft Edge e Mozilla Firefox, após fechar acidentalmente uma aba importante, o usuário pode reabri-la rapidamente pressionando",
+    "alternativas": {
+      "A": "Ctrl + P.",
+      "B": "Ctrl + W.",
+      "C": "Ctrl + H.",
+      "D": "Ctrl + J.",
+      "E": "Ctrl + Shift + T."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "Ctrl + Shift + T reabre a última aba fechada.",
+    "analise_distratores": {
+      "A": "Imprimir.",
+      "B": "Fecha a aba atual.",
+      "C": "Abre o Histórico.",
+      "D": "Abre Downloads."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Navegadores (Edge, Firefox e Chrome) e busca avançada"
+  },
+  "CG-INF-03-FC004": {
+    "card_id": "CG-INF-03-FC004",
+    "frente": "Para que servem Ctrl+T, Ctrl+W e Ctrl+Shift+T nos navegadores?",
+    "verso": "Ctrl+T: nova aba; Ctrl+W: fecha aba; Ctrl+Shift+T: reabre a última aba fechada.",
+    "tipo": "conceito",
+    "tags": [
+      "atalhos"
+    ]
+  },
+  "CG-INF-03-FC001": {
+    "card_id": "CG-INF-03-FC001",
+    "frente": "A navegação anônima esconde os sites acessados do provedor ou da empresa?",
+    "verso": "Não. Limita dados retidos localmente após fechar a sessão; downloads e favoritos podem persistir.",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "navegadores"
+    ]
+  },
+  "CG-INF-03-Q003": {
+    "questao_id": "CG-INF-03-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Uma rede privada interna de uma secretaria estadual que utiliza os mesmos protocolos da web (TCP/IP, HTTP/HTTPS) para disponibilizar sistemas e comunicados apenas aos servidores autenticados denomina-se",
+    "alternativas": {
+      "A": "Intranet.",
+      "B": "Internet pública.",
+      "C": "Ransomware.",
+      "D": "DNS público.",
+      "E": "Phishing."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Intranet é a rede corporativa privada que opera sobre a arquitetura TCP/IP/web com acesso restrito a usuários internos autorizados.",
+    "analise_distratores": {
+      "B": "Rede pública mundial.",
+      "C": "Malware.",
+      "D": "Serviço de tradução de nomes.",
+      "E": "Golpe digital."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Conceitos básicos de internet e intranet"
+  },
+  "CG-INF-05-Q001": {
+    "questao_id": "CG-INF-05-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Um servidor público estadual utiliza ferramentas de Inteligência Artificial generativa (como Microsoft Copilot ou Google Gemini) para auxiliar na redação de documentos administrativos. De acordo com as boas práticas de uso responsável e proteção de informações, o servidor deve",
+    "alternativas": {
+      "A": "inserir integralmente dados pessoais sensíveis de cidadãos em plataformas abertas de IA para agilizar o atendimento, dispensando qualquer revisão humana.",
+      "B": "evitar a inserção de informações sigilosas ou dados pessoais protegidos em ferramentas não homologadas e revisar criticamente o conteúdo gerado para corrigir eventuais alucinações.",
+      "C": "publicar automaticamente pareceres técnicos gerados por IA sem verificar citações legais ou números.",
+      "D": "substituir o protocolo oficial do órgão público por conversas informais em chats de IA.",
+      "E": "considerar que a IA generativa possui responsabilidade jurídica própria, isentando o servidor que assina o documento."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Uso responsável de IA exige proteção de dados sigilosos/pessoais (LGPD) e supervisão humana constante para mitigar alucinações (informações falsas geradas com aparência verossímil).",
+    "analise_distratores": {
+      "A": "Viola a LGPD e o dever de sigilo funcional.",
+      "C": "Risco grave de alucinação de leis ou dados inexistentes.",
+      "D": "Processos públicos exigem sistemas oficiais e rastreabilidade.",
+      "E": "A responsabilidade funcional permanece do agente público."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Uso responsável da IA e proteção de informações"
+  },
+  "CG-INF-05-FC006": {
+    "card_id": "CG-INF-05-FC006",
+    "frente": "Quais os 2 cuidados obrigatórios ao usar Copilot ou Gemini no serviço público?",
+    "verso": "Usar ferramentas autorizadas, minimizar dados e verificar criticamente os resultados; respeitar políticas e base legal.",
+    "tipo": "conceito",
+    "tags": [
+      "ia-generativa",
+      "seguranca"
+    ]
+  },
+  "CG-INF-05-Q004": {
+    "questao_id": "CG-INF-05-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — baseada na Lei nº 14.129/2021 (Governo Digital)",
+    "enunciado": "No contexto da transformação digital na Administração Pública (Lei nº 14.129/2021 — Lei do Governo Digital), a capacidade de diferentes sistemas informatizados de órgãos públicos se comunicarem e compartilharem dados de forma padronizada e segura denomina-se",
+    "alternativas": {
+      "A": "engenharia social.",
+      "B": "alucinação algorítmica.",
+      "C": "phishing institucional.",
+      "D": "anonimização irreversível.",
+      "E": "interoperabilidade."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "Interoperabilidade de sistemas é diretriz central da Lei nº 14.129/2021 para integrar bases governamentais e evitar que o cidadão entregue repetidamente documentos que o próprio Estado já possui.",
+    "analise_distratores": {
+      "A": "Técnica de ataque cibernético por manipulação humana.",
+      "B": "Erro de geração de modelos de IA.",
+      "C": "Golpe digital para roubo de credenciais.",
+      "D": "Técnica de desidentificação de dados."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Governo digital, processos/documentos eletrônicos, assinaturas eletrônicas e interoperabilidade"
+  },
+  "CG-INF-05-Q005": {
+    "questao_id": "CG-INF-05-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — baseada na Lei nº 14.129/2021 e Lei nº 14.063/2020",
+    "enunciado": "Em relação às assinaturas eletrônicas utilizadas em processos e documentos digitais na Administração Pública brasileira, a modalidade que possui o mais alto nível de confiabilidade por utilizar certificado digital emitido no âmbito da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil) é a",
+    "alternativas": {
+      "A": "assinatura eletrônica simples.",
+      "B": "assinatura eletrônica qualificada.",
+      "C": "assinatura manuscrita fotografada sem validação.",
+      "D": "autenticação por senha simples de e-mail pessoal.",
+      "E": "assinatura anônima sem vínculo com o titular."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "A Lei nº 14.063/2020 (articulada à Lei nº 14.129/2021) classifica as assinaturas em simples, avançada e qualificada — sendo a qualificada aquela que utiliza certificado digital ICP-Brasil.",
+    "analise_distratores": {
+      "A": "Simples tem o menor nível de garantia de autoria.",
+      "C": "Imagem colada de assinatura não equivale a certificado ICP-Brasil.",
+      "D": "Não configura assinatura qualificada.",
+      "E": "Incompatível com validade jurídica de autoria."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Governo digital, processos/documentos eletrônicos, assinaturas eletrônicas e interoperabilidade"
+  }
+}

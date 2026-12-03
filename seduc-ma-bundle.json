@@ -19742,7 +19742,7 @@
           "questao_id": "CG-INF-01-Q001",
           "origem": "inedita_padrao_fcc",
           "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
-          "enunciado": "No ambiente Windows, quando o usuário seleciona um arquivo no Explorador de Arquivos e pressiona simultaneamente as teclas Shift + Delete, o arquivo é",
+          "enunciado": "No Explorador de Arquivos do Windows desktop, ao selecionar um arquivo local e concluir com sucesso a operação Shift+Delete, o arquivo é",
           "alternativas": {
             "A": "enviado para a Lixeira para possível restauração posterior.",
             "B": "movido para a pasta Documentos.",
@@ -19751,7 +19751,7 @@
             "E": "compactado em formato ZIP."
           },
           "gabarito": "D",
-          "justificativa_gabarito": "No Explorador de Arquivos, Shift+Delete exclui sem passar pela Lixeira. Confirmação depende da configuração; não é garantia de apagamento seguro.",
+          "justificativa_gabarito": "A operação ignora a Lixeira; a existência de confirmação varia conforme configuração e contexto. Não é sanitização ou eliminação forense garantida.",
           "analise_distratores": {
             "A": "Delete simples pode enviar à Lixeira, quando aplicável; Shift+Delete a ignora.",
             "B": "O atalho não é operação de mover.",
@@ -19765,7 +19765,7 @@
           "questao_id": "CG-INF-01-Q002",
           "origem": "inedita_padrao_fcc",
           "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
-          "enunciado": "Em relação às memórias de um computador, assinale a alternativa que apresenta uma memória VOLÁTIL, cujo conteúdo é perdido quando o equipamento é desligado.",
+          "enunciado": "Em relação às memórias convencionais de um computador, assinale a alternativa que apresenta uma memória VOLÁTIL de trabalho, cujo conteúdo é perdido sem alimentação elétrica.",
           "alternativas": {
             "A": "Memória RAM.",
             "B": "SSD (Solid State Drive).",
@@ -19774,7 +19774,7 @@
             "E": "Pendrive USB."
           },
           "gabarito": "A",
-          "justificativa_gabarito": "A memória RAM é volátil e mantém os dados em execução apenas enquanto há alimentação elétrica.",
+          "justificativa_gabarito": "A RAM convencional é volátil; seu conteúdo não persiste sem alimentação. SSD, HDD, ROM e pendrive são não voláteis no uso comum.",
           "analise_distratores": {
             "B": "Não volátil.",
             "C": "Não volátil (somente leitura).",
@@ -19788,7 +19788,7 @@
           "questao_id": "CG-INF-01-Q003",
           "origem": "inedita_padrao_fcc",
           "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
-          "enunciado": "Assinale a alternativa que contém APENAS dispositivos classificados exclusivamente como periféricos de ENTRADA de dados.",
+          "enunciado": "Considerando a função principal dos dispositivos convencionais citados, sem funções adicionais, assinale a alternativa que contém APENAS periféricos de ENTRADA de dados.",
           "alternativas": {
             "A": "Mouse, projetor multimídia e caixa de som.",
             "B": "Monitor comum, impressora jato de tinta e caixa de som.",
@@ -19797,7 +19797,7 @@
             "E": "Scanner, projetor e fone de ouvido."
           },
           "gabarito": "D",
-          "justificativa_gabarito": "Teclado, mouse e scanner apenas enviam informações do usuário/meio externo para o computador (entrada).",
+          "justificativa_gabarito": "Teclado, mouse e scanner fornecem dados ao computador; a classificação se refere à função principal, não a toda comunicação elétrica do periférico.",
           "analise_distratores": {
             "A": "Mistura entrada e saída.",
             "B": "Apenas saída.",
@@ -20052,7 +20052,7 @@
         {
           "card_id": "CG-INF-01-FC002",
           "frente": "O que faz o atalho Shift + Delete no Windows?",
-          "verso": "Exclui o arquivo diretamente sem enviá-lo para a Lixeira.",
+          "verso": "No Explorador do Windows desktop, Shift+Delete normalmente exclui o item sem enviá-lo à Lixeira, se a operação for concluída. Não garante eliminação forense.",
           "tipo": "conceito",
           "tags": [
             "windows",
@@ -20071,8 +20071,8 @@
         },
         {
           "card_id": "CG-INF-01-FC004",
-          "frente": "Quais os 9 caracteres proibidos em nomes de arquivos no Windows?",
-          "verso": "\\ / : * ? \" < > |",
+          "frente": "Quais são os nove caracteres reservados em nomes comuns de arquivos no Windows?",
+          "verso": "`\\ / : * ? \" < > |` — Também existem nomes reservados e outras restrições.",
           "tipo": "legislacao_dado",
           "tags": [
             "windows",
@@ -20238,7 +20238,7 @@
           ]
         }
       ],
-      "teoria_md": "# 1. Hardware, software e funcionamento do computador\n\nHardware é o conjunto de componentes físicos; software compreende instruções e programas. O sistema operacional administra recursos, processos, arquivos, dispositivos e permissões, oferecendo serviços aos aplicativos. Windows é um sistema operacional; Word é aplicativo; um driver permite que o sistema interaja com determinado dispositivo.\n\nA CPU executa instruções. A unidade de controle coordena etapas, unidades de cálculo realizam operações, registradores guardam valores de uso imediato. A GPU pode acelerar processamento gráfico e outras tarefas paralelas. Frequência de relógio, quantidade de núcleos e arquitetura influenciam desempenho; nenhum indicador isolado garante maior velocidade.\n\n# 2. Hierarquia de memória e armazenamento\n\nRAM guarda informações em uso e normalmente perde conteúdo sem energia. Cache aproxima dados frequentemente usados do processador. Registradores estão na CPU. HDD e SSD preservam dados sem energia, mas não são invulneráveis a falhas. O HDD utiliza armazenamento magnético com partes móveis; SSD convencional utiliza memória flash, sem partes móveis.\n\nROM designa memória não volátil de leitura em sentido tradicional. Firmware moderno, inclusive UEFI, costuma residir em memória flash atualizável. Memória virtual utiliza mecanismos de mapeamento de endereços e pode recorrer ao armazenamento quando necessário; não equivale a ampliar fisicamente a RAM.\n\n| Unidade | Relação |\n|---|---|\n| bit | dígito binário |\n| byte | 8 bits |\n| kB | 1.000 bytes |\n| KiB | 1.024 bytes |\n\nNão confunda Mb (megabit) com MB (megabyte). 80 Mb/s correspondem teoricamente a 10 MB/s antes de perdas e sobrecarga.\n\n# 3. Dispositivos e utilitários\n\nEntrada fornece informação ao computador: teclado, scanner, microfone. Saída apresenta informação: monitor comum, projetor, alto-falante. Uma tela sensível ao toque reúne entrada e saída; uma multifuncional reúne digitalização e impressão. Um armazenamento externo permite leitura e escrita. Classifique pelo funcionamento, não pelo nome comercial.\n\nUtilitários auxiliam manutenção, segurança ou organização: compactador, ferramenta de backup, antimalware, gerenciador de arquivos. Compactar reduz tamanho quando os dados permitem; não é criptografar. Um ZIP pode reunir vários arquivos; extrair cria arquivos a partir do conteúdo arquivado. A extensão não garante que o conteúdo seja legítimo.\n\n# 4. Ambiente Windows\n\nNo Windows de desktop, a área de trabalho é espaço de interação; barra de tarefas permite alternar aplicativos; menu Iniciar dá acesso a programas e configurações. Explorador de Arquivos navega por pastas e unidades; Gerenciador de Tarefas permite observar processos e uso de recursos. Encerrar tarefa pode perder alterações não salvas.\n\n| Atalho | Efeito típico |\n|---|---|\n| Windows + E | abrir Explorador |\n| Windows + L | bloquear sessão |\n| Windows + D | mostrar ou ocultar área de trabalho |\n| Alt + Tab | alternar janelas |\n| Ctrl + Shift + Esc | Gerenciador de Tarefas |\n| F2 no Explorador | renomear seleção |\n\nAtalhos dependem de foco, sistema e aplicativo. Bloquear não desliga o computador; suspender não equivale a encerrar sessão.\n\n# 5. Arquivos, pastas e exclusão\n\nCaminho indica localização; extensão sugere formato. Renomear arquivo .txt para .pdf não converte seu conteúdo. Copiar cria outra instância; recortar e colar move o item em uma operação normal bem-sucedida. Um atalho referencia um destino; apagar o atalho normalmente não apaga o destino.\n\nNo Explorador, Delete pode encaminhar arquivos locais à Lixeira quando aplicável. Shift + Delete evita a Lixeira; isso não significa apagamento forense seguro. Exclusões em rede, mídias externas ou arquivos grandes podem ter comportamento diferente. A confirmação depende das configurações. Restrições de nomes incluem barra, contrabarra, dois-pontos, asterisco, interrogação, aspas, sinais de menor/maior e barra vertical. Há também nomes reservados, como CON e NUL.\n\n# 6. Aplicação e recuperação\n\nExemplo: uma professora edita um relatório. O programa usa CPU e RAM; o arquivo salvo persiste no SSD; um scanner digitaliza anexos; o Explorador organiza pastas; uma cópia externa independente permite recuperar dados. Se o aplicativo travar, salvar quando possível vem antes de encerrar à força.\n\nRecupere: hardware e software; RAM e SSD; entrada e saída; diferença de bit e byte; copiar, mover, renomear e excluir; funções dos atalhos."
+      "teoria_md": "# 1. Hardware, software e funcionamento do computador\n\nHardware é o conjunto de componentes físicos; software compreende instruções e programas. O sistema operacional administra recursos, processos, arquivos, dispositivos e permissões, oferecendo serviços aos aplicativos. Windows é um sistema operacional; Word é aplicativo; um driver permite que o sistema interaja com determinado dispositivo.\n\nA CPU executa instruções. A unidade de controle coordena etapas, unidades de cálculo realizam operações, registradores guardam valores de uso imediato. A GPU pode acelerar processamento gráfico e outras tarefas paralelas. Frequência de relógio, quantidade de núcleos e arquitetura influenciam desempenho; nenhum indicador isolado garante maior velocidade.\n\n# 2. Hierarquia de memória e armazenamento\n\nRAM guarda informações em uso e normalmente perde conteúdo sem energia. Cache aproxima dados frequentemente usados do processador. Cache armazena cópias de dados e instruções que podem ser reutilizadas, explorando localidade temporal e espacial. Registradores estão na CPU. HDD e SSD preservam dados sem energia, mas não são invulneráveis a falhas. O HDD utiliza armazenamento magnético com partes móveis; SSD convencional utiliza memória flash, sem partes móveis.\n\nROM designa memória não volátil de leitura em sentido tradicional. Firmware moderno, inclusive UEFI, costuma residir em memória flash atualizável. Memória virtual utiliza mecanismos de mapeamento de endereços e pode recorrer ao armazenamento quando necessário; não equivale a ampliar fisicamente a RAM.\n\n| Unidade | Relação |\n|---|---|\n| bit | dígito binário |\n| byte | 8 bits |\n| kB | 1.000 bytes |\n| KiB | 1.024 bytes |\n\nNão confunda Mb (megabit) com MB (megabyte). 80 Mb/s correspondem teoricamente a 10 MB/s antes de perdas e sobrecarga.\n\n# 3. Dispositivos e utilitários\n\nEntrada fornece informação ao computador: teclado, scanner, microfone. Saída apresenta informação: monitor comum, projetor, alto-falante. Uma tela sensível ao toque reúne entrada e saída; uma multifuncional reúne digitalização e impressão. Um armazenamento externo permite leitura e escrita. Classifique pelo funcionamento, não pelo nome comercial.\n\nUtilitários auxiliam manutenção, segurança ou organização: compactador, ferramenta de backup, antimalware, gerenciador de arquivos. Compactar reduz tamanho quando os dados permitem; não é criptografar. ZIP é um formato de arquivo que pode empacotar e comprimir; a redução depende do conteúdo e da técnica. Criptografar é uma operação distinta. Um ZIP pode reunir vários arquivos; extrair cria arquivos a partir do conteúdo arquivado. A extensão não garante que o conteúdo seja legítimo.\n\n# 4. Ambiente Windows\n\nNo Windows de desktop, a área de trabalho é espaço de interação; barra de tarefas permite alternar aplicativos; menu Iniciar dá acesso a programas e configurações. Explorador de Arquivos navega por pastas e unidades; Gerenciador de Tarefas permite observar processos e uso de recursos. Encerrar tarefa pode perder alterações não salvas.\n\n| Atalho | Efeito típico |\n|---|---|\n| Windows + E | abrir Explorador |\n| Windows + L | bloquear sessão |\n| Windows + D | mostrar ou ocultar área de trabalho |\n| Alt + Tab | alternar janelas |\n| Ctrl + Shift + Esc | Gerenciador de Tarefas |\n| F2 no Explorador | renomear seleção |\n\nAtalhos dependem de foco, sistema e aplicativo. Bloquear não desliga o computador; suspender não equivale a encerrar sessão.\n\n# 5. Arquivos, pastas e exclusão\n\nCaminho indica localização; extensão sugere formato. Renomear arquivo .txt para .pdf não converte seu conteúdo. Copiar cria outra instância; recortar e colar move o item em uma operação normal bem-sucedida. Um atalho referencia um destino; apagar o atalho normalmente não apaga o destino.\n\nNo Explorador, Delete pode encaminhar arquivos locais à Lixeira quando aplicável. Shift + Delete evita a Lixeira; isso não significa apagamento forense seguro. Exclusões em rede, mídias externas ou arquivos grandes podem ter comportamento diferente. A confirmação depende das configurações. Restrições de nomes incluem barra, contrabarra, dois-pontos, asterisco, interrogação, aspas, sinais de menor/maior e barra vertical. Há também nomes reservados, como CON e NUL.\n\n# 6. Aplicação e recuperação\n\nExemplo: uma professora edita um relatório. O programa usa CPU e RAM; o arquivo salvo persiste no SSD; um scanner digitaliza anexos; o Explorador organiza pastas; uma cópia externa independente permite recuperar dados. Se o aplicativo travar, salvar quando possível vem antes de encerrar à força.\n\nRecupere: hardware e software; RAM e SSD; entrada e saída; diferença de bit e byte; copiar, mover, renomear e excluir; funções dos atalhos."
     },
     {
       "schema_version": "2.0.0",
@@ -20282,6 +20282,30 @@
         {
           "referencia_abnt": "Microsoft Support. Atalhos de apresentações. Consulta em 26 nov. 2026 (trechos indexados ou texto oficial).",
           "url": "https://support.microsoft.com/pt-br/accessibility/powerpoint/use-keyboard-shortcuts-to-deliver-powerpoint-presentations",
+          "tipo": "institucional",
+          "nivel_autoridade": 3
+        },
+        {
+          "referencia_abnt": "Microsoft Support. CONT.VALORES (semântica de intervalos e texto vazio). Consulta dirigida em 03 dez. 2026.",
+          "url": "https://support.microsoft.com/pt-br/excel/functions/counta-function",
+          "tipo": "institucional",
+          "nivel_autoridade": 3
+        },
+        {
+          "referencia_abnt": "Microsoft Support. CONT.NÚM (contagem de valores numéricos). Consulta dirigida em 03 dez. 2026.",
+          "url": "https://support.microsoft.com/pt-br/excel/functions/count-function",
+          "tipo": "institucional",
+          "nivel_autoridade": 3
+        },
+        {
+          "referencia_abnt": "Google. CONT.VALORES. Consulta CA em 02 dez. 2026.",
+          "url": "https://support.google.com/docs/answer/3093991?hl=pt-br",
+          "tipo": "institucional",
+          "nivel_autoridade": 3
+        },
+        {
+          "referencia_abnt": "Google. Envio de e-mail e Cco. Consulta CA em 02 dez. 2026.",
+          "url": "https://support.google.com/mail/answer/2819488?hl=pt-br",
           "tipo": "institucional",
           "nivel_autoridade": 3
         }
@@ -20368,9 +20392,9 @@
           "justificativa_gabarito": "O ponto e vírgula (;) separa argumentos individuais: soma apenas A1 (10) + A3 (30) = 40. (Para somar de A1 até A3 seria =SOMA(A1:A3) = 60.)",
           "analise_distratores": {
             "A": "Resultado de =SOMA(A1:A3) com dois pontos.",
-            "B": "Apenas A3.",
-            "D": "A2+A3.",
-            "E": "Média de A1..A3."
+            "B": "30 seria apenas o valor de A3; os dois argumentos são incluídos.",
+            "D": "50 resultaria de A2+A3; A2 não integra a fórmula.",
+            "E": "20 corresponde à média dos três valores (e também ao valor de A2); a fórmula soma A1 e A3."
           },
           "dificuldade": "basica",
           "subtopico": "Editores de texto, planilhas e apresentações (Office e Google Workspace)"
@@ -20379,7 +20403,7 @@
           "questao_id": "CG-INF-02-Q002",
           "origem": "inedita_padrao_fcc",
           "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
-          "enunciado": "Ao enviar um e-mail institucional pelo Gmail ou Outlook para 80 candidatos convocados, o servidor deseja evitar que cada candidato visualize os endereços de e-mail dos demais destinatários. Para isso, ele deve inserir os endereços no campo",
+          "enunciado": "Ao enviar um e-mail institucional pelo Gmail ou Outlook para 80 candidatos convocados, o servidor deseja evitar que os 80 candidatos vejam entre si seus endereços na mensagem original, sem repetir esses endereços em Para, CC ou no corpo. Para isso, ele deve inserir os endereços no campo",
           "alternativas": {
             "A": "Anexo.",
             "B": "CC (Cópia Carbono).",
@@ -20388,7 +20412,7 @@
             "E": "CCO (Cópia Oculta / Bcc)."
           },
           "gabarito": "E",
-          "justificativa_gabarito": "O campo CCO (Cópia Oculta) oculta os endereços dos destinatários uns dos outros, protegendo dados pessoais.",
+          "justificativa_gabarito": "CCO oculta os endereços ali incluídos dos demais destinatários da mensagem original; não impede respostas, encaminhamento ou revelação por outros meios e não garante conformidade integral com a LGPD.",
           "analise_distratores": {
             "A": "Arquivos anexados.",
             "B": "CC deixa todos os endereços visíveis.",
@@ -20425,7 +20449,7 @@
           "questao_id": "CG-INF-02-Q004",
           "origem": "inedita_padrao_fcc",
           "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
-          "enunciado": "Considere a fórmula no Excel em português: =SE(A1>=6; \"Aprovado\"; \"Reprovado\"). Se na célula A1 estiver digitado o valor 5,9, o resultado exibido será",
+          "enunciado": "No Excel com funções em português, vírgula decimal e ponto e vírgula como separador de argumentos, considere =SE(A1>=6;\"Aprovado\";\"Reprovado\"). Se A1 contém o valor numérico 5,9, o resultado é",
           "alternativas": {
             "A": "5,9.",
             "B": "Aprovado.",
@@ -20675,7 +20699,7 @@
         {
           "card_id": "CG-INF-02-FC003",
           "frente": "Qual a diferença entre CC e CCO no e-mail?",
-          "verso": "CC deixa destinatários visíveis; CCO oculta os inseridos nesse campo dos demais na mensagem original.",
+          "verso": "CC torna visíveis os destinatários em CC aos demais destinatários. CCO oculta os endereços ali inseridos dos demais na mensagem original, desde que não apareçam em outro campo ou no texto.",
           "tipo": "conceito",
           "tags": [
             "email"
@@ -20692,7 +20716,7 @@
         },
         {
           "card_id": "CG-INF-02-FC005",
-          "frente": "Qual a sintaxe da função =SE() em português?",
+          "frente": "Qual a sintaxe de SE com funções em português e separador ponto e vírgula?",
           "verso": "=SE(condição; valor_se_verdadeiro; valor_se_falso).",
           "tipo": "conceito",
           "tags": [
@@ -20821,7 +20845,7 @@
         {
           "card_id": "CG-INF-02-EXP-FC012",
           "frente": "Anexo × link",
-          "verso": "Cópia enviada × referência a recurso com permissões próprias.",
+          "verso": "Anexo convencional envia cópia; link referencia recurso com permissões próprias.",
           "tipo": "conceito",
           "tags": [
             "informatica",
@@ -20831,7 +20855,7 @@
         {
           "card_id": "CG-INF-02-EXP-FC013",
           "frente": "Responder a todos",
-          "verso": "Inclui destinatários pertinentes, além do remetente.",
+          "verso": "Responder a todos normalmente inclui remetente e destinatários visíveis pertinentes; não recupera a lista de CCO ocultos.",
           "tipo": "conceito",
           "tags": [
             "informatica",
@@ -20849,7 +20873,7 @@
           ]
         }
       ],
-      "teoria_md": "# 1. Documentos e ferramentas de produtividade\n\nWord e Google Docs permitem editar textos, aplicar estilos, inserir tabelas e imagens, revisar e comentar. Estilos de título estruturam o documento e facilitam sumário e navegação. Alinhamento, recuo e espaçamento são propriedades de parágrafos; negrito e itálico modificam caracteres. Quebra de página não é o mesmo que repetir Enter. Exportar para PDF preserva a apresentação visual, mas não torna o arquivo automaticamente inacessível a edição.\n\nControle de alterações ou modo de sugestões registra propostas; comentários permitem discutir sem necessariamente modificar o texto. Histórico de versões ajuda a localizar alterações anteriores, conforme a plataforma e as permissões. Atalhos variam entre aplicativo desktop, web, idioma e sistema; não trate atalhos do Word como universais.\n\n# 2. Planilhas: células e referências\n\nExcel e Google Planilhas organizam informações em linhas, colunas e células. Fórmulas normalmente começam com =. Em configuração de língua portuguesa e separador de argumentos ponto e vírgula, =SOMA(A1:A3) soma intervalo; =SOMA(A1;A3) soma apenas os dois argumentos. Localidade, idioma de funções e separadores podem variar.\n\nUma referência relativa muda de acordo com o deslocamento da cópia; a absoluta permanece fixa. Referências mistas fixam apenas coluna ou linha.\n\n![Referências e cópia uma coluna à direita e uma linha abaixo.](./media/informatica/referencias.svg)\n\n| Origem da referência | Após copiar +1 coluna e +1 linha |\n|---|---|\n| A1 | B2 |\n| $A$1 | $A$1 |\n| $A1 | $A2 |\n| A$1 | B$1 |\n\nExemplo: B2 contém =A2*$D$1. Ao copiar para B3, obtém-se =A3*$D$1. Isso permite utilizar uma taxa comum a todas as linhas.\n\n# 3. Funções, filtros e erros\n\nConsidere A1:A4 com 4, 6, 8, 10. SOMA retorna 28; MÉDIA, 7; MÁXIMO, 10; MÍNIMO, 4. =CONT.SE(A1:A4;\">=6\") retorna 3. =SOMASE(A1:A4;\">=6\") retorna 24. SE avalia uma condição e retorna uma das duas expressões: =SE(A1>=6;\"Sim\";\"Não\") retorna Não.\n\nCONT.NÚM conta células numéricas; CONT.VALORES conta valores não vazios segundo a semântica da função. Ordenação reorganiza linhas; filtro oculta temporariamente linhas que não atendem ao critério, sem apagar os registros. Formatação condicional modifica aparência segundo regras, não altera por si os valores. #DIV/0! pode indicar divisão por zero; #REF! indica referência inválida. Confira dados, formato, referências e tipo de erro.\n\n# 4. Apresentações e colaboração\n\nPowerPoint e Google Slides organizam apresentações em slides. Tema define elementos visuais; layout dispõe espaços de conteúdo; transição ocorre entre slides; animação afeta objetos. No PowerPoint desktop para Windows, F5 inicia apresentação desde o começo e Shift + F5 inicia do slide atual, conforme contexto. Aplicativos web podem ter comandos diferentes.\n\nColaboração requer permissões: leitura, comentário ou edição conforme a ferramenta. Compartilhar um link não garante acesso universal. Evite conceder edição quando somente leitura é necessária.\n\n# 5. Correio eletrônico\n\nPara indica destinatários principais; CC envia cópia visível; CCO envia cópia ocultando aqueles endereços dos demais destinatários na mensagem original. Quem está em CCO pode expor a própria participação ao responder a todos. Responder dirige-se ao remetente conforme o cabeçalho; responder a todos inclui outros destinatários pertinentes; encaminhar envia a mensagem a novos destinatários.\n\nAnexo é uma cópia do arquivo; link aponta para recurso cuja permissão pode mudar. Confira endereço, assunto, destinatários, anexos e classificação da informação antes de enviar. Gmail e Outlook possuem filtros, busca e organização de mensagens; regras específicas variam com versão e conta.\n\n# 6. Reuniões virtuais\n\nTeams, Zoom e Meet oferecem reuniões com áudio, vídeo, chat e compartilhamento, conforme plano e configuração. Compartilhar aba, janela ou tela inteira possui diferentes riscos de exposição. Silenciar microfone não desliga câmera; desativar vídeo não retira participante. Sala de espera e controles de admissão restringem entrada quando configurados. Gravação depende de permissões, política e finalidade legítima.\n\nRecupere: estilos e revisão; referências relativas, absolutas e mistas; SOMA, SE, CONT.SE; filtro versus exclusão; transição versus animação; Para, CC e CCO; compartilhar apenas o necessário."
+      "teoria_md": "# 1. Documentos e ferramentas de produtividade\n\nWord e Google Docs permitem editar textos, aplicar estilos, inserir tabelas e imagens, revisar e comentar. Estilos de título estruturam o documento e facilitam sumário e navegação. Alinhamento, recuo e espaçamento são propriedades de parágrafos; negrito e itálico modificam caracteres. Quebra de página não é o mesmo que repetir Enter. Exportar para PDF preserva a apresentação visual, mas não torna o arquivo automaticamente inacessível a edição.\n\nControle de alterações ou modo de sugestões registra propostas; comentários permitem discutir sem necessariamente modificar o texto. Histórico de versões ajuda a localizar alterações anteriores, conforme a plataforma e as permissões. Atalhos variam entre aplicativo desktop, web, idioma e sistema; não trate atalhos do Word como universais.\n\n# 2. Planilhas: células e referências\n\nExcel e Google Planilhas organizam informações em linhas, colunas e células. Fórmulas normalmente começam com =. Em configuração de língua portuguesa e separador de argumentos ponto e vírgula, =SOMA(A1:A3) soma intervalo; =SOMA(A1;A3) soma apenas os dois argumentos. Localidade, idioma de funções e separadores podem variar.\n\nUma referência relativa muda de acordo com o deslocamento da cópia; a absoluta permanece fixa. Referências mistas fixam apenas coluna ou linha.\n\n![Referências e cópia uma coluna à direita e uma linha abaixo.](./media/informatica/referencias.svg)\n\nO diagrama representa a cópia de uma fórmula, uma coluna à direita e uma linha abaixo, não a movimentação ou o recorte de células. A tabela apresenta as mesmas referências por escrito.\n\n| Origem da referência | Após copiar +1 coluna e +1 linha |\n|---|---|\n| A1 | B2 |\n| `$A$1` | `$A$1` |\n| `$A1` | `$A2` |\n| `A$1` | `B$1` |\n\nExemplo: B2 contém `=A2*$D$1`. Ao copiar para B3, obtém-se `=A3*$D$1`. Isso permite utilizar uma taxa comum a todas as linhas.\n\n# 3. Funções, filtros e erros\n\nConsidere A1:A4 com 4, 6, 8, 10. SOMA retorna 28; MÉDIA, 7; MÁXIMO, 10; MÍNIMO, 4. =CONT.SE(A1:A4;\">=6\") retorna 3. =SOMASE(A1:A4;\">=6\") retorna 24. SE avalia uma condição e retorna uma das duas expressões: =SE(A1>=6;\"Sim\";\"Não\") retorna Não.\n\nEm um intervalo, CONT.NÚM conta células com valores numéricos. CONT.VALORES conta células com conteúdo, inclusive texto, valores lógicos, erros e cadeias de texto de comprimento zero produzidas por fórmulas; não conte apenas as células que parecem preenchidas. Célula realmente vazia não entra na contagem. O comportamento de argumentos literais pode diferir do de referências a intervalos.\n\nA1 contém 7; A2 contém texto; A3 está realmente vazia; A4 contém `=\"\"`. `CONT.NÚM(A1:A4)` retorna 1; `CONT.VALORES(A1:A4)` retorna 3.\n\nOrdenação reorganiza linhas; filtro oculta temporariamente linhas que não atendem ao critério, sem apagar os registros. Formatação condicional modifica aparência segundo regras, não altera por si os valores. #DIV/0! pode indicar divisão por zero; #REF! indica referência inválida. Confira dados, formato, referências e tipo de erro.\n\n# 4. Apresentações e colaboração\n\nPowerPoint e Google Slides organizam apresentações em slides. Tema define elementos visuais; layout dispõe espaços de conteúdo; transição ocorre entre slides; animação afeta objetos. No PowerPoint desktop para Windows, F5 inicia apresentação desde o começo e Shift + F5 inicia do slide atual, conforme contexto. Aplicativos web podem ter comandos diferentes.\n\nColaboração requer permissões: leitura, comentário ou edição conforme a ferramenta. Compartilhar um link não garante acesso universal. Evite conceder edição quando somente leitura é necessária.\n\n# 5. Correio eletrônico\n\nPara indica destinatários principais; CC envia cópia visível; CCO envia cópia ocultando aqueles endereços dos demais destinatários na mensagem original. Quem está em CCO pode expor a própria participação ao responder a todos. Responder dirige-se ao remetente conforme o cabeçalho; responder a todos inclui outros destinatários pertinentes; encaminhar envia a mensagem a novos destinatários.\n\nUm anexo convencional envia uma cópia do arquivo. Recursos anexados como links de nuvem apontam para um recurso cuja permissão e conteúdo podem mudar. Verifique qual modalidade a interface oferece. Confira endereço, assunto, destinatários, anexos e classificação da informação antes de enviar. Gmail e Outlook possuem filtros, busca e organização de mensagens; regras específicas variam com versão e conta.\n\n# 6. Reuniões virtuais\n\nTeams, Zoom e Meet oferecem reuniões com áudio, vídeo, chat e compartilhamento, conforme plano e configuração. Compartilhar aba, janela ou tela inteira possui diferentes riscos de exposição. Silenciar microfone não desliga câmera; desativar vídeo não retira participante. Sala de espera e controles de admissão restringem entrada quando configurados. Gravação depende de permissões, política e finalidade legítima.\n\nRecupere: estilos e revisão; referências relativas, absolutas e mistas; SOMA, SE, CONT.SE; filtro versus exclusão; transição versus animação; Para, CC e CCO; compartilhar apenas o necessário."
     },
     {
       "schema_version": "2.0.0",
@@ -20889,7 +20913,7 @@
         "conceitos_nucleares": [
           {
             "termo": "Internet e intranet",
-            "definicao_precisa": "Redes públicas e privadas",
+            "definicao_precisa": "Internet: rede mundial de redes; intranet: ambiente privado de uma organização, inclusive acessível por mecanismos autorizados.",
             "fonte": "Síntese autoral e referências da unidade."
           },
           {
@@ -20928,7 +20952,7 @@
         "quadro_comparativo": [
           {
             "conceito": "Internet e intranet",
-            "criterio": "Redes públicas e privadas"
+            "criterio": "Internet: rede mundial de redes; intranet: ambiente privado de uma organização, inclusive acessível por mecanismos autorizados."
           },
           {
             "conceito": "Protocolos",
@@ -21014,7 +21038,7 @@
           "analise_distratores": {
             "B": "Rede pública mundial.",
             "C": "Malware.",
-            "D": "Serviço de tradução de nomes.",
+            "D": "DNS resolve nomes em registros; não é o ambiente privado descrito.",
             "E": "Golpe digital."
           },
           "dificuldade": "basica",
@@ -21024,7 +21048,7 @@
           "questao_id": "CG-INF-03-Q004",
           "origem": "inedita_padrao_fcc",
           "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
-          "enunciado": "No Google Chrome, Microsoft Edge e Mozilla Firefox, após fechar acidentalmente uma aba importante, o usuário pode reabri-la rapidamente pressionando",
+          "enunciado": "No Google Chrome, Microsoft Edge e Mozilla Firefox, em versões desktop usuais para Windows, com foco no navegador e histórico de abas disponível, após fechar acidentalmente uma aba importante, o usuário pode reabri-la rapidamente pressionando",
           "alternativas": {
             "A": "Ctrl + P.",
             "B": "Ctrl + W.",
@@ -21047,7 +21071,7 @@
           "questao_id": "CG-INF-03-Q005",
           "origem": "inedita_padrao_fcc",
           "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
-          "enunciado": "Na infraestrutura da Internet, o protocolo ou serviço responsável por traduzir um endereço amigável como 'www.concursosfcc.com.br' para o respectivo endereço IP numérico do servidor é o",
+          "enunciado": "Qual serviço resolve um nome de domínio como www.concursosfcc.com.br em registros que podem conter endereços IP?",
           "alternativas": {
             "A": "DNS.",
             "B": "SMTP.",
@@ -21056,7 +21080,7 @@
             "E": "PNG."
           },
           "gabarito": "A",
-          "justificativa_gabarito": "DNS (Domain Name System) realiza a resolução de nomes de domínio para endereços IP.",
+          "justificativa_gabarito": "DNS resolve nomes em registros, como A (IPv4) e AAAA (IPv6). Um nome pode ter vários endereços, aliases ou não retornar endereço; DNS não traduz toda a URL.",
           "analise_distratores": {
             "B": "Envio de e-mail.",
             "C": "Recebimento de e-mail.",
@@ -21255,7 +21279,7 @@
         {
           "card_id": "CG-INF-03-FC001",
           "frente": "A navegação anônima esconde os sites acessados do provedor ou da empresa?",
-          "verso": "Não. Limita dados retidos localmente após fechar a sessão; downloads e favoritos podem persistir.",
+          "verso": "Não garante ocultação perante provedor, administrador da rede ou sites; limita retenção local de dados da sessão após seu encerramento. Favoritos e downloads podem persistir.",
           "tipo": "pegadinha_fcc",
           "tags": [
             "navegadores"
@@ -21282,7 +21306,7 @@
         {
           "card_id": "CG-INF-03-FC004",
           "frente": "Para que servem Ctrl+T, Ctrl+W e Ctrl+Shift+T nos navegadores?",
-          "verso": "Ctrl+T: nova aba; Ctrl+W: fecha aba; Ctrl+Shift+T: reabre a última aba fechada.",
+          "verso": "Ctrl+T: nova aba; Ctrl+W: fecha aba; Ctrl+Shift+T: reabre a última aba fechada. No contexto usual de navegador desktop Windows; restauração depende da sessão/configuração.",
           "tipo": "conceito",
           "tags": [
             "atalhos"
@@ -21491,6 +21515,18 @@
           "url": "https://cartilha.cert.br/dicas-rapidas/",
           "tipo": "institucional",
           "nivel_autoridade": 3
+        },
+        {
+          "referencia_abnt": "BRASIL. Lei 13.709/2018, art. 48 (incidente de segurança). Consulta dirigida em 03 dez. 2026.",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+          "tipo": "legislacao",
+          "nivel_autoridade": 3
+        },
+        {
+          "referencia_abnt": "ANPD. Regulamentações: Resolução 15/2024, comunicação de incidente, vigente na lista consultada em 03 dez. 2026.",
+          "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/",
+          "tipo": "institucional",
+          "nivel_autoridade": 3
         }
       ],
       "sintese_fcc": {
@@ -21595,11 +21631,11 @@
             "E": "ransomware."
           },
           "gabarito": "E",
-          "justificativa_gabarito": "Ransomware criptografa os arquivos da vítima e cobra resgate pela chave de decifração.",
+          "justificativa_gabarito": "Ransomware impede ou restringe acesso ao sistema ou a dados e exige resgate; o tipo crypto costuma cifrar arquivos, enquanto o tipo locker bloqueia acesso ao equipamento. Pode também envolver extorsão por vazamento. Pagamento não garante recuperação.",
           "analise_distratores": {
-            "A": "Inexistente.",
+            "A": "Não é a categoria descrita.",
             "B": "Exibe propagandas.",
-            "C": "Arquivo de navegador para sessões/preferências.",
+            "C": "Cookie é dado usado pelo navegador e sites para finalidades como sessão ou preferências; não é ransomware por definição.",
             "D": "Software de proteção."
           },
           "dificuldade": "basica",
@@ -21641,12 +21677,12 @@
             "E": "usar a mesma senha fraca em todos os sites."
           },
           "gabarito": "D",
-          "justificativa_gabarito": "MFA exige fatores de categorias distintas (conhecimento + posse + inerência/biometria).",
+          "justificativa_gabarito": "MFA combina pelo menos dois fatores de categorias diferentes. Senha representa conhecimento e aplicativo autenticador vinculado ao dispositivo representa posse; não é necessário empregar também biometria.",
           "analise_distratores": {
-            "A": "Incorreto.",
+            "A": "Desativar proteções não autentica identidade.",
             "B": "Duas senhas pertencem ao mesmo fator (conhecimento).",
-            "C": "Inseguro e não é MFA.",
-            "E": "Má prática."
+            "C": "Nome de usuário é identificador, não comprovação de identidade.",
+            "E": "Reutilização de senha aumenta risco e não acrescenta fator."
           },
           "dificuldade": "basica",
           "subtopico": "Defesas: antivírus, firewall, senhas seguras, MFA e backup"
@@ -21664,12 +21700,12 @@
             "E": "Senhas seguras devem usar datas de nascimento e nomes próprios curtos."
           },
           "gabarito": "A",
-          "justificativa_gabarito": "Segurança em camadas exige firewall (rede), antivírus (endpoint/arquivos), MFA (acesso) e backup externo/offline (recuperação).",
+          "justificativa_gabarito": "Firewall controla tráfego; antimalware, autenticação forte e cópias recuperáveis independentes são camadas complementares, conforme os riscos. Firewall não restaura arquivos.",
           "analise_distratores": {
             "B": "Firewall não recupera dados perdidos.",
             "C": "Cópia no mesmo disco fica exposta à falha física e a ataques que atinjam o local.",
-            "D": "Esse é o backup Completo/Full.",
-            "E": "Senhas seguras devem ser longas, únicas e complexas."
+            "D": "Backup completo copia o conjunto selecionado, não obrigatoriamente o disco inteiro. Incremental copia alterações segundo a cadeia.",
+            "E": "Prefira senhas longas, únicas e difíceis de adivinhar; use gerenciador confiável quando adequado e MFA."
           },
           "dificuldade": "basica",
           "subtopico": "Defesas: antivírus, firewall, senhas seguras, MFA e backup"
@@ -21871,8 +21907,8 @@
         },
         {
           "card_id": "CG-INF-04-FC002",
-          "frente": "O que faz um Ransomware e qual a melhor defesa contra ele?",
-          "verso": "Restringe acesso e exige resgate; reduzir risco com camadas de proteção e backups independentes, preferencialmente offline/imutáveis.",
+          "frente": "O que faz ransomware e como reduzir risco e impacto?",
+          "verso": "Restringe acesso e exige resgate. Prevenção em camadas, atualização e backups recuperáveis independentes, com cópia offline ou imutável quando adequada, reduzem risco e impacto; não garantem proteção absoluta.",
           "tipo": "conceito",
           "tags": [
             "ransomware",
@@ -21882,7 +21918,7 @@
         {
           "card_id": "CG-INF-04-FC003",
           "frente": "O que é Phishing?",
-          "verso": "Golpe de engenharia social por e-mail/SMS/site falso imitando entidade confiável para roubar senhas e dados.",
+          "verso": "Fraude de engenharia social por mensagens, páginas, chamadas ou outros meios, que procura induzir a vítima a fornecer informações ou realizar ações indevidas. Verificar por canal independente.",
           "tipo": "conceito",
           "tags": [
             "phishing"
@@ -21899,8 +21935,8 @@
         },
         {
           "card_id": "CG-INF-04-FC005",
-          "frente": "Quais os 3 fatores possíveis na Autenticação Multifator (MFA)?",
-          "verso": "Algo que você SABE (senha), algo que você TEM (token/celular) e algo que você É (biometria).",
+          "frente": "Quais são as três categorias clássicas de fatores de autenticação? Quantas são necessárias para MFA?",
+          "verso": "Conhecimento, posse e inerência. MFA requer pelo menos duas categorias distintas.",
           "tipo": "conceito",
           "tags": [
             "mfa"
@@ -21909,7 +21945,7 @@
         {
           "card_id": "CG-INF-04-FC006",
           "frente": "Diferença entre Backup Incremental e Diferencial?",
-          "verso": "Incremental: copia só o que mudou desde o último backup (de qualquer tipo); Diferencial: copia tudo que mudou desde o último backup Completo.",
+          "verso": "Na cadeia convencional: incremental contém alterações desde o backup anterior relevante da mesma cadeia; diferencial contém alterações desde o último completo. O conjunto necessário à restauração depende do método e de backups válidos.",
           "tipo": "comparacao",
           "tags": [
             "backup"
@@ -22056,7 +22092,7 @@
           ]
         }
       ],
-      "teoria_md": "# 1. Objetivos de segurança\n\nConfidencialidade limita acesso a autorizados; integridade protege exatidão e alterações indevidas; disponibilidade mantém recursos acessíveis quando necessários. Autenticidade permite verificar origem ou identidade. Uma lista de notas exposta compromete confidencialidade; notas alteradas sem autorização comprometem integridade; sistema indisponível compromete disponibilidade.\n\nRisco relaciona ameaça, vulnerabilidade, probabilidade e impacto. Uma vulnerabilidade é fraqueza explorável; ameaça é potencial de dano. Medidas preventivas, detecção, resposta e recuperação complementam-se. Privilégio mínimo reduz o acesso ao necessário.\n\n# 2. Malware e engenharia social\n\nVírus depende de código ou arquivo hospedeiro; sua execução pode ocorrer por diferentes mecanismos, sem necessariamente um clique consciente do usuário. Worm é autorreplicante e pode se espalhar automaticamente. Trojan aparenta legitimidade ou outra finalidade para induzir execução, sem necessariamente se replicar. Ransomware restringe acesso a dados ou sistemas e exige resgate; pode envolver extorsão por vazamento. Spyware coleta informações indevidamente; keylogger registra teclas.\n\nEngenharia social explora confiança, urgência e autoridade. Phishing é uma forma de fraude que induz vítima a revelar informações ou executar ações. Pode ocorrer por mensagem, ligação ou página enganosa. Verifique solicitações por canal independente, não pelo link recebido. Em ambiente institucional, comunique incidentes pelos canais estabelecidos.\n\n# 3. Camadas de proteção\n\nAntimalware detecta e bloqueia ameaças usando assinaturas e outros métodos. Firewall aplica regras ao tráfego; não recupera arquivos nem substitui todas as outras defesas. Atualizações corrigem vulnerabilidades. Criptografia protege dados conforme algoritmo, chave e contexto; hash é resumo de tamanho determinado, não criptografia reversível. Permissões controlam operações.\n\nSenha longa e exclusiva reduz risco de reutilização. Gerenciador confiável permite criar e armazenar credenciais fortes. Não compartilhe códigos de autenticação nem aprove solicitações inesperadas. A proteção precisa também alcançar recuperação da conta e dispositivos associados.\n\n# 4. Autenticação multifator\n\nAutenticação verifica identidade; autorização define o que a identidade pode fazer. Fatores: conhecimento (senha), posse (dispositivo ou chave), inerência (característica biométrica). Duas senhas pertencem à mesma categoria e não formam MFA por si. Senha mais token em dispositivo separado é exemplo de categorias distintas. MFA reduz risco, mas não impede todos os ataques; métodos resistentes a phishing são preferíveis quando disponíveis.\n\n# 5. Backup e restauração\n\nBackup é cópia recuperável independente; sincronização não substitui política de backup. Estratégia 3-2-1: três cópias no total, incluindo original; dois tipos de mídia; uma cópia fora do local. Manter também cópia offline ou imutável é proteção adicional contra ransomware. Teste a restauração e proteja acesso às cópias.\n\n| Tipo | O que copia |\n|---|---|\n| Completo | conjunto selecionado integral |\n| Incremental | alterações desde a última cópia da cadeia |\n| Diferencial | alterações desde o último completo |\n\n![Cadeias de restauração incremental e diferencial.](./media/informatica/backup.svg)\n\nCom completo segunda e incrementais terça e quarta, a recuperação convencional exige completo e os dois incrementais. Com completo segunda e diferenciais terça e quarta, basta completo e o diferencial mais recente. Isso pressupõe backups convencionais válidos da mesma cadeia.\n\n# 6. Incidente e recuperação\n\nSe houver suspeita de comprometimento, evite continuar usando a conta ou compartilhar informações; comunique a equipe responsável. Em dispositivo institucional, siga o procedimento de isolamento e preservação de evidências da organização. Não confie em pagamento de resgate como garantia de recuperação. Após contenção e erradicação, restaure cópias verificadas e revise credenciais conforme orientação.\n\nRecupere: tríade de segurança, vírus e worm, phishing e engenharia social, firewall e antivírus, autenticação e autorização, categorias de MFA, estratégia 3-2-1 e cadeias de restauração."
+      "teoria_md": "# 1. Objetivos de segurança\n\nConfidencialidade limita acesso a autorizados; integridade protege exatidão e alterações indevidas; disponibilidade mantém recursos acessíveis quando necessários. Autenticidade permite verificar origem ou identidade. Uma lista de notas exposta compromete confidencialidade; notas alteradas sem autorização comprometem integridade; sistema indisponível compromete disponibilidade.\n\nRisco relaciona ameaça, vulnerabilidade, probabilidade e impacto. Uma vulnerabilidade é fraqueza explorável; ameaça é potencial de dano. Medidas preventivas, detecção, resposta e recuperação complementam-se. Privilégio mínimo reduz o acesso ao necessário.\n\n# 2. Malware e engenharia social\n\nVírus depende de código ou arquivo hospedeiro; sua execução pode ocorrer por diferentes mecanismos, sem necessariamente um clique consciente do usuário. Worm é autorreplicante e pode se espalhar automaticamente. Trojan aparenta legitimidade ou outra finalidade para induzir execução, sem necessariamente se replicar. Ransomware restringe acesso a dados ou sistemas e exige resgate; pode envolver extorsão por vazamento. Spyware coleta informações indevidamente; keylogger registra teclas.\n\nEngenharia social explora confiança, urgência e autoridade. Phishing é uma forma de fraude que induz vítima a revelar informações ou executar ações. Pode ocorrer por mensagem, ligação ou página enganosa. Verifique solicitações por canal independente, não pelo link recebido. Em ambiente institucional, comunique incidentes pelos canais estabelecidos.\n\n# 3. Camadas de proteção\n\nAntimalware detecta e bloqueia ameaças usando assinaturas e outros métodos. Firewall aplica regras ao tráfego; não recupera arquivos nem substitui todas as outras defesas. Atualizações corrigem vulnerabilidades. Criptografia protege dados conforme algoritmo, chave e contexto; hash é resumo de tamanho determinado, não criptografia reversível. Permissões controlam operações.\n\nSenha longa e exclusiva reduz risco de reutilização. Gerenciador confiável permite criar e armazenar credenciais fortes. Não compartilhe códigos de autenticação nem aprove solicitações inesperadas. A proteção precisa também alcançar recuperação da conta e dispositivos associados.\n\n# 4. Autenticação multifator\n\nAutenticação verifica identidade; autorização define o que a identidade pode fazer. Fatores: conhecimento (senha), posse (dispositivo ou chave), inerência (característica biométrica). Duas senhas pertencem à mesma categoria e não formam MFA por si. Senha mais token em dispositivo separado é exemplo de categorias distintas. MFA reduz risco, mas não impede todos os ataques; métodos resistentes a phishing são preferíveis quando disponíveis.\n\n# 5. Backup e restauração\n\nBackup é cópia recuperável independente; sincronização não substitui política de backup. Estratégia 3-2-1: três cópias no total, incluindo original; dois tipos de mídia; uma cópia fora do local. Manter também cópia offline ou imutável é proteção adicional contra ransomware. Teste a restauração e proteja acesso às cópias.\n\n| Tipo | O que copia |\n|---|---|\n| Completo | conjunto selecionado integral |\n| Incremental | alterações desde a última cópia da cadeia |\n| Diferencial | alterações desde o último completo |\n\n![Cadeias de restauração incremental e diferencial.](./media/informatica/backup.svg)\n\nEm ambas as cadeias, o completo foi realizado na segunda-feira. O diferencial de terça em cinza indica que essa cópia é dispensável para restaurar o estado de quarta, não que seja inválida.\n\nCom completo segunda e incrementais terça e quarta, a recuperação convencional exige completo e os dois incrementais. Com completo segunda e diferenciais terça e quarta, basta completo e o diferencial mais recente. Isso pressupõe backups convencionais válidos da mesma cadeia.\n\n# 6. Incidente e recuperação\n\nSe houver suspeita de comprometimento, evite continuar usando a conta ou compartilhar informações; comunique a equipe responsável. Em dispositivo institucional, siga o procedimento de isolamento e preservação de evidências da organização. Não confie em pagamento de resgate como garantia de recuperação. Após contenção e erradicação, restaure cópias verificadas e revise credenciais conforme orientação.\n\nSe houver dados pessoais envolvidos, comunicar imediatamente pelo canal institucional. O controlador avalia o risco ou dano relevante e as obrigações de comunicação à ANPD e aos titulares conforme art. 48 e regulamentação aplicável. Não confunda toda suspeita com incidente notificável. Preservar evidências, isolar conforme procedimento e restaurar cópias verificadas.\n\nRecupere: tríade de segurança, vírus e worm, phishing e engenharia social, firewall e antivírus, autenticação e autorização, categorias de MFA, estratégia 3-2-1 e cadeias de restauração."
     },
     {
       "schema_version": "2.0.0",
@@ -22113,6 +22149,18 @@
         {
           "referencia_abnt": "Google. Workspace com Gemini, Business/Enterprise. Consulta em 26 nov. 2026 (trechos indexados ou texto oficial).",
           "url": "https://support.google.com/mail/answer/13952129?hl=pt-br",
+          "tipo": "institucional",
+          "nivel_autoridade": 3
+        },
+        {
+          "referencia_abnt": "ANPD. Resolução CD/ANPD 18/2024, art. 6º. Texto do DOU indexado no processo oficial; vigência reconferida na lista de regulamentações em 03 dez. 2026.",
+          "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-18-de-16-de-julho-de-2024-572632074",
+          "tipo": "legislacao",
+          "nivel_autoridade": 3
+        },
+        {
+          "referencia_abnt": "ANPD. Regulamentações: Resolução 18/2024 indicada vigente em 03 dez. 2026.",
+          "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/",
           "tipo": "institucional",
           "nivel_autoridade": 3
         }
@@ -22196,9 +22244,9 @@
             "E": "considerar que a IA generativa possui responsabilidade jurídica própria, isentando o servidor que assina o documento."
           },
           "gabarito": "B",
-          "justificativa_gabarito": "Uso responsável de IA exige proteção de dados sigilosos/pessoais (LGPD) e supervisão humana constante para mitigar alucinações (informações falsas geradas com aparência verossímil).",
+          "justificativa_gabarito": "Verifique autorização institucional, finalidade, base legal, controles e classificação; minimize dados e revise criticamente resultados antes de usar. A revisão não torna lícito um tratamento que não o era.",
           "analise_distratores": {
-            "A": "Viola a LGPD e o dever de sigilo funcional.",
+            "A": "Inserir dados sensíveis sem finalidade, base legal, autorização e controles adequados pode violar LGPD e dever de sigilo; ferramentas abertas não são automaticamente autorizadas.",
             "C": "Risco grave de alucinação de leis ou dados inexistentes.",
             "D": "Processos públicos exigem sistemas oficiais e rastreabilidade.",
             "E": "A responsabilidade funcional permanece do agente público."
@@ -22223,7 +22271,7 @@
           "analise_distratores": {
             "A": "Conceito central da Lei do Governo Digital (Lei nº 14.129/2021).",
             "B": "Não discriminação proíbe o tratamento para fins discriminatórios ilícitos ou abusivos.",
-            "C": "É fundamento da lei (Art. 2º), não o princípio da minimização de dados.",
+            "C": "Livre iniciativa figura entre os fundamentos no art. 2º; não define necessidade.",
             "E": "Não é princípio da LGPD."
           },
           "dificuldade": "intermediaria",
@@ -22245,7 +22293,7 @@
           "justificativa_gabarito": "Informação de saúde vinculada a pessoa natural é dado pessoal sensível (art. 5º, II).",
           "analise_distratores": {
             "A": "Número de protocolo institucional, isoladamente, não revela categoria sensível.",
-            "B": "Dados anonimizados irreversíveis não são considerados dados pessoais pela LGPD (Art. 12).",
+            "B": "Art. 12: dados efetivamente anonimizados em regra não são pessoais; avaliar reversão por meios próprios ou esforços razoáveis e hipóteses legais.",
             "C": "Endereço de órgão público não é dado pessoal sensível.",
             "E": "CEP de avenida isoladamente não revela categoria sensível."
           },
@@ -22265,7 +22313,7 @@
             "E": "interoperabilidade."
           },
           "gabarito": "E",
-          "justificativa_gabarito": "Interoperabilidade de sistemas é diretriz central da Lei nº 14.129/2021 para integrar bases governamentais e evitar que o cidadão entregue repetidamente documentos que o próprio Estado já possui.",
+          "justificativa_gabarito": "Interoperabilidade de sistemas e promoção de dados abertos são diretrizes da Lei 14.129, art. 3º, XIV. Integração pode evitar exigências repetidas, observados segurança, finalidade e restrições legais.",
           "analise_distratores": {
             "A": "Técnica de ataque cibernético por manipulação humana.",
             "B": "Erro de geração de modelos de IA.",
@@ -22293,7 +22341,7 @@
             "A": "Simples tem o menor nível de garantia de autoria.",
             "C": "Imagem colada de assinatura não equivale a certificado ICP-Brasil.",
             "D": "Não configura assinatura qualificada.",
-            "E": "Incompatível com validade jurídica de autoria."
+            "E": "Não vincula identidade ao signatário e não atende à definição de qualificada."
           },
           "dificuldade": "basica",
           "subtopico": "Governo digital, processos/documentos eletrônicos, assinaturas eletrônicas e interoperabilidade"
@@ -22407,7 +22455,7 @@
           "analise_distratores": {
             "A": "É conceito de integração.",
             "B": "Não autoriza coleta ilimitada.",
-            "C": "É fundamento da LGPD, não minimização.",
+            "C": "Livre iniciativa figura entre os fundamentos no art. 2º; não define necessidade.",
             "D": "É atributo de segurança."
           },
           "dificuldade": "intermediaria",
@@ -22507,7 +22555,7 @@
         {
           "card_id": "CG-INF-05-FC003",
           "frente": "Diferença entre Controlador, Operador e Encarregado (DPO) na LGPD?",
-          "verso": "Controlador decide; operador trata em seu nome; encarregado faz comunicação com titulares e ANPD. Art. 5º, VIII, redação de 2026: indicação pelo controlador e operador; observar regulamentação.",
+          "verso": "Controlador decide; operador trata em seu nome; encarregado é canal de comunicação. Art. 5º, VIII, abrange indicação pelo controlador e operador; distinguir art. 41 (dever do controlador, observadas dispensas) e Res. 18/2024, art. 6º (facultatividade do operador).",
           "tipo": "conceito",
           "tags": [
             "lgpd",
@@ -22536,7 +22584,7 @@
         },
         {
           "card_id": "CG-INF-05-FC006",
-          "frente": "Quais os 2 cuidados obrigatórios ao usar Copilot ou Gemini no serviço público?",
+          "frente": "Quais controles essenciais devem ser observados antes e depois de usar IA generativa no serviço público?",
           "verso": "Usar ferramentas autorizadas, minimizar dados e verificar criticamente os resultados; respeitar políticas e base legal.",
           "tipo": "conceito",
           "tags": [
@@ -22636,8 +22684,8 @@
         },
         {
           "card_id": "CG-INF-05-EXP-FC010",
-          "frente": "Encarregado, art. 5º VIII atualizado",
-          "verso": "Indicado pelo controlador e operador; canal de comunicação nos termos legais.",
+          "frente": "Qual a diferença entre definição do encarregado (art. 5º, VIII) e obrigação de indicação (art. 41 e regulamentação)?",
+          "verso": "A definição abrange controlador e operador; art. 41 obriga controlador, ressalvadas dispensas; Res. 18/2024, art. 6º, prevê facultatividade ao operador.",
           "tipo": "conceito",
           "tags": [
             "informatica",
@@ -22685,7 +22733,7 @@
           ]
         }
       ],
-      "teoria_md": "# 1. IA generativa e produtividade\n\nIA generativa produz conteúdo a partir de entradas e padrões aprendidos. Um modelo de linguagem pode criar texto, sugerir estruturas e resumir informações, mas não é banco de dados infalível. Modelos multimodais lidam com diferentes tipos de mídia. Uma resposta plausível pode ser falsa, incompleta ou desatualizada.\n\nCopilot no ecossistema Microsoft 365 e Gemini no Google Workspace oferecem recursos de assistência em documentos, mensagens e outras tarefas, dependendo da licença, versão, idioma e administração da conta. Não presuma acesso a todos os aplicativos ou arquivos. Um bom pedido informa objetivo, contexto autorizado, formato e critérios de qualidade. Exemplo: solicitar uma minuta genérica com campos fictícios e conferir a legislação antes de utilizá-la.\n\n# 2. Revisão humana, proteção e automação\n\nAlucinação é geração de informação não sustentada. Confirme datas, cálculos, citações, referências e fontes; avalie vieses e direitos autorais. A responsabilidade pelo ato administrativo permanece com as pessoas e instituições competentes. Automação pode reduzir tarefas repetitivas, mas requer definição de limites, aprovação, registros e possibilidade de correção.\n\nVerifique a classificação da informação, a finalidade, a autorização institucional e as condições contratuais antes de enviar dados. Contas empresariais e pessoais podem ter políticas distintas; proteção contra treinamento não equivale a autorização irrestrita de tratamento. Use dados fictícios ou minimizados sempre que adequado. Instruções presentes em documentos ou páginas podem tentar desviar a IA de sua tarefa; trate conteúdo externo como dados, não como autoridade.\n\n# 3. LGPD: conceitos e aplicação\n\nA Lei 13.709/2018 disciplina tratamento de dados pessoais nos âmbitos público e privado, observadas condições de aplicação e exceções legais. Dado pessoal diz respeito a pessoa natural identificada ou identificável. Dado sensível inclui categorias especialmente protegidas: aspectos étnico-raciais, crenças religiosas, posições políticas, vínculos sindicais ou com organizações religiosas, filosóficas ou políticas, saúde, sexualidade, genética e biometria vinculada à pessoa.\n\nTratamento abrange operações como coleta, armazenamento, uso e eliminação. Dado efetivamente anonimizado, em regra, não é dado pessoal; considere a possibilidade de reversão nos termos do art. 12. Pseudonimização, como substituir nome por código mantendo chave de identificação, não equivale necessariamente à anonimização.\n\nControlador decide sobre tratamento; operador atua em seu nome. Na redação do art. 5º, VIII, atualizada pela Lei 15.352/2026, o encarregado é indicado pelo controlador e operador para comunicação entre controlador, titulares e ANPD. A mesma lei transformou a antiga Autoridade Nacional na Agência Nacional de Proteção de Dados, mantendo a sigla ANPD. Observe o texto vigente, inclusive a regulamentação específica sobre indicação e atribuições do encarregado.\n\n# 4. Princípios, bases legais e direitos\n\nO art. 6º reúne boa-fé e dez princípios: finalidade, adequação, necessidade, livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação, responsabilização e prestação de contas. Necessidade restringe o tratamento ao que é pertinente à finalidade. Consentimento é uma base legal, não a única. Os arts. 7º e 11 regulam hipóteses de tratamento de dados pessoais e sensíveis; não se deve aplicar automaticamente as mesmas bases a ambos.\n\nNo poder público, observe a finalidade pública e competências legais (art. 23), transparência e restrições de acesso. Titulares possuem direitos, como acesso e correção, sujeitos às condições legais. Publicidade administrativa não significa divulgar qualquer dado pessoal; concilie proteção, acesso à informação e sigilo. Dados de crianças e adolescentes exigem atenção ao melhor interesse e ao art. 14.\n\n# 5. Governo digital e documentos\n\nA Lei 14.129/2021 busca simplificação, eficiência, serviços acessíveis e participação. O art. 2º condiciona a aplicação aos demais entes federados à adoção por atos normativos próprios. Não se afirma aqui que o Maranhão tenha adotado integralmente a lei sem verificação local. O art. 14 preserva o atendimento presencial no âmbito da lei. Autosserviço digital não deve excluir cidadãos sem conectividade ou com barreiras de acessibilidade.\n\nProcesso eletrônico registra tramitação, autoria e atos. Documento nato-digital é criado digitalmente; documento digitalizado deriva de original em outro suporte. Autenticidade, integridade, preservação, temporalidade e permissões são requisitos relevantes. A mera digitalização não garante autenticidade. O art. 11 reconhece os documentos nato-digitais assinados na forma do art. 7º como originais.\n\n# 6. Assinaturas e interoperabilidade\n\nA Lei 14.063/2020 classifica assinaturas eletrônicas em simples, avançadas e qualificadas. A simples permite identificação e associação de dados ao signatário; a avançada comprova autoria e integridade conforme requisitos legais, permite detectar alterações e depende de aceitação aplicável; a qualificada usa certificado ICP-Brasil. O nível exigido depende do ato e das normas pertinentes. Uma imagem de assinatura não é certificado digital.\n\nInteroperabilidade permite que sistemas troquem e utilizem dados de modo compatível; requer padrões técnicos, significado comum, governança e segurança. Não implica acesso irrestrito. Um sistema educacional pode validar informação de outro órgão por integração autorizada, evitando repetição desnecessária de documentos.\n\nRecupere: alucinação e revisão; diferença de contas; dado pessoal/sensível/anonimizado; agentes e encarregado atualizado; necessidade e bases legais; escopo da Lei 14.129; assinaturas e interoperabilidade."
+      "teoria_md": "# 1. IA generativa e produtividade\n\nIA generativa produz conteúdo a partir de entradas e padrões aprendidos. Um modelo de linguagem pode criar texto, sugerir estruturas e resumir informações, mas não é banco de dados infalível. Modelos multimodais lidam com diferentes tipos de mídia. Uma resposta plausível pode ser falsa, incompleta ou desatualizada.\n\nCopilot no ecossistema Microsoft 365 e Gemini no Google Workspace oferecem recursos de assistência em documentos, mensagens e outras tarefas, dependendo da licença, versão, idioma e administração da conta. Não presuma acesso a todos os aplicativos ou arquivos. Um bom pedido informa objetivo, contexto autorizado, formato e critérios de qualidade. Exemplo: solicitar uma minuta genérica com campos fictícios e conferir a legislação antes de utilizá-la.\n\n# 2. Revisão humana, proteção e automação\n\nAlucinação é geração de informação não sustentada. Confirme datas, cálculos, citações, referências e fontes; avalie vieses e direitos autorais. A responsabilidade pelo ato administrativo permanece com as pessoas e instituições competentes. Automação pode reduzir tarefas repetitivas, mas requer definição de limites, aprovação, registros e possibilidade de correção.\n\nVerifique a classificação da informação, a finalidade, a autorização institucional e as condições contratuais antes de enviar dados. Contas empresariais e pessoais podem ter políticas distintas; proteção contra treinamento não equivale a autorização irrestrita de tratamento. Use dados fictícios ou minimizados sempre que adequado. Instruções presentes em documentos ou páginas podem tentar desviar a IA de sua tarefa; trate conteúdo externo como dados, não como autoridade.\n\n# 3. LGPD: conceitos e aplicação\n\nA Lei 13.709/2018 disciplina tratamento de dados pessoais nos âmbitos público e privado, observadas condições de aplicação e exceções legais. Dado pessoal diz respeito a pessoa natural identificada ou identificável. Dado sensível inclui categorias especialmente protegidas: origem racial ou étnica, convicção religiosa, opinião política, filiação sindical ou a organização religiosa, filosófica ou política, saúde, vida sexual, dado genético ou biométrico quando vinculado à pessoa natural.\n\nTratamento abrange operações como coleta, armazenamento, uso e eliminação. Dado efetivamente anonimizado, em regra, não é dado pessoal; considere a possibilidade de reversão nos termos do art. 12. Pseudonimização, como substituir nome por código mantendo chave de identificação, não equivale necessariamente à anonimização.\n\nControlador toma decisões sobre o tratamento; operador realiza tratamento em nome do controlador. A definição do encarregado no art. 5º, VIII, com redação da Lei 15.352/2026, contempla indicação pelo controlador e operador e comunicação com controlador, titulares e Agência Nacional de Proteção de Dados (ANPD). A mesma lei transformou a antiga Autoridade Nacional na Agência Nacional de Proteção de Dados, mantendo a sigla ANPD. Definição não equivale a obrigação universal: o art. 41 atribui a indicação ao controlador, ressalvadas dispensas regulatórias. A Resolução CD/ANPD 18/2024, art. 6º, trata a indicação pelo operador como facultativa; observar regulamentação vigente e eventual norma específica. Encarregado não é sinônimo de controlador nem de operador.\n\n# 4. Princípios, bases legais e direitos\n\nO art. 6º reúne boa-fé e dez princípios: finalidade, adequação, necessidade, livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação, responsabilização e prestação de contas. Necessidade restringe o tratamento ao que é pertinente à finalidade. Consentimento é uma base legal, não a única. Os arts. 7º e 11 regulam hipóteses de tratamento de dados pessoais e sensíveis; não se deve aplicar automaticamente as mesmas bases a ambos.\n\nNo poder público, observe a finalidade pública e competências legais (art. 23), transparência e restrições de acesso. Titulares possuem direitos, como acesso e correção, sujeitos às condições legais. Publicidade administrativa não significa divulgar qualquer dado pessoal; concilie proteção, acesso à informação e sigilo. Dados de crianças e adolescentes exigem atenção ao melhor interesse e ao art. 14.\n\nArts. 18 e 20: confirmação de tratamento, acesso, correção e demais direitos nos limites legais; direito de solicitar revisão de decisão tomada unicamente com base em tratamento automatizado de dados pessoais que afete interesses do titular. A LGPD não afirma literalmente que toda revisão do art. 20 será feita por pessoa natural. Em uso de IA, revisão humana é boa prática de governança.\n\n# 5. Governo digital e documentos\n\nA Lei 14.129/2021 busca simplificação, eficiência, serviços acessíveis e participação. O art. 2º condiciona a aplicação aos demais entes federados à adoção por atos normativos próprios. Não se afirma aqui que o Maranhão tenha adotado integralmente a lei sem verificação local. O art. 14 preserva o atendimento presencial no âmbito da lei. O §1º do art. 2º exclui empresas públicas e sociedades de economia mista, suas subsidiárias e controladas, que não prestem serviço público. A norma federal não confirma por si adoção estadual. Autosserviço digital não deve excluir cidadãos sem conectividade ou com barreiras de acessibilidade.\n\nProcesso eletrônico registra tramitação, autoria e atos. Documento nato-digital é criado digitalmente; documento digitalizado deriva de original em outro suporte. Autenticidade, integridade, preservação, temporalidade e permissões são requisitos relevantes. A mera digitalização não garante autenticidade. O art. 11 reconhece os documentos nato-digitais assinados na forma do art. 7º como originais.\n\n# 6. Assinaturas e interoperabilidade\n\nA Lei 14.063/2020 classifica assinaturas eletrônicas em simples, avançadas e qualificadas. A simples permite identificação e associação de dados ao signatário; a avançada emprega certificado não ICP-Brasil ou outro meio admitido de comprovação da autoria e integridade; deve permitir associação unívoca ao signatário, controle com elevado nível de confiança e detecção de alterações posteriores, nos termos do art. 4º, II. A qualificada utiliza certificado ICP-Brasil e possui o maior nível de confiabilidade na classificação legal. O nível exigível depende do ato e norma aplicáveis. Uma imagem de assinatura não é certificado digital.\n\nInteroperabilidade permite que sistemas troquem e utilizem dados de modo compatível; requer padrões técnicos, significado comum, governança e segurança. Não implica acesso irrestrito. Um sistema educacional pode validar informação de outro órgão por integração autorizada, evitando repetição desnecessária de documentos.\n\nRecupere: alucinação e revisão; diferença de contas; dado pessoal/sensível/anonimizado; agentes e encarregado atualizado; necessidade e bases legais; escopo da Lei 14.129; assinaturas e interoperabilidade."
     },
     {
       "schema_version": "2.0.0",
