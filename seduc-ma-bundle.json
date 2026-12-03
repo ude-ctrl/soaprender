@@ -22792,14 +22792,14 @@
           "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
           "enunciado": "Leia o trecho: 'A velocidade com que circulam as notícias nas redes sociais não produziu automaticamente cidadãos mais bem informados; ao contrário, muitas vezes reduziu o tempo disponível para a verificação crítica dos fatos.' De acordo estritamente com o trecho, é correto afirmar que",
           "alternativas": {
-            "A": "a rapidez na circulação de notícias não garantiu, por si só, melhor qualidade informacional e frequentemente comprimiu o tempo de checagem crítica.",
+            "A": "A rapidez na circulação de notícias não garantiu, por si só, cidadãos mais bem informados e muitas vezes reduziu o tempo de checagem crítica.",
             "B": "as redes sociais destruíram completamente qualquer possibilidade de acesso à informação verdadeira.",
             "C": "antes das redes sociais, todos os cidadãos verificavam rigorosamente todas as notícias que liam.",
             "D": "o autor defende a proibição imediata da internet como única solução para a desinformação.",
             "E": "a velocidade das notícias aumentou o tempo disponível para análise crítica."
           },
           "gabarito": "A",
-          "justificativa_gabarito": "O texto nega uma garantia automática de melhor informação e afirma, com a marca de frequência 'muitas vezes', que a rapidez reduziu o tempo disponível para checagem. A paráfrase preserva tanto o alcance quanto essa frequência.",
+          "justificativa_gabarito": "A resposta conserva o objeto da afirmação (cidadãos mais bem informados), a negação de garantia automática e a frequência muitas vezes.",
           "analise_distratores": {
             "B": "Extrapolação absoluta ('destruíram completamente qualquer possibilidade').",
             "C": "Extrapolação: o texto não faz essa afirmação sobre o passado.",
@@ -22826,7 +22826,7 @@
           "analise_distratores": {
             "A": "Paráfrase mantém a direção de sentido original.",
             "B": "Não é modalidade de intertextualidade.",
-            "C": "Epígrafe é uma citação breve colocada na abertura de um texto/capítulo.",
+            "C": "Epígrafe é inscrição de abertura, frequentemente uma citação; alusão é referência indireta a texto, personagem, fato ou repertório reconhecível.",
             "D": "Não há neutralidade literal quando se inverte o tom para crítica irônica."
           },
           "dificuldade": "basica",
@@ -22859,7 +22859,7 @@
           "questao_id": "CG-POR-01-Q004",
           "origem": "inedita_padrao_fcc",
           "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
-          "enunciado": "Na leitura crítica de crônicas e artigos de opinião cobrados pela FCC, analisar a 'relação do texto com seu contexto histórico' significa",
+          "enunciado": "Na leitura de crônicas e artigos de opinião, analisar a relação do texto com seu contexto histórico significa",
           "alternativas": {
             "A": "ignorar o vocabulário do texto e responder apenas com base na biografia pessoal do leitor.",
             "B": "substituir obrigatoriamente qualquer texto literário por uma linha do tempo de datas.",
@@ -22882,7 +22882,7 @@
           "questao_id": "CG-POR-01-Q005",
           "origem": "inedita_padrao_fcc",
           "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
-          "enunciado": "Em uma questão de compreensão textual da FCC, o enunciado afirma: 'A tecnologia educacional só produz avanços pedagógicos quando mediada por intencionalidade docente.' Assinale a alternativa que comete o erro típico de CONTRADIÇÃO ou INVERSÃO.",
+          "enunciado": "Considere o enunciado autoral: ‘A tecnologia educacional só produz avanços pedagógicos quando mediada por intencionalidade docente.’ Assinale a alternativa que comete o erro típico de CONTRADIÇÃO ou INVERSÃO.",
           "alternativas": {
             "A": "A mediação intencional do professor é condição necessária para que a tecnologia gere ganhos pedagógicos.",
             "B": "Sem intencionalidade docente, o uso isolado de tecnologia não assegura avanços pedagógicos.",
@@ -23129,7 +23129,7 @@
         {
           "card_id": "CG-POR-01-FC005",
           "frente": "O que é epígrafe vs. alusão?",
-          "verso": "Epígrafe é citação breve na abertura de um texto; Alusão é referência indireta a obra, fato histórico ou personagem conhecido.",
+          "verso": "Epígrafe é inscrição de abertura, frequentemente uma citação; alusão é referência indireta a texto, personagem, fato ou repertório reconhecível.",
           "tipo": "comparacao",
           "tags": [
             "intertextualidade"
@@ -23448,8 +23448,8 @@
           "gabarito": "A",
           "justificativa_gabarito": "O pensamento/dúvida da personagem funde-se diretamente à narrativa em 3ª pessoa, sem travessão, aspas nem verbo de elocução ('perguntou-se se...').",
           "analise_distratores": {
-            "B": "Não há travessão nem verbo dicendi.",
-            "C": "Não há conjunção integrante 'que/se'.",
+            "B": "O discurso direto pode ocorrer sem verbo introdutor ou aspas. Neste trecho, a dúvida aparece integrada à narrativa e à perspectiva interior da personagem, sem uma fala autônoma demarcada.",
+            "C": "Não há oração integrante subordinada a verbo de elocução ou pensamento; a dúvida emerge no fluxo narrativo.",
             "D": "Texto narrativo/literário.",
             "E": "Pleonasmo diz respeito à repetição de conteúdo, não à inserção da perspectiva da personagem."
           },
@@ -23460,21 +23460,21 @@
           "questao_id": "CG-POR-02-Q004",
           "origem": "inedita_padrao_fcc",
           "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
-          "enunciado": "Assinale a alternativa em que se emprega uma palavra em sentido figurado.",
+          "enunciado": "Assinale a alternativa em que a palavra destacada em maiúsculas é usada figuradamente no contexto apresentado.",
           "alternativas": {
             "A": "O professor construiu uma PONTE de diálogo entre teoria e prática.",
             "B": "O mapa apresenta uma ESCALA de 1:50.000.",
-            "C": "A água do Rio Itapecuru abastece a cidade.",
-            "D": "O edital fixou o prazo de inscrição até janeiro.",
-            "E": "O triângulo possui três lados."
+            "C": "A ÁGUA do Rio Itapecuru abastece a cidade.",
+            "D": "O edital estabeleceu o PRAZO de inscrição.",
+            "E": "O triângulo possui três LADOS."
           },
           "gabarito": "A",
-          "justificativa_gabarito": "'Ponte de diálogo' usa 'ponte' em sentido figurado (conexão simbólica, não estrutura física de concreto).",
+          "justificativa_gabarito": "Ponte designa figuradamente a ligação entre teoria e prática, não uma estrutura física.",
           "analise_distratores": {
-            "B": "Sentido literal/denotativo.",
-            "C": "Sentido literal.",
-            "D": "Sentido literal.",
-            "E": "Sentido literal."
+            "B": "Escala designa a relação cartográfica de medidas.",
+            "C": "Água designa a substância referida.",
+            "D": "Prazo é o período estabelecido.",
+            "E": "Lados designam os segmentos que delimitam a figura."
           },
           "dificuldade": "basica",
           "subtopico": "Denotação e conotação; sinonímia e antonímia"
@@ -23543,7 +23543,7 @@
             "A": "Há mudança semântica.",
             "C": "São lexemas distintos.",
             "D": "Ambos são verbos.",
-            "E": "A voz continua ativa."
+            "E": "Trocar questionou por comprovou não altera a estrutura ativa da oração; muda o sentido do verbo."
           },
           "dificuldade": "intermediaria",
           "subtopico": "Denotação e conotação; sinonímia e antonímia"
@@ -23691,7 +23691,7 @@
         {
           "card_id": "CG-POR-02-FC001",
           "frente": "Qual a diferença entre Denotação e Conotação?",
-          "verso": "Denotação = sentido literal/dicionário; Conotação = sentido figurado/contextual.",
+          "verso": "Denotação: uso referencial direto. Conotação: valores expressivos e associações de sentido construídos no contexto; não se reduz à oposição dicionário × figura.",
           "tipo": "conceito",
           "tags": [
             "semantica"
@@ -23727,7 +23727,7 @@
         {
           "card_id": "CG-POR-02-FC005",
           "frente": "Diferença entre Antítese e Paradoxo?",
-          "verso": "Antítese = ideias opostas compatíveis; Paradoxo = contradição lógica que funde opostos impossíveis.",
+          "verso": "Antítese aproxima ideias opostas; paradoxo associa ideias aparentemente incompatíveis, produzindo um efeito de sentido. Não exige impossibilidade lógica real.",
           "tipo": "comparacao",
           "tags": [
             "figuras"
@@ -23944,12 +23944,12 @@
           {
             "termo": "Parassíntese",
             "definicao_precisa": "Afixos dependentes na formação",
-            "fonte": "Acordo Ortográfico; gramática"
+            "fonte": "Gramática de referência; análise morfológica tradicional"
           },
           {
             "termo": "Composição",
             "definicao_precisa": "Combinação de bases",
-            "fonte": "Acordo Ortográfico; gramática"
+            "fonte": "Gramática de referência; análise morfológica tradicional"
           }
         ],
         "pegadinhas_fcc": [
@@ -24100,10 +24100,10 @@
             "E": "deslealdade."
           },
           "gabarito": "E",
-          "justificativa_gabarito": "Em 'des-leal-dade', tanto 'desleal' quanto 'lealdade' existem autonomamente na língua — prova de que os afixos não são inseparáveis (prefixal e sufixal).",
+          "justificativa_gabarito": "Deslealdade admite relação com lealdade e desleal; os afixos não precisam entrar simultaneamente para formar a palavra nessa análise tradicional.",
           "analise_distratores": {
             "A": "Parassintética.",
-            "B": "Parassintética (não existe 'entarde' nem 'tardecer').",
+            "B": "Entardecer é analisado tradicionalmente como formação parassintética a partir de tarde, associando prefixo e sufixo verbal. O critério é a formação na acepção considerada, não a suposta inexistência absoluta de sequências isoladas.",
             "C": "Parassintética.",
             "D": "Parassintética."
           },
@@ -24307,8 +24307,8 @@
         },
         {
           "card_id": "CG-POR-03-FC002",
-          "frente": "Quais acentos diferenciais permaneceram após o Acordo Ortográfico?",
-          "verso": "Pôde (passado) × pode; pôr (verbo) × por; têm/vêm (plural) × tem/vem (singular).",
+          "frente": "Quais distinções de acentuação de pôde/pode, pôr/por, têm/tem e vêm/vem foram mantidas?",
+          "verso": "Pôde: passado; pode: presente. Pôr: verbo; por: preposição. Têm e vêm: plural; tem e vem: singular. Fôrma, em contraste com forma, pode receber acento facultativo.",
           "tipo": "legislacao_dado",
           "tags": [
             "acentuacao"
@@ -24491,7 +24491,7 @@
           ]
         }
       ],
-      "teoria_md": "# 1. Sílaba tônica e regras de acentuação\n\nPrimeiro pronuncie e localize a sílaba tônica; só depois examine a terminação. Oxítonas têm a última sílaba tônica; paroxítonas, a penúltima; proparoxítonas, a antepenúltima. Monossílabos tônicos têm autonomia fonológica, em contraste com elementos átonos como artigos e certas preposições.\n\nProparoxítonas recebem acento gráfico. Oxítonas terminadas em a(s), e(s), o(s), em, ens e ditongos abertos éi(s), éu(s), ói(s) são acentuadas nos casos previstos. Monossílabos tônicos terminados em a(s), e(s), o(s) e ditongos abertos pertinentes também: pá, mês, pó, céu, dói.\n\nParoxítonas têm regras próprias, como terminações em l, n, r, x, ps, i(s), u(s), um/uns, ã(s), ão(s) e certos ditongos: fácil, hífen, tórax, júri, álbum, órfão, série. A tradição gramatical admite análise alternativa de palavras com ditongo crescente final como proparoxítonas aparentes; evite questões que dependam de uma classificação não especificada.\n\n# 2. Hiatos e mudanças ortográficas\n\nO i e o u tônicos em hiato, sozinhos na sílaba ou seguidos de s, recebem acento quando atendem às condições da regra: saída, país, baú. Não se acentuam quando seguidos de nh, como rainha, nem quando não atendem à condição silábica. O acordo suprimiu o acento em i/u tônicos após ditongo em paroxítonas como feiura, mas manteve em oxítonas pertinentes como Piauí.\n\nDitongos abertos ei e oi perderam acento em paroxítonas como ideia e heroico; papéis e herói conservam acento por serem oxítonas. Formas como voo, enjoo, creem, leem e veem não recebem o antigo circunflexo. Trema não é usado nas palavras portuguesas comuns; conserva-se em nomes próprios estrangeiros e derivados pertinentes.\n\nPôde distingue passado de pode; pôr distingue verbo de por. Têm e vêm distinguem o plural; mantêm e intervêm opõem-se a mantém e intervém. Fôrma pode receber acento facultativo para desambiguar de forma, conforme o Acordo. Consulte o VOLP para dúvidas de grafia específicas.\n\n# 3. Hífen e grafia oficial\n\nEm numerosas formações prefixais, vogais iguais são separadas por hífen (micro-ondas), vogais diferentes se unem (autoescola). Se o prefixo termina em vogal e o segundo elemento começa por r ou s, em geral duplicam-se essas letras: antirracista, minissaia. Com h inicial, em regra usa-se hífen: anti-higiênico.\n\nHá exceções: coautor, cooperação e reeleição; certos prefixos possuem regras próprias, como ex-aluno, vice-diretor, pré-escola, pós-graduação e inter-regional. Não aplique a fórmula de vogais iguais a qualquer composto. Locuções geralmente não levam hífen, com exceções consagradas: dia a dia, mão de obra, cor-de-rosa. A grafia não determina sozinha o processo de formação. Consulte a Base XVI e o VOLP.\n\n# 4. Ortografia contextual e porquês\n\nPor que ocorre em perguntas diretas ou indiretas e em certas construções relativas: \"Por que faltou?\", \"Não sei por que faltou\", \"A razão por que lutei\". Por quê ocorre quando a forma é tônica no fim da pergunta ou segmento: \"Faltou por quê?\". Porque é conjunção causal/explicativa: \"Faltou porque adoeceu\". Porquê é substantivo: \"Explicou o porquê\".\n\nDistinga há (tempo decorrido ou existência) de a (tempo futuro ou distância), mal (oposto de bem) de mau (oposto de bom), mas (contraste) de mais (quantidade). Sessão é reunião ou período de atividade; seção é divisão; cessão é ato de ceder. A grafia correta depende de significado e função.\n\n# 5. Estrutura das palavras\n\nRadical é elemento que concentra significado lexical; afixos modificam a base; desinências indicam flexões. Em meninas, menin- é radical, -a marca gênero nessa análise, -s marca número. Em cantávamos, cant- é radical, -a- vogal temática, -va- marca modo-temporal, -mos marca pessoa/número. Nem toda terminação em a/o representa flexão de gênero: casa e mapa ilustram a necessidade de análise lexical.\n\nDerivação cria palavras a partir de bases: prefixal (reler), sufixal (lealdade), prefixal e sufixal (deslealdade), parassintética (envelhecer), regressiva (ataque de atacar, segundo a análise tradicional), imprópria (o jantar, substantivação). Na parassíntese, prefixo e sufixo são necessários à formação naquela acepção. O teste de remoção precisa considerar sentido e família lexical, não apenas a existência de uma sequência de letras.\n\n# 6. Composição e aplicação\n\nJustaposição conserva os elementos sem alteração fonética essencial: guarda-chuva, girassol. Aglutinação envolve alteração ou perda na fusão: planalto, aguardente. Hibridismo trata da origem linguística dos elementos, não substitui a análise do mecanismo de formação.\n\nExemplo: deslealdade pode relacionar-se a desleal e lealdade; os afixos não são simultaneamente indispensáveis. Em envelhecer, a formação envolve en- e -ecer associados à base velho. Observe a mudança de classe: belo (adjetivo), beleza (substantivo), o belo (substantivação). Recupere as regras de hiato, ditongo aberto, hífen, porquês e processos morfológicos com exemplos próprios."
+      "teoria_md": "# 1. Sílaba tônica e regras de acentuação\n\nPrimeiro pronuncie e localize a sílaba tônica; só depois examine a terminação. Oxítonas têm a última sílaba tônica; paroxítonas, a penúltima; proparoxítonas, a antepenúltima. Monossílabos tônicos têm autonomia fonológica, em contraste com elementos átonos como artigos e certas preposições.\n\nProparoxítonas recebem acento gráfico. Oxítonas terminadas em a(s), e(s), o(s), em, ens e ditongos abertos éi(s), éu(s), ói(s) são acentuadas nos casos previstos. Monossílabos tônicos terminados em a(s), e(s), o(s) e ditongos abertos pertinentes também: pá, mês, pó, céu, dói.\n\nParoxítonas têm regras próprias, como terminações em l (fácil), n (hífen), r, x (tórax), ps, i(s) (júri), u(s) (bônus), um/uns (álbum), ã(s), ão(s) (órfão), -on(s) (elétron/elétrons) e certos ditongos (série). O hífen singular leva acento, hifens não. A lista é exemplificativa; consultar as Bases VIII–XI do Acordo. A tradição gramatical admite análise alternativa de palavras com ditongo crescente final como proparoxítonas aparentes; evite questões que dependam de uma classificação não especificada.\n\n# 2. Hiatos e mudanças ortográficas\n\nO i e o u tônicos em hiato, sozinhos na sílaba ou seguidos de s, recebem acento quando atendem às condições da regra: saída, país, baú. Não se acentuam quando seguidos de nh, como rainha, nem quando não atendem à condição silábica. O acordo suprimiu o acento em i/u tônicos após ditongo em paroxítonas como feiura, mas manteve em oxítonas pertinentes como Piauí. Não se acentuam hiatos como juiz, em que i não está sozinho nem seguido apenas de s na sílaba; o contraste juízes decorre da divisão silábica. Fôrma é facultativo.\n\nDitongos abertos ei e oi perderam acento em paroxítonas como ideia e heroico; papéis e herói conservam acento por serem oxítonas. Formas como voo, enjoo, creem, leem e veem não recebem o antigo circunflexo. Trema não é usado nas palavras portuguesas comuns; conserva-se em nomes próprios estrangeiros e derivados pertinentes.\n\nPôde distingue passado de pode; pôr distingue verbo de por. Têm e vêm distinguem o plural; mantêm e intervêm opõem-se a mantém e intervém. Fôrma pode receber acento facultativo para desambiguar de forma, conforme o Acordo. Consulte o VOLP para dúvidas de grafia específicas.\n\n# 3. Hífen e grafia oficial\n\nEm numerosas formações prefixais, vogais iguais são separadas por hífen (micro-ondas), vogais diferentes se unem (autoescola). Se o prefixo termina em vogal e o segundo elemento começa por r ou s, em geral duplicam-se essas letras: antirracista, minissaia. Com h inicial, em regra usa-se hífen: anti-higiênico.\n\nHá exceções: coautor, cooperação e reeleição; certos prefixos possuem regras próprias, como ex-aluno, vice-diretor, pré-escola, pós-graduação e inter-regional. Não aplique a fórmula de vogais iguais a qualquer composto. Locuções geralmente não levam hífen, com exceções consagradas: dia a dia, mão de obra, cor-de-rosa. A grafia não determina sozinha o processo de formação. Consulte a Base XVI e o VOLP.\n\n# 4. Ortografia contextual e porquês\n\nPor que ocorre em perguntas diretas ou indiretas e em certas construções relativas: \"Por que faltou?\", \"Não sei por que faltou\", \"A razão por que lutei\". Por quê ocorre quando a forma é tônica no fim da pergunta ou segmento: \"Faltou por quê?\". Porque é conjunção causal/explicativa: \"Faltou porque adoeceu\". Porquê é substantivo: \"Explicou o porquê\".\n\nDistinga há (tempo decorrido ou existência) de a (tempo futuro ou distância), mal (oposto de bem) de mau (oposto de bom), mas (contraste) de mais (quantidade). Sessão é reunião ou período de atividade; seção é divisão; cessão é ato de ceder. A grafia correta depende de significado e função.\n\n# 5. Estrutura das palavras\n\nRadical é elemento que concentra significado lexical; afixos modificam a base; desinências indicam flexões. Em meninas, menin- é radical, -a marca gênero nessa análise, -s marca número. Em cantávamos, cant- é radical, -a- vogal temática, -va- marca modo-temporal, -mos marca pessoa/número. Nem toda terminação em a/o representa flexão de gênero: casa e mapa ilustram a necessidade de análise lexical.\n\nDerivação cria palavras a partir de bases: prefixal (reler), sufixal (lealdade), prefixal e sufixal (deslealdade), parassintética (envelhecer), regressiva (ataque de atacar, segundo a análise tradicional), imprópria (o jantar, substantivação). Na parassíntese, prefixo e sufixo são necessários à formação naquela acepção. O teste de remoção precisa considerar sentido e família lexical, não apenas a existência de uma sequência de letras.\n\n# 6. Composição e aplicação\n\nJustaposição conserva os elementos sem alteração fonética essencial: guarda-chuva, girassol. Aglutinação envolve alteração ou perda na fusão: planalto, aguardente. Hibridismo trata da origem linguística dos elementos, não substitui a análise do mecanismo de formação.\n\nExemplo: deslealdade pode relacionar-se a desleal e lealdade; os afixos não são simultaneamente indispensáveis. Em envelhecer, a formação envolve en- e -ecer associados à base velho. Observe a mudança de classe: belo (adjetivo), beleza (substantivo), o belo (substantivação). Recupere as regras de hiato, ditongo aberto, hífen, porquês e processos morfológicos com exemplos próprios."
     },
     {
       "schema_version": "2.0.0",
@@ -24596,7 +24596,7 @@
           "questao_id": "CG-POR-04-Q001",
           "origem": "inedita_padrao_fcc",
           "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
-          "enunciado": "Assinale a alternativa em que a colocação pronominal e a forma do pronome oblíquo estão INTEIRAMENTE corretas segundo a norma-padrão.",
+          "enunciado": "Assinale a alternativa em que a colocação e a forma do pronome oblíquo atendem à norma-padrão escrita, na tradição normativa cobrada em exercícios gramaticais.",
           "alternativas": {
             "A": "Não entregaram-lhe os documentos dentro do prazo.",
             "B": "Quando me informaram a nota, fiquei aliviado.",
@@ -24608,7 +24608,7 @@
           "justificativa_gabarito": "Em B, a conjunção subordinativa 'Quando' é fator de próclise obrigatória ('Quando me informaram').",
           "analise_distratores": {
             "A": "Palavra negativa 'Não' exige próclise ('Não lhe entregaram').",
-            "C": "Proibido iniciar frase com pronome oblíquo átono.",
+            "C": "Na tradição normativa da escrita formal, evita-se começar período com pronome átono: Disseram-me. A próclise inicial é corrente no português brasileiro falado.",
             "D": "'Chamar' (convocar) é VTD → 'chamou-o'.",
             "E": "Não se usa ênclise em verbo no futuro do presente ('enviar-te-emos')."
           },
@@ -24631,7 +24631,7 @@
           "justificativa_gabarito": "'Propor' segue 'pôr' → futuro do subjuntivo: 'quando ele puser' → 'quando o gestor propuser'.",
           "analise_distratores": {
             "A": "Correto: 'interveio' (como 'veio').",
-            "B": "Correto: 'revir' (como 'vir').",
+            "B": "Rever segue ver no futuro do subjuntivo: se o candidato revir.",
             "D": "Preveu não é a forma de prever; eles não previram manteria concordância plural.",
             "E": "Erro clássico entre VIR e VER: 'Se ele VIER ao colégio' (verbo vir)."
           },
@@ -24678,7 +24678,7 @@
           "analise_distratores": {
             "A": "Prefixo 'vice-' não varia ('vice-diretores').",
             "B": "Erros nos três.",
-            "C": "Verbo 'beija' não varia; 'sextas-feiras'.",
+            "C": "O verbo beija fica invariável: beija-flores; sextas-feiras flexiona os dois componentes; abaixo-assinados é o plural do substantivo.",
             "D": "'Guarda-roupas' (verbo não varia); 'amores-perfeitos'."
           },
           "dificuldade": "intermediaria",
@@ -24817,7 +24817,7 @@
             "A": "É infinitivo.",
             "B": "É forma inadequada de passado.",
             "C": "Não segue vir.",
-            "D": "Imperfeito do subjuntivo seria interviesse."
+            "D": "Intervisse não é a forma padrão: o imperfeito do subjuntivo de intervir é interviesse; aqui se pede futuro, intervier."
           },
           "dificuldade": "intermediaria",
           "subtopico": "Flexão nominal e flexão verbal"
@@ -24914,7 +24914,7 @@
         {
           "card_id": "CG-POR-04-FC003",
           "frente": "Qual a forma correta do pretérito perfeito de INTERVIR e do futuro do subjuntivo de REVER?",
-          "verso": "Ele 'interveio' (como veio); Quando ele 'revir' (como vir).",
+          "verso": "Interveio (pretérito perfeito de intervir, como veio); revir (futuro do subjuntivo de rever, como vir, forma de ver).",
           "tipo": "pegadinha_fcc",
           "tags": [
             "verbos"
@@ -25088,7 +25088,7 @@
           ]
         }
       ],
-      "teoria_md": "# 1. Classes e funções sintáticas\n\nClasse gramatical descreve a natureza da palavra; função sintática descreve o papel no enunciado. Em \"A professora atenta revisou os mapas\", professora é substantivo e núcleo do sujeito; atenta é adjetivo e adjunto adnominal. Em \"A professora ficou atenta\", atenta funciona como predicativo do sujeito. A classe permanece, a função muda.\n\nSujeito é termo com o qual o verbo normalmente estabelece concordância; pode estar expresso, elíptico ou indeterminado. Oração sem sujeito ocorre, por exemplo, com haver existencial. Predicado contém o que se declara; o verbo pode exigir complementos ou ligar sujeito a predicativo. Objeto direto não exige preposição em sua construção típica; indireto é regido por preposição. Complemento nominal completa nome, adjetivo ou advérbio; adjunto adnominal caracteriza, delimita ou determina substantivo.\n\n# 2. Pronomes e referenciação\n\nPronomes pessoais retos exercem frequentemente função de sujeito; oblíquos desempenham diversas funções. O, a, os, as substituem objetos diretos; lhe, lhes frequentemente representam complementos indiretos pessoais, como em \"Entreguei-lhe a ficha\". Há usos possessivos de lhe e regências que não admitem essa substituição; examine o verbo e o contexto.\n\nApós r, s ou z, as formas o/a sofrem adaptação com supressão da consoante: analisar + o = analisá-lo; fiz + a = fi-la. Após terminação nasal, usam-se no/na: puseram-nos (os mapas). Me, te, nos e vos podem exercer função direta ou indireta conforme o verbo.\n\nPronome relativo retoma antecedente e desempenha função na subordinada: \"O mapa que li\" (objeto direto de li). Conjunção integrante introduz oração substantiva sem retomar antecedente: \"Sei que leu\". Cujo expressa relação possessiva, concorda com o termo seguinte e não admite artigo após si: \"a autora cujos livros li\". Onde é relativo de lugar; aonde pressupõe regência com a.\n\n# 3. Colocação pronominal na escrita formal\n\nPróclise antecede o verbo: \"Não me avisaram\"; \"Quando me avisaram, saí\". Negação, relativos, certas conjunções e outros elementos favorecem ou exigem próclise na norma escrita. Com advérbio sem pausa: \"Sempre se dedicou\". Ênclise sucede o verbo: \"Avisaram-me\"; \"Entregue-me a ficha\". Mesóclise ocorre em certos futuros sem atrator: \"Entregar-lhe-ei\". Com sujeito expresso, a colocação pode variar: \"Ele me informou\" é corrente e aceita na escrita brasileira.\n\nA tradição normativa evita iniciar período formal com pronome átono. Isso não torna a construção coloquial \"Me disseram\" inexistente ou sem gramática. Em locuções, há possibilidades de colocação que dependem de atratores, forma verbal e norma adotada: \"Não lhe posso dizer\"; \"Não posso dizer-lhe\". Não se usa ênclise direta ao particípio.\n\n# 4. Flexão nominal\n\nSubstantivos e adjetivos podem flexionar gênero e número. Alguns substantivos têm gênero gramatical fixo; outros distinguem gênero por artigo (o/a estudante). Adjetivos concordam conforme a construção. Em compostos, observe classe dos componentes e relação semântica: guarda-chuvas, sextas-feiras, couves-flores, pés-de-moleque, vice-diretores. Há plurais admitidos em mais de uma forma; não use uma regra única para qualquer composto.\n\nGrau pode ser expresso morfologicamente (belíssimo) ou por construções sintáticas (muito belo). Diminutivos podem expressar afeto, tamanho ou ironia. Em \"um probleminha\", o efeito depende do contexto.\n\n# 5. Flexão verbal e formas irregulares\n\nVerbos flexionam pessoa, número, tempo e modo. Formas nominais: infinitivo, gerúndio e particípio. O infinitivo pode ser pessoal em construções como \"Para os alunos estudarem\"; a escolha entre flexão e não flexão depende da estrutura e da clareza do sujeito.\n\n| Família | Exemplo |\n|---|---|\n| ter | mantive, mantiveram, mantêm |\n| vir | interveio, intervierem, intervêm |\n| ver | viu, previu, se vir, se previr |\n| pôr | pôs, propôs, se puser, se propuser |\n\n\"Se ele vir o mapa\" é futuro do subjuntivo de ver. \"Se ele vier à escola\" é de vir. \"Se ele revir os dados\" é futuro do subjuntivo de rever. Não confunda infinitivo com futuro do subjuntivo irregular.\n\n# 6. Análise aplicada\n\nEm \"As planilhas que me enviaram foram revisadas\", planilhas é núcleo do sujeito da principal; que retoma planilhas e funciona como objeto direto de enviaram; me é complemento indireto; foram revisadas é construção passiva. Para analisar, separe as orações e localize verbos, sujeito, complementos e referentes.\n\nRecuperação: diferencie classe e função; substitua objetos por pronomes; explique cuja concordância; compare próclise, ênclise e mesóclise; flexione intervir, prever e propor."
+      "teoria_md": "# 1. Classes e funções sintáticas\n\nClasse gramatical descreve a natureza da palavra; função sintática descreve o papel no enunciado. Em \"A professora atenta revisou os mapas\", professora é substantivo e núcleo do sujeito; atenta é adjetivo e adjunto adnominal. Em \"A professora ficou atenta\", atenta funciona como predicativo do sujeito. A classe permanece, a função muda.\n\nSujeito é termo com o qual o verbo normalmente estabelece concordância; pode estar expresso, elíptico ou indeterminado. Oração sem sujeito ocorre, por exemplo, com haver existencial. Predicado contém o que se declara; o verbo pode exigir complementos ou ligar sujeito a predicativo. Objeto direto não exige preposição em sua construção típica; indireto é regido por preposição. Complemento nominal completa nome, adjetivo ou advérbio; adjunto adnominal caracteriza, delimita ou determina substantivo.\n\n# 2. Pronomes e referenciação\n\nPronomes pessoais retos exercem frequentemente função de sujeito; oblíquos desempenham diversas funções. O, a, os, as substituem objetos diretos; lhe, lhes frequentemente representam complementos indiretos pessoais, como em \"Entreguei-lhe a ficha\". Há usos possessivos de lhe e regências que não admitem essa substituição; examine o verbo e o contexto.\n\nApós r, s ou z, as formas o/a sofrem adaptação com supressão da consoante: analisar + o = analisá-lo; fiz + a = fi-la. Após terminação nasal, usam-se no/na: puseram-nos (os mapas). Me, te, nos e vos podem exercer função direta ou indireta conforme o verbo.\n\nPronome relativo retoma antecedente e desempenha função na subordinada: \"O mapa que li\" (objeto direto de li). Conjunção integrante introduz oração substantiva sem retomar antecedente: \"Sei que leu\". Cujo expressa relação possessiva, concorda com o termo seguinte e não admite artigo após si: \"a autora cujos livros li\". Onde é relativo de lugar; aonde pressupõe regência com a. Onde corresponde a em que em referência locativa; aonde corresponde a a que quando a construção exige a preposição a. Compare a cidade onde moro, a cidade aonde vou e a cidade de onde vim.\n\n# 3. Colocação pronominal na escrita formal\n\nPróclise antecede o verbo: \"Não me avisaram\"; \"Quando me avisaram, saí\". Negação, relativos, certas conjunções e outros elementos favorecem ou exigem próclise na norma escrita. Com advérbio sem pausa: \"Sempre se dedicou\". Ênclise sucede o verbo: \"Avisaram-me\"; \"Entregue-me a ficha\". Mesóclise ocorre em certos futuros sem atrator: \"Entregar-lhe-ei\". Com sujeito expresso, a colocação pode variar: \"Ele me informou\" é corrente e aceita na escrita brasileira.\n\nA tradição normativa evita iniciar período formal com pronome átono. Isso não torna a construção coloquial \"Me disseram\" inexistente ou sem gramática. Em locuções, há possibilidades de colocação que dependem de atratores, forma verbal e norma adotada: \"Não lhe posso dizer\"; \"Não posso dizer-lhe\". Não se usa ênclise direta ao particípio.\n\n# 4. Flexão nominal\n\nSubstantivos e adjetivos podem flexionar gênero e número. Alguns substantivos têm gênero gramatical fixo; outros distinguem gênero por artigo (o/a estudante). Adjetivos concordam conforme a construção. Em compostos, observe classe dos componentes e relação semântica: guarda-chuvas, sextas-feiras, couves-flores, pés-de-moleque, vice-diretores. Há plurais admitidos em mais de uma forma; não use uma regra única para qualquer composto.\n\nGrau pode ser expresso morfologicamente (belíssimo) ou por construções sintáticas (muito belo). Diminutivos podem expressar afeto, tamanho ou ironia. Em \"um probleminha\", o efeito depende do contexto.\n\n# 5. Flexão verbal e formas irregulares\n\nVerbos flexionam pessoa, número, tempo e modo. Formas nominais: infinitivo, gerúndio e particípio. O infinitivo pode ser pessoal em construções como \"Para os alunos estudarem\"; a escolha entre flexão e não flexão depende da estrutura e da clareza do sujeito.\n\n| Família | Exemplo |\n|---|---|\n| ter | mantive, mantiveram, mantêm |\n| vir | interveio, intervierem, intervêm |\n| ver | viu, previu, se vir, se previr |\n| pôr | pôs, propôs, se puser, se propuser |\n\n\"Se ele vir o mapa\" é futuro do subjuntivo de ver. \"Se ele vier à escola\" é de vir. \"Se ele revir os dados\" é futuro do subjuntivo de rever. Não confunda infinitivo com futuro do subjuntivo irregular.\n\n# 6. Análise aplicada\n\nEm \"As planilhas que me enviaram foram revisadas\", planilhas é núcleo do sujeito da principal; que retoma planilhas e funciona como objeto direto de enviaram; me é complemento indireto; foram revisadas é construção passiva. Para analisar, separe as orações e localize verbos, sujeito, complementos e referentes.\n\nRecuperação: diferencie classe e função; substitua objetos por pronomes; explique cuja concordância; compare próclise, ênclise e mesóclise; flexione intervir, prever e propor."
     },
     {
       "schema_version": "2.0.0",
@@ -25207,11 +25207,11 @@
             "E": "Caso a equipe concluísse a auditoria no prazo, o sistema seria publicado na sexta-feira."
           },
           "gabarito": "E",
-          "justificativa_gabarito": "Correlação perfeita entre Pretérito Imperfeito do Subjuntivo ('concluísse') e Futuro do Pretérito do Indicativo ('seria').",
+          "justificativa_gabarito": "Para a hipótese e consequência solicitadas, a combinação de concluísse (imperfeito do subjuntivo) e seria (futuro do pretérito) é adequada.",
           "analise_distratores": {
-            "A": "Mistura '-sse' com futuro do presente ('acertará' → 'acertaria').",
-            "B": "Conjugação incorreta ('propuserem') e tempo desarticulado.",
-            "C": "Mistura '-sse' com 'farão'.",
+            "A": "A alternativa apresenta acertará (futuro do presente); na hipótese solicitada, acertaria (futuro do pretérito) se ajusta à condição revisasse. Outros contextos podem admitir correlações diferentes.",
+            "B": "Futuro do subjuntivo de propor é propuserem; concordavam não exprime a consequência futura pretendida.",
+            "C": "Para a leitura hipotética proposta, saísse se articula com fariam; para futuro possível, sair com farão.",
             "D": "Conclua, presente do subjuntivo, não se ajusta ao ontem nesse contexto."
           },
           "dificuldade": "basica",
@@ -25230,7 +25230,7 @@
             "E": "O governo estadual construiu novas escolas."
           },
           "gabarito": "B",
-          "justificativa_gabarito": "Chegar é intransitivo nesse uso e cedo/ao auditório são adjuntos, não objeto direto. Obedecer foi retirado porque admite passiva em uso consagrado.",
+          "justificativa_gabarito": "Chegar, neste uso, é intransitivo; cedo indica tempo e ao auditório indica destino. Não há objeto direto que possa passar a sujeito paciente.",
           "analise_distratores": {
             "A": "VTD ('O gabarito foi divulgado').",
             "C": "VTDI ('Os certificados foram entregues').",
@@ -25440,7 +25440,7 @@
           "justificativa_gabarito": "Imperfeito do subjuntivo e futuro do pretérito exprimem hipótese.",
           "analise_distratores": {
             "A": "Combinação não adequada ao sentido proposto.",
-            "B": "Forma correta seria propuser.",
+            "B": "Proporem é infinitivo pessoal; neste contexto, usa-se se ele propuser. Para sujeito plural: se eles propuserem.",
             "D": "Condicional está mal estruturada.",
             "E": "Marcador ontem conflita com a leitura futura."
           },
@@ -25534,7 +25534,7 @@
         {
           "card_id": "CG-POR-05-FC005",
           "frente": "Como diferenciar voz passiva analítica de passiva sintética?",
-          "verso": "Analítica: ser + particípio ('foi feito'); Sintética: VTD + SE ('fez-se').",
+          "verso": "Analítica: ser + particípio (os livros foram vendidos). Sintética típica: verbo transitivo com se apassivador e sujeito paciente (vendem-se livros; entregaram-se fichas aos alunos).",
           "tipo": "comparacao",
           "tags": [
             "vozes-verbais"
@@ -25591,8 +25591,8 @@
         },
         {
           "card_id": "CG-POR-05-EXP-FC005",
-          "frente": "Passiva de 'revisará'",
-          "verso": "Será revisado/revisada, conforme sujeito.",
+          "frente": "Qual a forma passiva analítica de A equipe revisará o mapa?",
+          "verso": "O mapa será revisado pela equipe.",
           "tipo": "conceito",
           "tags": [
             "portugues",
@@ -25820,14 +25820,14 @@
           "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
           "enunciado": "Assinale a frase que apresenta emprego correto do acento de crase e regência compatível com a construção.",
           "alternativas": {
-            "A": "A diretora visava à melhoria contínua do ensino público.",
+            "A": "A diretora referia-se à melhoria contínua do ensino público.",
             "B": "O candidato preferiu estudar Geografia à revisar Informática.",
             "C": "Todos os servidores obedeceram à regulamento interno.",
             "D": "Os estudantes chegaram cedo à pé.",
             "E": "A medida implica à reduzir a carga horária."
           },
           "gabarito": "A",
-          "justificativa_gabarito": "Visar, no sentido de objetivar, admite a regência com a; melhoria admite artigo a, formando à.",
+          "justificativa_gabarito": "Referir-se rege a; melhoria está determinada pelo artigo feminino a. A fusão a + a é marcada pelo grave.",
           "analise_distratores": {
             "B": "Não há artigo antes do infinitivo revisar: a revisar.",
             "C": "Regulamento é masculino: ao regulamento.",
@@ -25850,12 +25850,12 @@
             "E": "O projeto será executado à prazo determinado."
           },
           "gabarito": "D",
-          "justificativa_gabarito": "O verbo 'entregar' exige preposição 'a', que se funde ao 'a' inicial do pronome demonstrativo 'aquela' → 'àquela'.",
+          "justificativa_gabarito": "Entregar, na construção entregar algo a alguém, exige a preposição a para introduzir o destinatário; ela se funde com a inicial de aquela.",
           "analise_distratores": {
-            "A": "'a' no singular antes de palavra no plural ('inscrições') não leva crase.",
+            "A": "Ou a inscrições (sem artigo) ou às inscrições (a + as); à inscrições mistura singular e plural.",
             "B": "Proibida crase antes de verbo ('analisar').",
             "C": "Proibida crase antes de pronome indefinido masculino ('todos').",
-            "E": "Proibida crase antes de palavra masculina ('prazo')."
+            "E": "A prazo é locução com substantivo masculino, sem artigo feminino nem elipse pertinente."
           },
           "dificuldade": "basica",
           "subtopico": "Emprego do sinal indicativo de crase"
@@ -26048,7 +26048,7 @@
           "questao_id": "CG-POR-06-EXP-Q007",
           "origem": "inedita_autoral_em_auditoria",
           "referencia_prova": "SOaprender — questão autoral de treino; não é questão oficial FCC",
-          "enunciado": "Em 'Entreguei a ficha ___ aluna', considerando que se trata de aluna determinada, a forma adequada é",
+          "enunciado": "Complete Entreguei a ficha ___ aluna, sabendo que o verbo introduz o destinatário com a preposição a e que se usa o artigo definido a antes de aluna.",
           "alternativas": {
             "A": "a, necessariamente sem artigo.",
             "B": "à.",
@@ -26057,9 +26057,9 @@
             "E": "ao."
           },
           "gabarito": "B",
-          "justificativa_gabarito": "Entregar algo a alguém; a + a aluna.",
+          "justificativa_gabarito": "A preposição a, exigida para o destinatário, funde-se com o artigo definido a antes de aluna: à.",
           "analise_distratores": {
-            "A": "Sem artigo não exprime a determinação proposta.",
+            "A": "A preposição sem artigo não atende à condição explicitada.",
             "C": "Acento agudo não marca crase.",
             "D": "É verbo haver.",
             "E": "Ao é masculino."
@@ -26115,7 +26115,7 @@
         {
           "card_id": "CG-POR-06-FC003",
           "frente": "Qual a regência correta do verbo PREFERIR?",
-          "verso": "VTDI: 'Preferir A a B' (nunca usar 'mais' nem 'do que').",
+          "verso": "Na construção tradicional de comparação, preferir A a B, sem reforço comparativo mais/do que: prefiro Geografia a História.",
           "tipo": "pegadinha_fcc",
           "tags": [
             "regencia",
@@ -26143,8 +26143,8 @@
         },
         {
           "card_id": "CG-POR-06-FC006",
-          "frente": "Quais são os 3 casos clássicos de crase facultativa?",
-          "verso": "Antes de pronome possessivo feminino singular, antes de nome próprio feminino de pessoa e após a preposição 'até'.",
+          "frente": "Em que contextos o sinal de crase pode ser facultativo?",
+          "verso": "Antes de possessivo feminino singular, nome próprio feminino de pessoa e após até, quando a construção admite variação de artigo ou da preposição. Verifique a regência.",
           "tipo": "conceito",
           "tags": [
             "crase"
@@ -26453,8 +26453,8 @@
           "gabarito": "E",
           "justificativa_gabarito": "A restritiva delimita a referência, sem afirmar necessariamente que alguém não entregou; a explicativa atribui a informação ao conjunto referido.",
           "analise_distratores": {
-            "A": "A pontuação altera profundamente o sentido lógico.",
-            "B": "Altera completamente o sentido.",
+            "A": "As vírgulas alteram o modo de delimitar o referente; não são meramente estilísticas.",
+            "B": "A versão sem vírgulas restringe o referente; a versão com vírgulas atribui informação ao conjunto referido.",
             "C": "Inverte exatamente os conceitos de restritiva e explicativa.",
             "D": "As vírgulas isolam uma oração adjetiva explicativa, não objeto direto."
           },
@@ -26476,7 +26476,7 @@
           "gabarito": "A",
           "justificativa_gabarito": "Pois introduz conclusão apoiada no término do prazo.",
           "analise_distratores": {
-            "B": "Seria explicativo se estivesse anteposto ao verbo ('...; pois não conseguiu...').",
+            "B": "Em outros contextos, pois pode introduzir justificativa (Não saia, pois chove). Aqui, o término do prazo é premissa e a impossibilidade de novas inscrições é conclusão.",
             "C": "Não expressa concessão.",
             "D": "Não expressa condição.",
             "E": "Não expressa tempo."
@@ -26706,7 +26706,7 @@
         {
           "card_id": "CG-POR-07-FC002",
           "frente": "Qual a diferença entre 'pois' ANTEPOSTO e 'pois' POSPOSTO ao verbo?",
-          "verso": "Anteposto = explicativo ('porque'); Posposto e entre vírgulas = conclusivo ('portanto').",
+          "verso": "Pois pode ser explicativo (Não saia, pois chove) ou conclusivo, tipicamente posposto e isolado (Adiaremos, pois, a saída). Confirme a relação de sentido, não só a posição.",
           "tipo": "comparacao",
           "tags": [
             "conectivos",
@@ -26725,8 +26725,8 @@
         },
         {
           "card_id": "CG-POR-07-FC004",
-          "frente": "Quais são os dois lugares onde a vírgula única é PROIBIDA?",
-          "verso": "Entre sujeito e verbo; e entre verbo e seu complemento (objeto direto/indireto).",
+          "frente": "Quando a vírgula separa indevidamente termos essenciais ou integrantes da oração?",
+          "verso": "Quando separa diretamente sujeito e verbo ou verbo e complemento, sem termo intercalado que justifique pontuação. Intercalações podem exigir vírgulas em par.",
           "tipo": "pegadinha_fcc",
           "tags": [
             "pontuacao"
@@ -26735,7 +26735,7 @@
         {
           "card_id": "CG-POR-07-FC005",
           "frente": "Qual o teste rápido para identificar uma Oração Subordinada Substantiva?",
-          "verso": "Substituir toda a oração por 'ISSO' (ex.: 'O edital exige ISSO').",
+          "verso": "Substituir a oração por isso ajuda a reconhecer valor substantivo; a função específica depende da regência e da estrutura.",
           "tipo": "conceito",
           "tags": [
             "sintaxe",
@@ -26892,7 +26892,7 @@
           ]
         }
       ],
-      "teoria_md": "# 1. Período simples e composto\n\nUma oração organiza-se em torno de verbo ou locução verbal. Um período pode conter uma ou mais orações. Na coordenação, as orações não exercem função sintática de termo uma da outra; na subordinação, uma oração integra a estrutura de outra, funcionando como termo substantivo, adjetivo ou adverbial. Independência sintática não significa independência de sentido.\n\nEm \"A equipe leu o texto e corrigiu os erros\", há coordenação aditiva. Em \"A equipe explicou que corrigiu os erros\", a subordinada exerce função de objeto direto. A presença de que não determina classificação: pode ser relativo, integrante ou parte de outra construção.\n\n# 2. Coordenação e relações semânticas\n\nAditivas acrescentam (e, nem); adversativas contrapõem (mas, porém); alternativas apresentam possibilidades (ou); conclusivas indicam conclusão (portanto, logo); explicativas justificam uma afirmação ou ordem (porque, que, pois em certas posições). Conectores podem assumir valores distintos no contexto. \"Estudou e não passou\" pode sugerir contraste, embora e seja formalmente aditivo.\n\nPois em \"Não saia, pois está chovendo\" é explicativo; em \"A estrada está bloqueada; adiaremos, pois, a saída\" é conclusivo. A posição e a relação entre as orações ajudam a identificar o valor. Não classifique apenas pela lista decorada.\n\n# 3. Subordinadas substantivas e adjetivas\n\nSubstantivas podem funcionar como sujeito (\"É necessário que estude\"), objeto direto (\"Espero que venha\"), objeto indireto (\"Insisto em que venha\"), complemento nominal (\"Tenho certeza de que virá\"), predicativo (\"O fato é que choveu\") ou aposto (\"Só desejo isto: que venha\"). A substituição por isso auxilia, mas a função depende da regência e da estrutura.\n\nAdjetivas modificam antecedente. Restritiva: \"Os alunos que entregaram a tarefa receberam feedback\" delimita o conjunto referido; não afirma necessariamente que existam alunos que não entregaram. Explicativa: \"Os alunos, que entregaram a tarefa, receberam feedback\" apresenta a entrega como informação sobre o conjunto referido no contexto. Não generalize para todos os alunos do mundo. A vírgula muda o alcance da informação.\n\n# 4. Subordinadas adverbiais\n\n| Relação | Exemplo |\n|---|---|\n| Causa | Como choveu, a visita foi adiada. |\n| Concessão | Embora chovesse, a visita ocorreu. |\n| Condição | Se chover, a visita será adiada. |\n| Consequência | Choveu tanto que a rua alagou. |\n| Finalidade | Saíram cedo para que chegassem a tempo. |\n| Tempo | Quando chegaram, começou a aula. |\n| Proporção | À medida que estudava, compreendia melhor. |\n| Comparação | Trabalhou como um pesquisador. |\n| Conformidade | Agiu conforme a equipe orientou. |\n\nCausa explica motivo; consequência apresenta efeito; concessão reconhece obstáculo que não impede o fato principal; condição estabelece hipótese. \"Na medida em que\" pode exprimir fundamento, causa ou limite conforme contexto; \"à medida que\" indica progressão proporcional. Não confunda a relação por mera semelhança lexical.\n\n# 5. Pontuação e estrutura\n\nEvite vírgula isolada entre sujeito e verbo ou verbo e complemento, salvo construções em que outro termo intercalado justifique o par. \"Os relatórios que chegaram ontem foram lidos\", sem vírgula indevida após ontem. Aposto explicativo, vocativo e termos intercalados são isolados: \"A professora, coordenadora do projeto, apresentou os dados\"; \"Alunos, leiam o texto\".\n\nAdjuntos adverbiais deslocados podem ser separados por vírgula, especialmente os longos, para clareza. A obrigatoriedade não depende de contar três palavras. Orações adverbiais antepostas são normalmente separadas por vírgula na escrita formal. Entre coordenadas adversativas, usa-se vírgula: \"Estudou, mas não terminou\". Conectivos deslocados como porém e portanto podem vir entre vírgulas.\n\n# 6. Outros sinais e reescrita\n\nDois-pontos introduzem explicação, enumeração, citação ou desenvolvimento: \"Há dois problemas: prazo e orçamento\". Ponto e vírgula separa segmentos coordenados complexos, especialmente com vírgulas internas. Travessões e parênteses podem intercalar comentários; seu uso altera ênfase e ritmo. Não substitua sinais automaticamente: observe a estrutura.\n\nExemplo: \"Embora o prazo seja curto, a equipe revisará os textos; os mapas, porém, ficarão para amanhã.\" Há concessão anteposta, ponto e vírgula entre segmentos e porém intercalado. Recupere as nove relações adverbiais; classifique que em dois contextos; compare restritiva e explicativa; justifique cada vírgula de um período."
+      "teoria_md": "# 1. Período simples e composto\n\nUma oração organiza-se em torno de verbo ou locução verbal. Um período pode conter uma ou mais orações. Na coordenação, as orações não exercem função sintática de termo uma da outra; na subordinação, uma oração integra a estrutura de outra, funcionando como termo substantivo, adjetivo ou adverbial. Independência sintática não significa independência de sentido.\n\nEm \"A equipe leu o texto e corrigiu os erros\", há coordenação aditiva. Em \"A equipe explicou que corrigiu os erros\", a subordinada exerce função de objeto direto. A presença de que não determina classificação: pode ser relativo, integrante ou parte de outra construção.\n\n# 2. Coordenação e relações semânticas\n\nAditivas acrescentam (e, nem); adversativas contrapõem (mas, porém); alternativas apresentam possibilidades (ou); conclusivas indicam conclusão (portanto, logo); explicativas justificam uma afirmação ou ordem (porque, que, pois em certas posições). Conectores podem assumir valores distintos no contexto. \"Estudou e não passou\" pode sugerir contraste, embora e seja formalmente aditivo.\n\nPois em \"Não saia, pois está chovendo\" é explicativo; em \"A estrada está bloqueada; adiaremos, pois, a saída\" é conclusivo. A posição e a relação entre as orações ajudam a identificar o valor. Não classifique apenas pela lista decorada.\n\n# 3. Subordinadas substantivas e adjetivas\n\nSubstantivas podem funcionar como sujeito (\"É necessário que estude\"), objeto direto (\"Espero que venha\"), objeto indireto (\"Insisto em que venha\"), complemento nominal (\"Tenho certeza de que virá\"), predicativo (\"O fato é que choveu\") ou aposto (\"Só desejo isto: que venha\"). A substituição por isso auxilia, mas a função depende da regência e da estrutura.\n\nAdjetivas modificam antecedente. Restritiva: \"Os alunos que entregaram a tarefa receberam feedback\" delimita o conjunto referido; não afirma necessariamente que existam alunos que não entregaram. Explicativa: \"Os alunos, que entregaram a tarefa, receberam feedback\" apresenta a entrega como informação sobre o conjunto referido no contexto. Não generalize para todos os alunos do mundo. A vírgula muda o alcance da informação.\n\n# 4. Subordinadas adverbiais\n\n| Relação | Exemplo |\n|---|---|\n| Causa | Como choveu, a visita foi adiada. |\n| Concessão | Embora chovesse, a visita ocorreu. |\n| Condição | Se chover, a visita será adiada. |\n| Consequência | Choveu tanto que a rua alagou. |\n| Finalidade | Saíram cedo para que chegassem a tempo. |\n| Tempo | Quando chegaram, começou a aula. |\n| Proporção | À medida que estudava, compreendia melhor. |\n| Comparação | Trabalhou como um pesquisador trabalha. |\n\nA oração comparativa pode trazer verbo elíptico, recuperável pelo contexto. Não se deve classificar uma simples expressão comparativa como oração sem justificar a elipse.\n| Conformidade | Agiu conforme a equipe orientou. |\n\nCausa explica motivo; consequência apresenta efeito; concessão reconhece obstáculo que não impede o fato principal; condição estabelece hipótese. \"Na medida em que\" pode exprimir fundamento, causa ou limite conforme contexto; \"à medida que\" indica progressão proporcional. Não confunda a relação por mera semelhança lexical.\n\n# 5. Pontuação e estrutura\n\nEvite vírgula isolada entre sujeito e verbo ou verbo e complemento, salvo construções em que outro termo intercalado justifique o par. \"Os relatórios que chegaram ontem foram lidos\", sem vírgula indevida após ontem. Aposto explicativo, vocativo e termos intercalados são isolados: \"A professora, coordenadora do projeto, apresentou os dados\"; \"Alunos, leiam o texto\".\n\nAdjuntos adverbiais deslocados podem ser separados por vírgula, especialmente os longos, para clareza. A obrigatoriedade não depende de contar três palavras. Orações adverbiais antepostas são normalmente separadas por vírgula na escrita formal. Entre coordenadas adversativas, usa-se vírgula: \"Estudou, mas não terminou\". Conectivos deslocados como porém e portanto podem vir entre vírgulas.\n\n# 6. Outros sinais e reescrita\n\nDois-pontos introduzem explicação, enumeração, citação ou desenvolvimento: \"Há dois problemas: prazo e orçamento\". Ponto e vírgula separa segmentos coordenados complexos, especialmente com vírgulas internas. Travessões e parênteses podem intercalar comentários; seu uso altera ênfase e ritmo. Não substitua sinais automaticamente: observe a estrutura.\n\nExemplo: \"Embora o prazo seja curto, a equipe revisará os textos; os mapas, porém, ficarão para amanhã.\" Há concessão anteposta, ponto e vírgula entre segmentos e porém intercalado. Recupere as nove relações adverbiais; classifique que em dois contextos; compare restritiva e explicativa; justifique cada vírgula de um período."
     },
     {
       "schema_version": "2.0.0",
@@ -27089,7 +27089,7 @@
           "questao_id": "CG-POR-08-Q004",
           "origem": "inedita_padrao_fcc",
           "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
-          "enunciado": "Assinale a alternativa que apresenta uma frase INTEIRAMENTE correta quanto à norma culta (regência com pronome relativo, concordância e colocação).",
+          "enunciado": "Assinale a alternativa que apresenta uma frase INTEIRAMENTE correta quanto à norma-padrão escrita (regência com pronome relativo, concordância e colocação).",
           "alternativas": {
             "A": "O edital cujo o cronograma foi divulgado ontem atraiu muitos candidatos.",
             "B": "A escola onde estudei-me fica no centro de Imperatriz.",
@@ -27100,7 +27100,7 @@
           "gabarito": "C",
           "justificativa_gabarito": "“Referir-se” rege a preposição “a”. Como o relativo “que” retoma “a norma”, a preposição vem antes dele: “a norma a que o documento se refere”. A forma “se refere” é compatível com a próclise na oração relativa.",
           "analise_distratores": {
-            "A": "Nunca se usa artigo após 'cujo' ('cujo cronograma').",
+            "A": "A forma correta é cujo cronograma, sem artigo interposto após o relativo.",
             "B": "'Estudar' não é pronominal aqui e 'onde' atrai o pronome se houvesse próclise.",
             "D": "A palavra negativa “não” atrai o pronome: “não se deve desistir”.",
             "E": "'Aludir' exige preposição 'a': 'a que o diretor aludiu'."
@@ -27319,8 +27319,8 @@
       "flashcards": [
         {
           "card_id": "CG-POR-08-FC001",
-          "frente": "Quais são os 2 testes obrigatórios em questões de Reescrita da FCC?",
-          "verso": "1) Correção gramatical integral; 2) Preservação do sentido original e do tempo verbal.",
+          "frente": "Quando a questão exige reescrita correta e equivalente, o que verificar?",
+          "verso": "Gramática e preservação do conteúdo: participantes, tempo, modo, modalidade, relações lógicas e referências.",
           "tipo": "pegadinha_fcc",
           "tags": [
             "reescrita",
@@ -27368,7 +27368,7 @@
         {
           "card_id": "CG-POR-08-FC006",
           "frente": "O que mudou com o Padrão Ofício na 3ª edição do Manual da Presidência (2018)?",
-          "verso": "Unificou os antigos Ofício, Aviso e Memorando em um único expediente denominado Padrão Ofício.",
+          "verso": "Na 3ª edição (2018), ofício, aviso e memorando passaram a adotar a denominação ofício, seguindo o padrão ofício.",
           "tipo": "legislacao_dado",
           "tags": [
             "redacao-oficial"
@@ -27507,7 +27507,7 @@
         {
           "card_id": "CG-POR-08-EXP-FC014",
           "frente": "Decreto 9.758/2019",
-          "verso": "Tratamento senhor/senhora nas hipóteses federais abrangidas; observar exceções.",
+          "verso": "No âmbito federal do Decreto 9.758/2019, senhor/senhora (e plurais); observar exceções do art. 1º, §3º, e regra de endereçamento do art. 4º.",
           "tipo": "conceito",
           "tags": [
             "portugues",
@@ -27515,7 +27515,7 @@
           ]
         }
       ],
-      "teoria_md": "# 1. Equivalência: dois controles\n\nReescrita pode exigir correção gramatical, preservação de sentido ou ambos. Leia o comando antes de decidir. Um período pode ser gramatical e alterar o conteúdo; outro pode preservar a ideia aproximada e violar a norma. Examine quem realiza a ação, quem é afetado, tempo, modo, modalidade, relações lógicas, quantidade e referência.\n\n\"Embora tenha chovido, a aula ocorreu\" equivale a \"A aula ocorreu, ainda que tenha chovido\", preservadas as condições de contexto. \"Como choveu, a aula ocorreu\" altera concessão para causa. \"A aula teria ocorrido\" introduz outra modalidade. Mudanças de posição podem alterar foco mesmo quando o conteúdo proposicional se conserva.\n\n# 2. Transformações sintáticas\n\nNa transposição para a passiva, preserve tempo, modo, participantes e complementos: \"A secretaria enviará os mapas às escolas\" → \"Os mapas serão enviados às escolas pela secretaria\". A passiva sintética \"Enviar-se-ão os mapas às escolas\" omite o agente explícito. Avalie a exigência de equivalência integral.\n\nOrações reduzidas podem equivaler a desenvolvidas em contexto: \"Quando terminou a reunião, saiu\" → \"Ao terminar a reunião, saiu\". Verifique o sujeito implícito: \"Ao entrar na sala, o quadro chamou sua atenção\" pode sugerir equivocadamente que o quadro entrou. Uma reescrita deve explicitar o participante correto.\n\nAo substituir relativo, preserve regência: \"o tema de que tratamos\" → \"o tema do qual tratamos\". Cujo expressa relação possessiva e concorda com o termo posterior. Pronomes e elipses precisam ter referência recuperável.\n\n# 3. Coesão, paralelismo e clareza\n\nParalelismo é equilíbrio estrutural entre elementos equivalentes: \"O plano prevê revisar dados, corrigir mapas e publicar relatórios\". A mistura de infinitivo e substantivo não é sempre erro, mas pode prejudicar clareza. Em \"O projeto visa à formação docente e à melhoria da leitura\", a repetição de a + a mantém a relação de regência.\n\nA ambiguidade pode resultar de posição, pronomes e ligação de adjuntos. \"A diretora informou à professora que seu relatório estava pronto\": de quem era o relatório? Reescreva \"o relatório da professora\" se esse for o referente. A clareza também requer evitar referentes vagos, períodos excessivamente longos e omissões que prejudiquem entendimento.\n\n# 4. Redação oficial: finalidade e atributos\n\nO Manual de Redação da Presidência da República (3ª edição, 2018) orienta comunicações oficiais e elaboração de atos normativos no âmbito indicado. Seus atributos incluem clareza, precisão, objetividade, concisão, coesão, coerência, impessoalidade, formalidade e padronização, com observância da norma-padrão. Impessoalidade não significa proibição geral de primeira pessoa institucional: \"Encaminho o relatório\" pode ser adequado. Significa orientar a comunicação ao interesse público, sem promoção pessoal indevida.\n\nConcisão elimina redundâncias, sem omitir informações necessárias. Formalidade não significa linguagem rebuscada. Precisão exige termos inequívocos, datas, referências e identificação do objeto quando necessário. O destinatário deve compreender o que se comunica ou solicita.\n\n# 5. Padrão ofício, tratamento e fechos\n\nA 3ª edição unificou expedientes antes diferenciados como aviso, ofício e memorando no padrão ofício. Identificação do expediente, local e data, endereçamento, assunto, vocativo, texto, fecho e identificação do signatário compõem o modelo, conforme suas regras. No Manual, Respeitosamente é fecho para autoridade superior; Atenciosamente para igual ou inferior, ressalvadas situações específicas, como comunicações a autoridades estrangeiras.\n\nNo regime de tratamento apresentado no Manual de 2018, Vossa Excelência é tratamento direto; Sua Excelência, referência à autoridade. A concordância é de terceira pessoa, respeitado o número: Vossa Excelência apresentou seu parecer; Vossas Excelências apresentaram seus pareceres. O vocativo Excelentíssimo Senhor é previsto para chefes dos Poderes, não apenas para o Presidente da República.\n\nAtenção ao escopo: o Decreto federal 9.758/2019 dispõe sobre formas de tratamento nas comunicações com agentes públicos federais abrangidos, adotando senhor/senhora e afastando formas honoríficas nas situações regidas. Há exceções de âmbito; não se aplica automaticamente à administração estadual maranhense nem substitui qualquer pergunta expressamente delimitada ao Manual de 2018. Verifique a norma solicitada e a redação vigente.\n\n# 6. Aplicação e revisão\n\nExemplo de texto administrativo autoral: \"Solicito o envio, até 10 de maio, das planilhas de frequência referentes a abril, para consolidação dos dados da unidade.\" A frase informa ação, objeto, prazo e finalidade. \"Venho por meio deste solicitar, mui respeitosamente, que, se possível, sejam remetidas as informações pertinentes\" é menos precisa quanto ao objeto e ao prazo.\n\nRevise finalidade, destinatário, assunto, clareza, gramática, tratamento e fecho aplicáveis. Não transforme regras de redação oficial em critérios universais de estilo de todo gênero textual. Recupere: teste de sentido e gramática; passiva e agente; paralelismo; atributos do Manual; padrão ofício; diferenças de escopo entre o Manual e o decreto."
+      "teoria_md": "# 1. Equivalência: dois controles\n\nReescrita pode exigir correção gramatical, preservação de sentido ou ambos. Leia o comando antes de decidir. Um período pode ser gramatical e alterar o conteúdo; outro pode preservar a ideia aproximada e violar a norma. Examine quem realiza a ação, quem é afetado, tempo, modo, modalidade, relações lógicas, quantidade e referência.\n\n\"Embora tenha chovido, a aula ocorreu\" equivale a \"A aula ocorreu, ainda que tenha chovido\", preservadas as condições de contexto. \"Como choveu, a aula ocorreu\" altera concessão para causa. \"A aula teria ocorrido\" introduz outra modalidade. Mudanças de posição podem alterar foco mesmo quando o conteúdo proposicional se conserva.\n\n# 2. Transformações sintáticas\n\nNa transposição para a passiva, preserve tempo, modo, participantes e complementos: \"A secretaria enviará os mapas às escolas\" → \"Os mapas serão enviados às escolas pela secretaria\". A passiva sintética \"Enviar-se-ão os mapas às escolas\" omite o agente explícito. Avalie a exigência de equivalência integral.\n\nOrações reduzidas podem equivaler a desenvolvidas em contexto: \"Quando terminou a reunião, saiu\" → \"Ao terminar a reunião, saiu\". Verifique o sujeito implícito: \"Ao entrar na sala, o quadro chamou sua atenção\" pode sugerir equivocadamente que o quadro entrou. Uma reescrita deve explicitar o participante correto.\n\nAo substituir relativo, preserve regência: \"o tema de que tratamos\" → \"o tema do qual tratamos\". Cujo expressa relação possessiva e concorda com o termo posterior. Pronomes e elipses precisam ter referência recuperável.\n\n# 3. Coesão, paralelismo e clareza\n\nParalelismo é equilíbrio estrutural entre elementos equivalentes: \"O plano prevê revisar dados, corrigir mapas e publicar relatórios\". A mistura de infinitivo e substantivo não é sempre erro, mas pode prejudicar clareza. Em \"O projeto visa à formação docente e à melhoria da leitura\", a repetição de a + a mantém a relação de regência.\n\nA ambiguidade pode resultar de posição, pronomes e ligação de adjuntos. \"A diretora informou à professora que seu relatório estava pronto\": de quem era o relatório? Reescreva \"o relatório da professora\" se esse for o referente. A clareza também requer evitar referentes vagos, períodos excessivamente longos e omissões que prejudiquem entendimento.\n\n# 4. Redação oficial: finalidade e atributos\n\nO Manual de Redação da Presidência da República (3ª edição, 2018) orienta comunicações oficiais e elaboração de atos normativos no âmbito indicado. Seus atributos incluem clareza, precisão, objetividade, concisão, coesão, coerência, impessoalidade, formalidade e padronização, com observância da norma-padrão. Impessoalidade não significa proibição geral de primeira pessoa institucional: \"Encaminho o relatório\" pode ser adequado. Significa orientar a comunicação ao interesse público, sem promoção pessoal indevida.\n\nConcisão elimina redundâncias, sem omitir informações necessárias. Formalidade não significa linguagem rebuscada. Precisão exige termos inequívocos, datas, referências e identificação do objeto quando necessário. O destinatário deve compreender o que se comunica ou solicita.\n\n# 5. Padrão ofício, tratamento e fechos\n\nA 3ª edição unificou expedientes antes diferenciados como aviso, ofício e memorando no padrão ofício. Identificação do expediente, local e data, endereçamento, assunto, vocativo, texto, fecho e identificação do signatário compõem o modelo, conforme suas regras. No Manual, Respeitosamente é fecho para autoridade superior; Atenciosamente para igual ou inferior, ressalvadas situações específicas, como comunicações a autoridades estrangeiras.\n\nNo regime de tratamento apresentado no Manual de 2018, Vossa Excelência é tratamento direto; Sua Excelência, referência à autoridade. A concordância é de terceira pessoa, respeitado o número: Vossa Excelência apresentou seu parecer; Vossas Excelências apresentaram seus pareceres. O vocativo Excelentíssimo Senhor é previsto para chefes dos Poderes, não apenas para o Presidente da República.\n\nAtenção ao escopo: o Decreto federal 9.758/2019 dispõe sobre formas de tratamento nas comunicações com agentes públicos federais abrangidos, adotando senhor/senhora e afastando formas honoríficas nas situações regidas. Há exceções de âmbito; não se aplica automaticamente à administração estadual maranhense nem substitui qualquer pergunta expressamente delimitada ao Manual de 2018. Verifique a norma solicitada e a redação vigente.\n\nNo âmbito do decreto, senhor flexiona em gênero e número; o art. 3º veda formas como Vossa Excelência, Excelentíssimo, Vossa Senhoria e doutor. O art. 1º, §3º exclui comunicações com autoridades estrangeiras e organismos internacionais e, nas condições ali definidas, comunicações com outros Poderes, órgãos e entes quando norma aplicável exigir tratamento especial. O art. 4º prevê endereçamento normalmente sem pronome de tratamento nem nome do agente, com exceções quando cargo/função e setor forem insuficientes ou quando a correspondência se dirigir a pessoa específica. Erro de tratamento não autoriza negar ato administrativo ou admoestar nos autos (art. 3º, §2º). Não transpor automaticamente o decreto para a administração estadual.\n\n# 6. Aplicação e revisão\n\nExemplo de texto administrativo autoral: \"Solicito o envio, até 10 de maio, das planilhas de frequência referentes a abril, para consolidação dos dados da unidade.\" A frase informa ação, objeto, prazo e finalidade. \"Venho por meio deste solicitar, mui respeitosamente, que, se possível, sejam remetidas as informações pertinentes\" é menos precisa quanto ao objeto e ao prazo.\n\nRevise finalidade, destinatário, assunto, clareza, gramática, tratamento e fecho aplicáveis. Não transforme regras de redação oficial em critérios universais de estilo de todo gênero textual. Recupere: teste de sentido e gramática; passiva e agente; paralelismo; atributos do Manual; padrão ofício; diferenças de escopo entre o Manual e o decreto."
     },
     {
       "schema_version": "2.0.0",

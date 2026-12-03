@@ -3,6 +3,7 @@ import type { Item } from '../content/catalog';
 import legacy from '../content/ca-002-legacy.json';
 import nextLegacy from '../content/ca-v02-lotes02-05-legacy.json';
 import lote06Legacy from '../content/ca-v02-lote06-legacy.json';
+import lote07Legacy from '../content/ca-v02-lote07-legacy.json';
 
 export const editorialRevision = 'ca-002-lote01';
 const originals = legacy as Record<string, unknown>;
@@ -10,7 +11,10 @@ const nextOriginals = nextLegacy as Record<string, unknown>;
 export const nextEditorialRevision = 'ca-v02-lotes02-05-p1';
 const lote06Originals = lote06Legacy as Record<string, unknown>;
 export const lote06Revision = 'ca-v02-lote06';
+const lote07Originals = lote07Legacy as Record<string, unknown>;
+export const lote07Revision = 'ca-v02-lote07';
 export function revisionFor(id: string) {
+  if (Object.hasOwn(lote07Originals, id)) return lote07Revision;
   if (Object.hasOwn(lote06Originals, id)) return lote06Revision;
   if (Object.hasOwn(nextOriginals, id)) return nextEditorialRevision;
   if (Object.hasOwn(originals, id)) return editorialRevision;
@@ -20,6 +24,8 @@ export function historicalItem(item: Item, revision?: string): Item {
   const current = revisionFor(item.id);
   if (!current || revision === current) return item;
   const id = item.id;
+  // Lote 07 is disjoint from all prior revision sets; its snapshot is the previously published item.
+  if (current === lote07Revision) return { ...item, data: lote07Originals[id] } as Item;
   // Preserve each published version; no revision denotes the earliest published text.
   if (revision === undefined) return { ...item, data: originals[id] ?? nextOriginals[id] ?? lote06Originals[id] } as Item;
   if (current === lote06Revision &&
