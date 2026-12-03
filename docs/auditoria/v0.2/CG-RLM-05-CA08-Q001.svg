@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" role="img" aria-labelledby="title desc">
+  <title id="title">Histograma do tempo de resolução</title>
+  <desc id="desc">Retângulos para 0 a menos de 5, 5 a menos de 15 e 15 a menos de 20 minutos, com alturas 4, 3 e 4 observações por minuto, respectivamente.</desc>
+  <rect width="640" height="390" rx="8" fill="#fffdf8"/>
+  <g stroke="#d5ddd7" stroke-width="1"><path d="M100 262H580 M100 204H580 M100 146H580 M100 88H580"/></g>
+  <g fill="#94c8b7" stroke="#075342" stroke-width="2" stroke-linejoin="round">
+    <rect x="100" y="88" width="120" height="232"/>
+    <rect x="220" y="146" width="240" height="174"/>
+    <rect x="460" y="88" width="120" height="232"/>
+  </g>
+  <g fill="none" stroke="#203632" stroke-width="2"><path d="M100 68V320H600"/><path d="M94 320H100 M94 262H100 M94 204H100 M94 146H100 M94 88H100 M100 320V326 M220 320V326 M460 320V326 M580 320V326"/></g>
+  <g fill="#203632" font-family="Arial, sans-serif" font-size="16" text-anchor="end"><text x="85" y="325">0</text><text x="85" y="267">1</text><text x="85" y="209">2</text><text x="85" y="151">3</text><text x="85" y="93">4</text></g>
+  <g fill="#203632" font-family="Arial, sans-serif" font-size="16" text-anchor="middle"><text x="100" y="345">0</text><text x="220" y="345">5</text><text x="460" y="345">15</text><text x="580" y="345">20</text><text x="340" y="374" font-size="18">Tempo de resolução (minutos)</text><text x="30" y="200" transform="rotate(-90 30 200)" font-size="17">Densidade de frequência (observações/minuto)</text></g>
+</svg>
