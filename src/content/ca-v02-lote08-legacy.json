@@ -1,0 +1,599 @@
+{
+  "CG-RLM-01-EXP-Q002": {
+    "questao_id": "CG-RLM-01-EXP-Q002",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — treino autoral; não é questão oficial FCC",
+    "enunciado": "A negação de 'Todos os relatórios foram revisados' é",
+    "alternativas": {
+      "A": "Nenhum relatório foi revisado.",
+      "B": "Existe pelo menos um relatório que não foi revisado.",
+      "C": "Todos os relatórios não foram revisados.",
+      "D": "Algum relatório foi revisado.",
+      "E": "Todos foram publicados."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Negar universal exige contraexemplo existencial.",
+    "analise_distratores": {
+      "A": "É mais forte que a negação.",
+      "C": "Afirma ausência total, não basta um contraexemplo.",
+      "D": "Pode coexistir com a universal.",
+      "E": "Troca o predicado."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Processo lógico de hipóteses a conclusões válidas"
+  },
+  "CG-RLM-01-Q002": {
+    "questao_id": "CG-RLM-01-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A negação lógica da sentença 'Se estudo Cartografia, então resolvo a questão' é:",
+    "alternativas": {
+      "A": "Estudo Cartografia e não resolvo a questão.",
+      "B": "Se não estudo Cartografia, então não resolvo a questão.",
+      "C": "Não estudo Cartografia ou resolvo a questão.",
+      "D": "Se não resolvo a questão, então não estudo Cartografia.",
+      "E": "Não estudo Cartografia e não resolvo a questão."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Pela regra do MANÉ, ~(P → Q) ⇔ P ∧ ~Q: mantém-se a primeira ('Estudo Cartografia') e nega-se a segunda ('e não resolvo a questão').",
+    "analise_distratores": {
+      "B": "Inversa (não é negação).",
+      "C": "Equivalência (~P ∨ Q), não negação!",
+      "D": "Contrapositiva (equivalência).",
+      "E": "Negou a primeira também (erro)."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Processo lógico de hipóteses a conclusões válidas"
+  },
+  "CG-RLM-01-FC006": {
+    "card_id": "CG-RLM-01-FC006",
+    "frente": "Como resolver questões de relações arbitrárias sem errar?",
+    "verso": "Montar grade/tabela com nomes e categorias, preencher certezas diretas, marcar X nas exclusões e fechar por eliminação.",
+    "tipo": "conceito",
+    "tags": [
+      "relacoes-arbitrarias"
+    ]
+  },
+  "CG-RLM-01-EXP-FC009": {
+    "card_id": "CG-RLM-01-EXP-FC009",
+    "frente": "Linhas de tabela com n proposições",
+    "verso": "2 elevado a n.",
+    "tipo": "conceito",
+    "tags": [
+      "raciocinio-logico",
+      "cg-rlm-01"
+    ]
+  },
+  "CG-RLM-03-EXP-FC013": {
+    "card_id": "CG-RLM-03-EXP-FC013",
+    "frente": "MDC por Euclides",
+    "verso": "Repetir divisões com resto; último resto não nulo.",
+    "tipo": "conceito",
+    "tags": [
+      "raciocinio-logico",
+      "cg-rlm-03"
+    ]
+  },
+  "CG-RLM-03-FC001": {
+    "card_id": "CG-RLM-03-FC001",
+    "frente": "Quando um problema de concurso pede MMC vs. MDC?",
+    "verso": "MMC = encontros periódicos no tempo ('juntos de novo'); MDC = dividir em partes iguais do MAIOR tamanho possível sem sobra.",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "mmc",
+      "mdc"
+    ]
+  },
+  "CG-RLM-03-FC005": {
+    "card_id": "CG-RLM-03-FC005",
+    "frente": "Em problema de MDC, atenção ao que a pergunta pede no final!",
+    "verso": "O MDC dá o tamanho de cada grupo/pedaço; se a pergunta pedir o NÚMERO de grupos/caixas, divida os totais pelo MDC e some.",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "mdc"
+    ]
+  },
+  "CG-RLM-03-FC003": {
+    "card_id": "CG-RLM-03-FC003",
+    "frente": "Qual a ordem de resolução de expressões numéricas (PEMDAS)?",
+    "verso": "1) Parênteses/colchetes/chaves; 2) Potências/raízes; 3) Multiplicação/divisão (esq→dir); 4) Soma/subtração.",
+    "tipo": "conceito",
+    "tags": [
+      "expressoes"
+    ]
+  },
+  "CG-RLM-03-EXP-Q001": {
+    "questao_id": "CG-RLM-03-EXP-Q001",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — treino autoral; não é questão oficial FCC",
+    "enunciado": "Calcule −4² + (−3)² − (−2).",
+    "alternativas": {
+      "A": "27",
+      "B": "−9",
+      "C": "−5",
+      "D": "−7",
+      "E": "5"
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "−16+9+2=−5.",
+    "analise_distratores": {
+      "A": "Confunde −4² com (−4)² e soma incorretamente.",
+      "B": "Subtrai 2 em vez de somar.",
+      "D": "Ignora o último termo.",
+      "E": "Troca o sinal do resultado."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Operações com inteiros e racionais; expressões numéricas"
+  },
+  "CG-RLM-03-EXP-Q007": {
+    "questao_id": "CG-RLM-03-EXP-Q007",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — treino autoral; não é questão oficial FCC",
+    "enunciado": "Uma pessoa lê 1/4 do livro e depois 2/5 do restante. Que fração ainda falta?",
+    "alternativas": {
+      "A": "7/20",
+      "B": "9/20",
+      "C": "3/10",
+      "D": "13/20",
+      "E": "3/4"
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Restante = (3/4)×(3/5)=9/20.",
+    "analise_distratores": {
+      "A": "Resulta de subtrair frações com bases distintas.",
+      "C": "É lido na segunda etapa.",
+      "D": "É soma direta de frações lidas com bases distintas.",
+      "E": "É o saldo após a primeira etapa."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Frações e operações com frações"
+  },
+  "CG-RLM-03-Q004": {
+    "questao_id": "CG-RLM-03-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "O valor numérico da expressão (3/4) ÷ (3/8) + 2² × 3 é:",
+    "alternativas": {
+      "A": "12.",
+      "B": "18.",
+      "C": "14.",
+      "D": "10.",
+      "E": "24."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "(3/4) ÷ (3/8) = (3/4) × (8/3) = 24/12 = 2. Potência e multiplicação: 2² × 3 = 4 × 3 = 12. Soma: 2 + 12 = 14.",
+    "analise_distratores": {
+      "A": "Esqueceu de somar o 2 inicial.",
+      "B": "Erro de prioridade (somou 2 + 4 antes de multiplicar por 3).",
+      "D": "A divisão vale 2 e a potência multiplicada por 3 vale 12, total 14.",
+      "E": "Erro de potenciação/ordem."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Operações com inteiros e racionais; expressões numéricas"
+  },
+  "CG-RLM-03-Q002": {
+    "questao_id": "CG-RLM-03-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Uma escola possui 48 mapas físicos e 72 mapas políticos e deseja guardá-los em pastas, todas com a mesma quantidade de mapas, sem misturar mapas físicos com políticos e colocando a MAIOR quantidade possível em cada pasta. Quantas pastas serão necessárias no total?",
+    "alternativas": {
+      "A": "5 pastas.",
+      "B": "24 pastas.",
+      "C": "12 pastas.",
+      "D": "10 pastas.",
+      "E": "6 pastas."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Partilha máxima igual → MDC(48, 72) = 24 mapas por pasta. Número de pastas: 48/24 = 2 pastas (físicos) + 72/24 = 3 pastas (políticos) = 5 pastas.",
+    "analise_distratores": {
+      "B": "24 é a quantidade de mapas por pasta, não o número de pastas!",
+      "C": "12 é divisor comum, mas não o máximo; levaria a 10 pastas, não 12.",
+      "D": "Usar 12 por pasta dá 10 pastas, mas não maximiza a quantidade por pasta.",
+      "E": "O tamanho máximo é 24, e 48/24+72/24=5."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Múltiplos e divisores de números naturais (MMC e MDC)"
+  },
+  "CG-RLM-04-Q002": {
+    "questao_id": "CG-RLM-04-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Para organizar o acervo da biblioteca escolar, 4 professores trabalhando no mesmo ritmo catalogam todo o lote em 12 dias. Se mais 2 professores (com o mesmo ritmo) se juntarem à equipe, o tempo necessário para catalogar o mesmo lote será de",
+    "alternativas": {
+      "A": "18 dias.",
+      "B": "10 dias.",
+      "C": "8 dias.",
+      "D": "6 dias.",
+      "E": "9 dias."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Mais professores reduzem o tempo (grandezas inversamente proporcionais). Nova equipe: 4 + 2 = 6 professores. Logo: 4 × 12 = 6 × x → 48 = 6x → x = 8 dias.",
+    "analise_distratores": {
+      "A": "Erro clássico de tratar como grandeza diretamente proporcional (6 × 12 / 4 = 18).",
+      "B": "Subtração direta incorreta (12 - 2).",
+      "D": "Divisão incorreta por 2.",
+      "E": "Estimativa incorreta."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Regra de três simples"
+  },
+  "CG-RLM-04-EXP-FC003": {
+    "card_id": "CG-RLM-04-EXP-FC003",
+    "frente": "Inversa: equação",
+    "verso": "xy=k; produto constante.",
+    "tipo": "conceito",
+    "tags": [
+      "raciocinio-logico",
+      "cg-rlm-04"
+    ]
+  },
+  "CG-RLM-01-Q003": {
+    "questao_id": "CG-RLM-01-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Três docentes — Ana, Bruno e Carla — lecionam em três cidades distintas: Balsas, Caxias e Imperatriz (uma em cada). Sabe-se que: (1) Ana não leciona em Balsas nem em Imperatriz; (2) Bruno não leciona em Balsas. Logo, é correto concluir que",
+    "alternativas": {
+      "A": "Bruno leciona em Caxias e Carla em Imperatriz.",
+      "B": "Ana leciona em Imperatriz, Bruno em Caxias e Carla em Balsas.",
+      "C": "Carla leciona em Imperatriz e Bruno em Balsas.",
+      "D": "Ana leciona em Balsas e Carla em Caxias.",
+      "E": "Ana leciona em Caxias, Bruno em Imperatriz e Carla em Balsas."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "De (1), Ana só pode estar em Caxias. Como Caxias foi ocupada e Bruno não está em Balsas (2), Bruno está em Imperatriz, restando Balsas para Carla.",
+    "analise_distratores": {
+      "A": "Contradiz (1).",
+      "B": "Contradiz (1).",
+      "C": "Contradiz (2).",
+      "D": "Contradiz (1)."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Relações arbitrárias entre pessoas, lugares, objetos e eventos"
+  },
+  "CG-RLM-01-Q001": {
+    "questao_id": "CG-RLM-01-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Considere a afirmação lógica: 'Se o edital foi publicado, então as inscrições abriram.' Uma afirmação logicamente EQUIVALENTE a essa é:",
+    "alternativas": {
+      "A": "Se as inscrições não abriram, então o edital não foi publicado.",
+      "B": "Se o edital não foi publicado, então as inscrições não abriram.",
+      "C": "Se as inscrições abriram, então o edital foi publicado.",
+      "D": "O edital foi publicado e as inscrições não abriram.",
+      "E": "O edital não foi publicado e as inscrições abriram."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Pela contrapositiva (P → Q ⇔ ~Q → ~P), inverte-se a ordem e negam-se ambas as proposições: 'Se as inscrições não abriram, então o edital não foi publicado.'",
+    "analise_distratores": {
+      "B": "Inversa simples (não é equivalente).",
+      "C": "Recíproca simples (não é equivalente).",
+      "D": "É a negação da frase, não a equivalência.",
+      "E": "Não é equivalente."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Processo lógico de hipóteses a conclusões válidas"
+  },
+  "CG-RLM-01-EXP-Q008": {
+    "questao_id": "CG-RLM-01-EXP-Q008",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — treino autoral; não é questão oficial FCC",
+    "enunciado": "Qual expressão é equivalente a não (P ou Q)?",
+    "alternativas": {
+      "A": "não P ou não Q",
+      "B": "P e Q",
+      "C": "P ou não Q",
+      "D": "não P e não Q",
+      "E": "P → Q"
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "De Morgan: nega cada parcela e troca ou inclusivo por e.",
+    "analise_distratores": {
+      "A": "Esta nega a conjunção.",
+      "B": "Não nega nenhum termo.",
+      "C": "Só nega Q.",
+      "E": "Não equivale em todas as linhas."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Dedução de novas informações e avaliação de condições"
+  },
+  "CG-RLM-01-Q004": {
+    "questao_id": "CG-RLM-01-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A negação da proposição composta 'A prova foi longa e o texto estava difícil' é:",
+    "alternativas": {
+      "A": "A prova não foi longa e o texto não estava difícil.",
+      "B": "Se a prova foi longa, o texto estava difícil.",
+      "C": "A prova foi curta e o texto estava fácil.",
+      "D": "A prova não foi longa ou o texto não estava difícil.",
+      "E": "A prova foi longa ou o texto não estava difícil."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "Pela Lei de De Morgan, ~(P ∧ Q) ⇔ ~P ∨ ~Q: nega-se cada parte e troca-se 'e' por 'ou'.",
+    "analise_distratores": {
+      "A": "Manteve o conectivo 'e'.",
+      "B": "Transformou em condicional.",
+      "C": "Manteve o conectivo 'e'.",
+      "E": "Não negou a primeira proposição."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Processo lógico de hipóteses a conclusões válidas"
+  },
+  "CG-RLM-02-Q002": {
+    "questao_id": "CG-RLM-02-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Observe a sequência numérica: 3, 6, 11, 18, 27, 38, ___. Mantido o padrão lógico de formação, o próximo termo da sequência é",
+    "alternativas": {
+      "A": "49.",
+      "B": "50.",
+      "C": "51.",
+      "D": "52.",
+      "E": "53."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "As diferenças sucessivas são +3, +5, +7, +9, +11 (números ímpares consecutivos). A próxima diferença é +13 → 38 + 13 = 51.",
+    "analise_distratores": {
+      "A": "Somou +11 novamente.",
+      "B": "Somou +12.",
+      "D": "Somou +14.",
+      "E": "Somou +15."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Sequências lógicas"
+  },
+  "CG-RLM-02-EXP-Q002": {
+    "questao_id": "CG-RLM-02-EXP-Q002",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — treino autoral; não é questão oficial FCC",
+    "enunciado": "Em 3, 20, 6, 18, 12, 16, ..., os termos ímpares dobram e os pares diminuem de 2 em 2. O sétimo termo é",
+    "alternativas": {
+      "A": "14",
+      "B": "24",
+      "C": "28",
+      "D": "32",
+      "E": "48"
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Ímpares: 3,6,12,24. A sétima posição pertence a essa subsequência.",
+    "analise_distratores": {
+      "A": "É o próximo termo par.",
+      "C": "Não é o dobro de 12.",
+      "D": "Não segue a razão 2.",
+      "E": "É o próximo ímpar depois de 24."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Sequências lógicas"
+  },
+  "CG-RLM-02-Q003": {
+    "questao_id": "CG-RLM-02-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Um geógrafo parte de sua base em linha reta caminhando 6 km para o Leste, depois vira e caminha 8 km para o Norte. Qual é a distância mínima em linha reta entre o ponto final e a base de partida?",
+    "alternativas": {
+      "A": "14 km.",
+      "B": "10 km.",
+      "C": "12 km.",
+      "D": "2 km.",
+      "E": "48 km."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Leste e Norte são perpendiculares (90°). Pelo Teorema de Pitágoras (triângulo 6–8–10): √(6² + 8²) = √(36 + 64) = √100 = 10 km.",
+    "analise_distratores": {
+      "A": "Somou a distância total percorrida (6+8), não a distância em linha reta.",
+      "C": "Estimativa incorreta.",
+      "D": "Subtraiu 8−6.",
+      "E": "Multiplicou 6×8."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Orientação espacial e temporal"
+  },
+  "CG-RLM-02-Q005": {
+    "questao_id": "CG-RLM-02-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Três candidatos (Marcos, Nélson e Otávio) conversam sobre quem gabaritou a prova. Apenas UM deles disse a verdade:\n- Marcos: 'Nélson gabaritou a prova.'\n- Nélson: 'Eu não gabaritei a prova.'\n- Otávio: 'Eu também não gabaritei.'\nSabendo que exatamente um dos três gabaritou a prova, quem gabaritou e quem disse a verdade, respectivamente?",
+    "alternativas": {
+      "A": "Nélson gabaritou; Marcos disse a verdade.",
+      "B": "Otávio gabaritou; Nélson disse a verdade.",
+      "C": "Marcos gabaritou; Otávio disse a verdade.",
+      "D": "Otávio gabaritou; Marcos disse a verdade.",
+      "E": "Nélson gabaritou; Otávio disse a verdade."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Marcos e Nélson se contradizem diretamente ('Nélson gabaritou' vs. 'Eu não gabaritei'). Logo, a única verdade está entre eles dois, o que torna a fala de Otávio ('Eu também não gabaritei') obrigatoriamente FALSA. Portanto, Otávio gabaritou e Nélson disse a verdade!",
+    "analise_distratores": {
+      "A": "Se Marcos fosse V, Otávio também seria V (seriam 2 verdades).",
+      "C": "Se Marcos fosse o vencedor, Nélson e Otávio diriam a verdade, totalizando duas verdades.",
+      "D": "Se Otávio venceu, Nélson não venceu, portanto a fala de Marcos é falsa.",
+      "E": "Se Nélson venceu, Marcos e Otávio diriam a verdade."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Raciocínio verbal e matemático"
+  },
+  "CG-RLM-02-FC002": {
+    "card_id": "CG-RLM-02-FC002",
+    "frente": "Em uma sequência cíclica de tamanho k, o que significa resto ZERO na divisão?",
+    "verso": "Significa que a posição coincide exatamente com o ÚLTIMO elemento do ciclo.",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "ciclos",
+      "resto"
+    ]
+  },
+  "CG-RLM-02-FC005": {
+    "card_id": "CG-RLM-02-FC005",
+    "frente": "O que fazer quando uma sequência numérica sobe e desce alternadamente?",
+    "verso": "Separar em duas sub-sequências: termos de posição ímpar e termos de posição par.",
+    "tipo": "conceito",
+    "tags": [
+      "sequencias"
+    ]
+  },
+  "CG-RLM-04-Q001": {
+    "questao_id": "CG-RLM-04-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Um livro didático custava R$ 100,00. No início do ano letivo, sofreu um aumento de 20% e, no mês seguinte, recebeu um desconto de 20% sobre o novo preço. Após essas duas alterações, o preço final do livro passou a ser",
+    "alternativas": {
+      "A": "R$ 100,00.",
+      "B": "R$ 96,00.",
+      "C": "R$ 104,00.",
+      "D": "R$ 98,00.",
+      "E": "R$ 80,00."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "100 × 1,20 = 120,00; em seguida, 120 × 0,80 = R$ 96,00 (redução líquida de 4%).",
+    "analise_distratores": {
+      "A": "Armadilha clássica de achar que +20% e -20% se anulam.",
+      "C": "Erro de sinal na variação.",
+      "D": "Cálculo incorreto.",
+      "E": "Aplicou desconto de 20% ignorando o aumento prévio."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Porcentagem, acréscimos e descontos"
+  },
+  "CG-RLM-04-Q005": {
+    "questao_id": "CG-RLM-04-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Um valor hipotético recebe dois reajustes sucessivos de 10%, cada um sobre o valor vigente. O aumento acumulado é",
+    "alternativas": {
+      "A": "20%.",
+      "B": "19%.",
+      "C": "21%.",
+      "D": "22%.",
+      "E": "10%."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "1,10 × 1,10 = 1,21 → aumento acumulado de 21%.",
+    "analise_distratores": {
+      "A": "Armadilha clássica de somar 10% + 10% linearmente.",
+      "B": "Erro de sinal.",
+      "D": "Erro aritmético.",
+      "E": "Considerou apenas um reajuste."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Porcentagem, acréscimos e descontos"
+  },
+  "CG-RLM-05-Q003": {
+    "questao_id": "CG-RLM-05-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Um conjunto de dados apresenta variância igual a 16. O desvio padrão desse conjunto é",
+    "alternativas": {
+      "A": "256.",
+      "B": "8.",
+      "C": "16.",
+      "D": "4.",
+      "E": "2."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "O desvio padrão é a raiz quadrada positiva da variância: √16 = 4.",
+    "analise_distratores": {
+      "A": "Elevou ao quadrado (16²) em vez de extrair a raiz.",
+      "B": "Dividiu por 2.",
+      "C": "Repetiu a variância.",
+      "E": "Extraiu a raiz quarta."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Dispersão: amplitude, desvio médio, variância e desvio padrão"
+  },
+  "CG-RLM-05-Q005": {
+    "questao_id": "CG-RLM-05-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Duas turmas têm os seguintes resultados em um índice hipotético de desempenho sem limite de 10: A = {7,7,7,7}; B = {1,7,7,13}. Ambas têm média 7. Quanto à dispersão, é correto afirmar que",
+    "alternativas": {
+      "A": "a turma A é mais heterogênea que a turma B.",
+      "B": "ambas as turmas têm exatamente o mesmo desvio padrão por possuírem a mesma média.",
+      "C": "a turma A tem amplitude igual a 7.",
+      "D": "a turma B tem variância igual a zero.",
+      "E": "a turma A apresenta desvio padrão igual a zero, sendo perfeitamente homogênea, enquanto a turma B apresenta amplitude igual a 12 e desvio padrão positivo."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "Na turma A, todos os valores são iguais à média (desvio = 0, variância = 0, DP = 0, amplitude = 0). Na turma B, Amplitude = 13 − 1 = 12 e há dispersão positiva.",
+    "analise_distratores": {
+      "A": "Turma B é mais heterogênea.",
+      "B": "Média igual não implica dispersão igual.",
+      "C": "Amplitude de A é 7 − 7 = 0.",
+      "D": "Variância de B é positiva."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Dispersão: amplitude, desvio médio, variância e desvio padrão"
+  },
+  "CG-RLM-05-EXP-Q001": {
+    "questao_id": "CG-RLM-05-EXP-Q001",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — treino autoral; não é questão oficial FCC",
+    "enunciado": "Notas 2, 4, 4, 8, 12 têm média, mediana e moda, respectivamente,",
+    "alternativas": {
+      "A": "6, 6, 4",
+      "B": "4, 6, 4",
+      "C": "6, 4, 4",
+      "D": "6, 4, 8",
+      "E": "5, 4, 4"
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Soma 30, média 6; terceiro valor 4; 4 se repete.",
+    "analise_distratores": {
+      "A": "Mediana é 4.",
+      "B": "Média é 6 e mediana 4.",
+      "D": "Moda é 4.",
+      "E": "Soma/5 é 6."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Tendência central: média simples, ponderada, mediana e moda"
+  },
+  "CG-RLM-05-EXP-Q003": {
+    "questao_id": "CG-RLM-05-EXP-Q003",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — treino autoral; não é questão oficial FCC",
+    "enunciado": "O desvio absoluto médio em relação à média dos valores 1, 3, 5 é",
+    "alternativas": {
+      "A": "0",
+      "B": "2",
+      "C": "4",
+      "D": "4/3",
+      "E": "8/3"
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "Média 3; módulos 2,0,2; soma 4; divide por 3.",
+    "analise_distratores": {
+      "A": "É soma algébrica dos desvios.",
+      "B": "Não inclui divisão por todas as observações.",
+      "C": "É soma dos módulos.",
+      "E": "É variância populacional."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Dispersão: amplitude, desvio médio, variância e desvio padrão"
+  },
+  "CG-RLM-05-EXP-FC004": {
+    "card_id": "CG-RLM-05-EXP-FC004",
+    "frente": "Moda",
+    "verso": "Valor de maior frequência.",
+    "tipo": "conceito",
+    "tags": [
+      "raciocinio-logico",
+      "cg-rlm-05"
+    ]
+  },
+  "CG-RLM-05-FC001": {
+    "card_id": "CG-RLM-05-FC001",
+    "frente": "Qual o erro nº 1 ao calcular a Mediana?",
+    "verso": "Esquecer de ORDENAR (rol crescente/decrescente) os dados antes de pegar o termo central.",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "mediana"
+    ]
+  },
+  "CG-RLM-05-FC004": {
+    "card_id": "CG-RLM-05-FC004",
+    "frente": "Quanto vale o Desvio Padrão quando todos os números de um conjunto são iguais?",
+    "verso": "Zero (dispersão nula / homogeneidade total).",
+    "tipo": "conceito",
+    "tags": [
+      "dispersao"
+    ]
+  }
+}

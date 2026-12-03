@@ -1,0 +1,626 @@
+{
+  "CG-POR-02-FC001": {
+    "card_id": "CG-POR-02-FC001",
+    "frente": "Qual a diferença entre Denotação e Conotação?",
+    "verso": "Denotação = sentido literal/dicionário; Conotação = sentido figurado/contextual.",
+    "tipo": "conceito",
+    "tags": [
+      "semantica"
+    ]
+  },
+  "CG-POR-02-FC005": {
+    "card_id": "CG-POR-02-FC005",
+    "frente": "Diferença entre Antítese e Paradoxo?",
+    "verso": "Antítese = ideias opostas compatíveis; Paradoxo = contradição lógica que funde opostos impossíveis.",
+    "tipo": "comparacao",
+    "tags": [
+      "figuras"
+    ]
+  },
+  "CG-POR-02-Q004": {
+    "questao_id": "CG-POR-02-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Assinale a alternativa em que se emprega uma palavra em sentido figurado.",
+    "alternativas": {
+      "A": "O professor construiu uma PONTE de diálogo entre teoria e prática.",
+      "B": "O mapa apresenta uma ESCALA de 1:50.000.",
+      "C": "A água do Rio Itapecuru abastece a cidade.",
+      "D": "O edital fixou o prazo de inscrição até janeiro.",
+      "E": "O triângulo possui três lados."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "'Ponte de diálogo' usa 'ponte' em sentido figurado (conexão simbólica, não estrutura física de concreto).",
+    "analise_distratores": {
+      "B": "Sentido literal/denotativo.",
+      "C": "Sentido literal.",
+      "D": "Sentido literal.",
+      "E": "Sentido literal."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Denotação e conotação; sinonímia e antonímia"
+  },
+  "CG-POR-02-Q003": {
+    "questao_id": "CG-POR-02-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Leia o trecho: 'Clarice sentou-se diante da prova em branco. Que tema escolheria a banca neste domingo? O tempo parecia voar.' O trecho destacado ('Que tema escolheria a banca neste domingo?') exemplifica o emprego do",
+    "alternativas": {
+      "A": "discurso indireto livre.",
+      "B": "discurso direto formal com verbo dicendi.",
+      "C": "discurso indireto subordinado clássico.",
+      "D": "texto exclusivamente normativo-jurídico.",
+      "E": "pleonasmo vicioso."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "O pensamento/dúvida da personagem funde-se diretamente à narrativa em 3ª pessoa, sem travessão, aspas nem verbo de elocução ('perguntou-se se...').",
+    "analise_distratores": {
+      "B": "Não há travessão nem verbo dicendi.",
+      "C": "Não há conjunção integrante 'que/se'.",
+      "D": "Texto narrativo/literário.",
+      "E": "Pleonasmo diz respeito à repetição de conteúdo, não à inserção da perspectiva da personagem."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Discurso direto, discurso indireto e discurso indireto livre"
+  },
+  "CG-POR-02-EXP-Q002": {
+    "questao_id": "CG-POR-02-EXP-Q002",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão autoral de treino; não é questão oficial FCC",
+    "enunciado": "Em 'A equipe questionou a hipótese', substituir questionou por comprovou",
+    "alternativas": {
+      "A": "mantém exatamente o sentido.",
+      "B": "altera a atitude em relação à hipótese.",
+      "C": "altera somente a grafia.",
+      "D": "transforma o verbo em substantivo.",
+      "E": "produz necessariamente voz passiva."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Questionar e comprovar expressam ações distintas.",
+    "analise_distratores": {
+      "A": "Há mudança semântica.",
+      "C": "São lexemas distintos.",
+      "D": "Ambos são verbos.",
+      "E": "A voz continua ativa."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Denotação e conotação; sinonímia e antonímia"
+  },
+  "CG-POR-03-Q005": {
+    "questao_id": "CG-POR-03-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Qual das palavras abaixo exemplifica derivação PREFIXAL E SUFIXAL (e NÃO parassintética)?",
+    "alternativas": {
+      "A": "ensurdecer.",
+      "B": "entardecer.",
+      "C": "emagrecer.",
+      "D": "ajoelhar.",
+      "E": "deslealdade."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "Em 'des-leal-dade', tanto 'desleal' quanto 'lealdade' existem autonomamente na língua — prova de que os afixos não são inseparáveis (prefixal e sufixal).",
+    "analise_distratores": {
+      "A": "Parassintética.",
+      "B": "Parassintética (não existe 'entarde' nem 'tardecer').",
+      "C": "Parassintética.",
+      "D": "Parassintética."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Elementos estruturais e processos de formação de palavras"
+  },
+  "CG-POR-03-FC002": {
+    "card_id": "CG-POR-03-FC002",
+    "frente": "Quais acentos diferenciais permaneceram após o Acordo Ortográfico?",
+    "verso": "Pôde (passado) × pode; pôr (verbo) × por; têm/vêm (plural) × tem/vem (singular).",
+    "tipo": "legislacao_dado",
+    "tags": [
+      "acentuacao"
+    ]
+  },
+  "CG-POR-06-Q002": {
+    "questao_id": "CG-POR-06-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Assinale a frase que apresenta emprego correto do acento de crase e regência compatível com a construção.",
+    "alternativas": {
+      "A": "A diretora visava à melhoria contínua do ensino público.",
+      "B": "O candidato preferiu estudar Geografia à revisar Informática.",
+      "C": "Todos os servidores obedeceram à regulamento interno.",
+      "D": "Os estudantes chegaram cedo à pé.",
+      "E": "A medida implica à reduzir a carga horária."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Visar, no sentido de objetivar, admite a regência com a; melhoria admite artigo a, formando à.",
+    "analise_distratores": {
+      "B": "Não há artigo antes do infinitivo revisar: a revisar.",
+      "C": "Regulamento é masculino: ao regulamento.",
+      "D": "A pé não recebe crase.",
+      "E": "Não se emprega crase diante de reduzir."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Regência nominal e verbal"
+  },
+  "CG-POR-06-Q003": {
+    "questao_id": "CG-POR-06-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Assinale a alternativa em que o emprego do sinal indicativo de crase está CORRETO.",
+    "alternativas": {
+      "A": "O edital refere-se à inscrições realizadas pela internet.",
+      "B": "A comissão começou à analisar os recursos administrativos.",
+      "C": "O professor dirigiu-se à todos os alunos presentes.",
+      "D": "Os documentos foram entregues àquela coordenação regional.",
+      "E": "O projeto será executado à prazo determinado."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "O verbo 'entregar' exige preposição 'a', que se funde ao 'a' inicial do pronome demonstrativo 'aquela' → 'àquela'.",
+    "analise_distratores": {
+      "A": "'a' no singular antes de palavra no plural ('inscrições') não leva crase.",
+      "B": "Proibida crase antes de verbo ('analisar').",
+      "C": "Proibida crase antes de pronome indefinido masculino ('todos').",
+      "E": "Proibida crase antes de palavra masculina ('prazo')."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Emprego do sinal indicativo de crase"
+  },
+  "CG-POR-06-FC003": {
+    "card_id": "CG-POR-06-FC003",
+    "frente": "Qual a regência correta do verbo PREFERIR?",
+    "verso": "VTDI: 'Preferir A a B' (nunca usar 'mais' nem 'do que').",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "regencia",
+      "preferir"
+    ]
+  },
+  "CG-POR-06-FC006": {
+    "card_id": "CG-POR-06-FC006",
+    "frente": "Quais são os 3 casos clássicos de crase facultativa?",
+    "verso": "Antes de pronome possessivo feminino singular, antes de nome próprio feminino de pessoa e após a preposição 'até'.",
+    "tipo": "conceito",
+    "tags": [
+      "crase"
+    ]
+  },
+  "CG-POR-06-EXP-Q007": {
+    "questao_id": "CG-POR-06-EXP-Q007",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão autoral de treino; não é questão oficial FCC",
+    "enunciado": "Em 'Entreguei a ficha ___ aluna', considerando que se trata de aluna determinada, a forma adequada é",
+    "alternativas": {
+      "A": "a, necessariamente sem artigo.",
+      "B": "à.",
+      "C": "á.",
+      "D": "há.",
+      "E": "ao."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Entregar algo a alguém; a + a aluna.",
+    "analise_distratores": {
+      "A": "Sem artigo não exprime a determinação proposta.",
+      "C": "Acento agudo não marca crase.",
+      "D": "É verbo haver.",
+      "E": "Ao é masculino."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Emprego do sinal indicativo de crase"
+  },
+  "CG-POR-08-Q004": {
+    "questao_id": "CG-POR-08-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Assinale a alternativa que apresenta uma frase INTEIRAMENTE correta quanto à norma culta (regência com pronome relativo, concordância e colocação).",
+    "alternativas": {
+      "A": "O edital cujo o cronograma foi divulgado ontem atraiu muitos candidatos.",
+      "B": "A escola onde estudei-me fica no centro de Imperatriz.",
+      "C": "A norma a que o documento se refere entrou em vigor em 2026.",
+      "D": "Os temas que precisamos dominar são extensos, porém não deve-se desistir.",
+      "E": "O relatório que o diretor aludiu está sobre a mesa."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "“Referir-se” rege a preposição “a”. Como o relativo “que” retoma “a norma”, a preposição vem antes dele: “a norma a que o documento se refere”. A forma “se refere” é compatível com a próclise na oração relativa.",
+    "analise_distratores": {
+      "A": "Nunca se usa artigo após 'cujo' ('cujo cronograma').",
+      "B": "'Estudar' não é pronominal aqui e 'onde' atrai o pronome se houvesse próclise.",
+      "D": "A palavra negativa “não” atrai o pronome: “não se deve desistir”.",
+      "E": "'Aludir' exige preposição 'a': 'a que o diretor aludiu'."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Confronto e reconhecimento de frases corretas e incorretas"
+  },
+  "CG-POR-08-FC001": {
+    "card_id": "CG-POR-08-FC001",
+    "frente": "Quais são os 2 testes obrigatórios em questões de Reescrita da FCC?",
+    "verso": "1) Correção gramatical integral; 2) Preservação do sentido original e do tempo verbal.",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "reescrita",
+      "fcc"
+    ]
+  },
+  "CG-POR-08-FC006": {
+    "card_id": "CG-POR-08-FC006",
+    "frente": "O que mudou com o Padrão Ofício na 3ª edição do Manual da Presidência (2018)?",
+    "verso": "Unificou os antigos Ofício, Aviso e Memorando em um único expediente denominado Padrão Ofício.",
+    "tipo": "legislacao_dado",
+    "tags": [
+      "redacao-oficial"
+    ]
+  },
+  "CG-POR-08-EXP-FC014": {
+    "card_id": "CG-POR-08-EXP-FC014",
+    "frente": "Decreto 9.758/2019",
+    "verso": "Tratamento senhor/senhora nas hipóteses federais abrangidas; observar exceções.",
+    "tipo": "conceito",
+    "tags": [
+      "portugues",
+      "cg-por-08"
+    ]
+  },
+  "CG-POR-01-Q001": {
+    "questao_id": "CG-POR-01-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Leia o trecho: 'A velocidade com que circulam as notícias nas redes sociais não produziu automaticamente cidadãos mais bem informados; ao contrário, muitas vezes reduziu o tempo disponível para a verificação crítica dos fatos.' De acordo estritamente com o trecho, é correto afirmar que",
+    "alternativas": {
+      "A": "a rapidez na circulação de notícias não garantiu, por si só, melhor qualidade informacional e frequentemente comprimiu o tempo de checagem crítica.",
+      "B": "as redes sociais destruíram completamente qualquer possibilidade de acesso à informação verdadeira.",
+      "C": "antes das redes sociais, todos os cidadãos verificavam rigorosamente todas as notícias que liam.",
+      "D": "o autor defende a proibição imediata da internet como única solução para a desinformação.",
+      "E": "a velocidade das notícias aumentou o tempo disponível para análise crítica."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "O texto nega uma garantia automática de melhor informação e afirma, com a marca de frequência 'muitas vezes', que a rapidez reduziu o tempo disponível para checagem. A paráfrase preserva tanto o alcance quanto essa frequência.",
+    "analise_distratores": {
+      "B": "Extrapolação absoluta ('destruíram completamente qualquer possibilidade').",
+      "C": "Extrapolação: o texto não faz essa afirmação sobre o passado.",
+      "D": "Extrapolação: o autor não propõe proibir a internet.",
+      "E": "Contradiz a redução do tempo disponível para checagem."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Compreensão e interpretação de gêneros variados"
+  },
+  "CG-POR-01-Q004": {
+    "questao_id": "CG-POR-01-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Na leitura crítica de crônicas e artigos de opinião cobrados pela FCC, analisar a 'relação do texto com seu contexto histórico' significa",
+    "alternativas": {
+      "A": "ignorar o vocabulário do texto e responder apenas com base na biografia pessoal do leitor.",
+      "B": "substituir obrigatoriamente qualquer texto literário por uma linha do tempo de datas.",
+      "C": "compreender que as escolhas lexicais, os argumentos e eventuais ironias do autor dialogam com valores, conflitos e instituições do período em que o texto foi produzido.",
+      "D": "desconsiderar o gênero textual, tratando poemas e leis administrativas da mesma maneira.",
+      "E": "pressupor que todo texto antigo é literalmente verdadeiro e isento de ponto de vista."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Todo discurso é historicamente situado: compreender o contexto de produção permite captar pressupostos, referências culturais, ironias e posicionamentos ideológicos do texto.",
+    "analise_distratores": {
+      "A": "Ignorar o texto leva a extrapolação.",
+      "B": "Reducionismo metodológico.",
+      "D": "O gênero textual é decisivo para a leitura adequada.",
+      "E": "Todo texto expressa um lugar social e um ponto de vista."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Relação do texto com seu contexto histórico"
+  },
+  "CG-POR-01-Q005": {
+    "questao_id": "CG-POR-01-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Em uma questão de compreensão textual da FCC, o enunciado afirma: 'A tecnologia educacional só produz avanços pedagógicos quando mediada por intencionalidade docente.' Assinale a alternativa que comete o erro típico de CONTRADIÇÃO ou INVERSÃO.",
+    "alternativas": {
+      "A": "A mediação intencional do professor é condição necessária para que a tecnologia gere ganhos pedagógicos.",
+      "B": "Sem intencionalidade docente, o uso isolado de tecnologia não assegura avanços pedagógicos.",
+      "C": "O texto vincula o efeito pedagógico positivo da tecnologia à atuação mediadora do docente.",
+      "D": "A simples introdução de ferramentas digitais em sala de aula garante, de modo automático e independente do professor, avanços pedagógicos.",
+      "E": "Os recursos tecnológicos demandam mediação pedagógica intencional para gerar avanços."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "A expressão “só… quando” apresenta a mediação intencional do professor como condição necessária. A afirmação de que as ferramentas garantem avanços automaticamente e independentemente do professor contradiz essa condição.",
+    "analise_distratores": {
+      "A": "Paráfrase fiel.",
+      "B": "Equivalência lógica fiel.",
+      "C": "Síntese fiel.",
+      "E": "Paráfrase fiel."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Compreensão e interpretação de gêneros variados"
+  },
+  "CG-POR-01-Q002": {
+    "questao_id": "CG-POR-01-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Quando um autor retoma versos célebres da 'Canção do Exílio', de Gonçalves Dias, invertendo seu tom ufanista para produzir uma crítica irônica aos problemas sociais contemporâneos, configura-se o recurso de intertextualidade denominado",
+    "alternativas": {
+      "A": "paráfrase.",
+      "B": "redundância lexical.",
+      "C": "epígrafe.",
+      "D": "citação literal neutra.",
+      "E": "paródia."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "A paródia retoma um texto-fonte para subverter, ironizar ou redirecionar criticamente o seu sentido original.",
+    "analise_distratores": {
+      "A": "Paráfrase mantém a direção de sentido original.",
+      "B": "Não é modalidade de intertextualidade.",
+      "C": "Epígrafe é uma citação breve colocada na abertura de um texto/capítulo.",
+      "D": "Não há neutralidade literal quando se inverte o tom para crítica irônica."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Intertextualidade"
+  },
+  "CG-POR-01-FC005": {
+    "card_id": "CG-POR-01-FC005",
+    "frente": "O que é epígrafe vs. alusão?",
+    "verso": "Epígrafe é citação breve na abertura de um texto; Alusão é referência indireta a obra, fato histórico ou personagem conhecido.",
+    "tipo": "comparacao",
+    "tags": [
+      "intertextualidade"
+    ]
+  },
+  "CG-POR-04-Q001": {
+    "questao_id": "CG-POR-04-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Assinale a alternativa em que a colocação pronominal e a forma do pronome oblíquo estão INTEIRAMENTE corretas segundo a norma-padrão.",
+    "alternativas": {
+      "A": "Não entregaram-lhe os documentos dentro do prazo.",
+      "B": "Quando me informaram a nota, fiquei aliviado.",
+      "C": "Me disseram que o edital saiu ontem.",
+      "D": "O professor chamou-lhe para corrigir o mapa (sentido de convocar).",
+      "E": "Se possível, enviaremos-te a apostila amanhã."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Em B, a conjunção subordinativa 'Quando' é fator de próclise obrigatória ('Quando me informaram').",
+    "analise_distratores": {
+      "A": "Palavra negativa 'Não' exige próclise ('Não lhe entregaram').",
+      "C": "Proibido iniciar frase com pronome oblíquo átono.",
+      "D": "'Chamar' (convocar) é VTD → 'chamou-o'.",
+      "E": "Não se usa ênclise em verbo no futuro do presente ('enviar-te-emos')."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Emprego e colocação de pronomes"
+  },
+  "CG-POR-04-Q002": {
+    "questao_id": "CG-POR-04-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Assinale a alternativa em que a flexão verbal está CORRETA.",
+    "alternativas": {
+      "A": "O fiscal interviu rapidamente na ocorrência.",
+      "B": "Se o candidato rever todo o conteúdo, terá segurança.",
+      "C": "Quando o gestor propuser a nova meta, todos apoiarão.",
+      "D": "Eles mantiveram a calma, mas não preveu o atraso.",
+      "E": "Se ele vir ao colégio amanhã, entregarei o livro."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "'Propor' segue 'pôr' → futuro do subjuntivo: 'quando ele puser' → 'quando o gestor propuser'.",
+    "analise_distratores": {
+      "A": "Correto: 'interveio' (como 'veio').",
+      "B": "Correto: 'revir' (como 'vir').",
+      "D": "Preveu não é a forma de prever; eles não previram manteria concordância plural.",
+      "E": "Erro clássico entre VIR e VER: 'Se ele VIER ao colégio' (verbo vir)."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Flexão nominal e flexão verbal"
+  },
+  "CG-POR-04-FC003": {
+    "card_id": "CG-POR-04-FC003",
+    "frente": "Qual a forma correta do pretérito perfeito de INTERVIR e do futuro do subjuntivo de REVER?",
+    "verso": "Ele 'interveio' (como veio); Quando ele 'revir' (como vir).",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "verbos"
+    ]
+  },
+  "CG-POR-04-Q004": {
+    "questao_id": "CG-POR-04-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Assinale a alternativa em que o plural dos substantivos compostos está INTEIRAMENTE correto.",
+    "alternativas": {
+      "A": "vice-diretor (plural: vices-diretores), alto-falantes.",
+      "B": "guardas-chuvas, couve-flores, pé-de-moleques.",
+      "C": "beijas-flores, sextas-feira, abaixo-assinado.",
+      "D": "guarda-roupa (plural: guardas-roupas), amor-perfeitos.",
+      "E": "guarda-chuvas, couves-flores, pés-de-moleque."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "'Guarda' (verbo) + substantivo → só o 2º varia ('guarda-chuvas'); substantivo + substantivo → ambos variam ('couves-flores'); ligados por preposição → só o 1º varia ('pés-de-moleque').",
+    "analise_distratores": {
+      "A": "Prefixo 'vice-' não varia ('vice-diretores').",
+      "B": "Erros nos três.",
+      "C": "Verbo 'beija' não varia; 'sextas-feiras'.",
+      "D": "'Guarda-roupas' (verbo não varia); 'amores-perfeitos'."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Flexão nominal e flexão verbal"
+  },
+  "CG-POR-04-EXP-Q005": {
+    "questao_id": "CG-POR-04-EXP-Q005",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão autoral de treino; não é questão oficial FCC",
+    "enunciado": "Assinale a forma correta do futuro do subjuntivo de intervir.",
+    "alternativas": {
+      "A": "se ele intervir.",
+      "B": "se ele interviu.",
+      "C": "se ele interver.",
+      "D": "se ele intervisse.",
+      "E": "se ele intervier."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "Segue vir: vier → intervier.",
+    "analise_distratores": {
+      "A": "É infinitivo.",
+      "B": "É forma inadequada de passado.",
+      "C": "Não segue vir.",
+      "D": "Imperfeito do subjuntivo seria interviesse."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Flexão nominal e flexão verbal"
+  },
+  "CG-POR-05-Q001": {
+    "questao_id": "CG-POR-05-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Considerando uma hipótese contrária ou distante da realidade presente e sua consequência possível, assinale o período com correlação verbal adequada.",
+    "alternativas": {
+      "A": "Se o candidato revisasse os mapas hoje, acertará todas as questões amanhã.",
+      "B": "Se eles proporem novas metas, todos concordavam.",
+      "C": "Quando o edital saísse, todos farão a inscrição imediatamente.",
+      "D": "Caso a equipe conclua a auditoria ontem, o sistema seria publicado na sexta-feira.",
+      "E": "Caso a equipe concluísse a auditoria no prazo, o sistema seria publicado na sexta-feira."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "Correlação perfeita entre Pretérito Imperfeito do Subjuntivo ('concluísse') e Futuro do Pretérito do Indicativo ('seria').",
+    "analise_distratores": {
+      "A": "Mistura '-sse' com futuro do presente ('acertará' → 'acertaria').",
+      "B": "Conjugação incorreta ('propuserem') e tempo desarticulado.",
+      "C": "Mistura '-sse' com 'farão'.",
+      "D": "Conclua, presente do subjuntivo, não se ajusta ao ontem nesse contexto."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Correlação de tempos e modos verbais"
+  },
+  "CG-POR-05-Q002": {
+    "questao_id": "CG-POR-05-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Qual das orações a seguir NÃO admite transposição para a voz passiva analítica?",
+    "alternativas": {
+      "A": "A banca divulgou o gabarito preliminar.",
+      "B": "Todos os candidatos chegaram cedo ao auditório.",
+      "C": "O diretor entregou os certificados aos alunos.",
+      "D": "Os professores elaboraram os simulados.",
+      "E": "O governo estadual construiu novas escolas."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Chegar é intransitivo nesse uso e cedo/ao auditório são adjuntos, não objeto direto. Obedecer foi retirado porque admite passiva em uso consagrado.",
+    "analise_distratores": {
+      "A": "VTD ('O gabarito foi divulgado').",
+      "C": "VTDI ('Os certificados foram entregues').",
+      "D": "VTD ('Os simulados foram elaborados').",
+      "E": "VTD ('Novas escolas foram construídas')."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Vozes do verbo (ativa, passiva, reflexiva)"
+  },
+  "CG-POR-05-FC005": {
+    "card_id": "CG-POR-05-FC005",
+    "frente": "Como diferenciar voz passiva analítica de passiva sintética?",
+    "verso": "Analítica: ser + particípio ('foi feito'); Sintética: VTD + SE ('fez-se').",
+    "tipo": "comparacao",
+    "tags": [
+      "vozes-verbais"
+    ]
+  },
+  "CG-POR-05-EXP-Q006": {
+    "questao_id": "CG-POR-05-EXP-Q006",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — questão autoral de treino; não é questão oficial FCC",
+    "enunciado": "Assinale a construção com condição hipotética e consequência compatível.",
+    "alternativas": {
+      "A": "Se eu estudasse, passarei.",
+      "B": "Se ele proporem, aceitarei.",
+      "C": "Se eu estudasse, teria mais segurança.",
+      "D": "Se eu estudaria, passasse.",
+      "E": "Se ele vier ontem, falarei."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Imperfeito do subjuntivo e futuro do pretérito exprimem hipótese.",
+    "analise_distratores": {
+      "A": "Combinação não adequada ao sentido proposto.",
+      "B": "Forma correta seria propuser.",
+      "D": "Condicional está mal estruturada.",
+      "E": "Marcador ontem conflita com a leitura futura."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Correlação de tempos e modos verbais"
+  },
+  "CG-POR-05-EXP-FC005": {
+    "card_id": "CG-POR-05-EXP-FC005",
+    "frente": "Passiva de 'revisará'",
+    "verso": "Será revisado/revisada, conforme sujeito.",
+    "tipo": "conceito",
+    "tags": [
+      "portugues",
+      "cg-por-05"
+    ]
+  },
+  "CG-POR-07-Q004": {
+    "questao_id": "CG-POR-07-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Em 'O prazo terminou; não é possível, pois, receber novas inscrições', a conjunção pois intercalada tem valor",
+    "alternativas": {
+      "A": "conclusivo (= portanto).",
+      "B": "explicativo (= porque).",
+      "C": "concessivo (= embora).",
+      "D": "condicional (= caso).",
+      "E": "temporal (= quando)."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Pois introduz conclusão apoiada no término do prazo.",
+    "analise_distratores": {
+      "B": "Seria explicativo se estivesse anteposto ao verbo ('...; pois não conseguiu...').",
+      "C": "Não expressa concessão.",
+      "D": "Não expressa condição.",
+      "E": "Não expressa tempo."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Conectivos e relações lógico-semânticas"
+  },
+  "CG-POR-07-FC002": {
+    "card_id": "CG-POR-07-FC002",
+    "frente": "Qual a diferença entre 'pois' ANTEPOSTO e 'pois' POSPOSTO ao verbo?",
+    "verso": "Anteposto = explicativo ('porque'); Posposto e entre vírgulas = conclusivo ('portanto').",
+    "tipo": "comparacao",
+    "tags": [
+      "conectivos",
+      "pois"
+    ]
+  },
+  "CG-POR-07-FC004": {
+    "card_id": "CG-POR-07-FC004",
+    "frente": "Quais são os dois lugares onde a vírgula única é PROIBIDA?",
+    "verso": "Entre sujeito e verbo; e entre verbo e seu complemento (objeto direto/indireto).",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "pontuacao"
+    ]
+  },
+  "CG-POR-07-FC005": {
+    "card_id": "CG-POR-07-FC005",
+    "frente": "Qual o teste rápido para identificar uma Oração Subordinada Substantiva?",
+    "verso": "Substituir toda a oração por 'ISSO' (ex.: 'O edital exige ISSO').",
+    "tipo": "conceito",
+    "tags": [
+      "sintaxe",
+      "substantivas"
+    ]
+  },
+  "CG-POR-07-Q003": {
+    "questao_id": "CG-POR-07-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Compare, em contexto hipotético, I: 'Os estudantes que entregaram a tarefa receberam feedback.' II: 'Os estudantes, que entregaram a tarefa, receberam feedback.' Quanto ao alcance das adjetivas, é correto afirmar que",
+    "alternativas": {
+      "A": "ambas têm exatamente o mesmo sentido, pois as vírgulas na oração adjetiva são meramente estilísticas.",
+      "B": "a retirada das vírgulas em II não altera o valor semântico da afirmação.",
+      "C": "em I, a oração destacada é explicativa; em II, é restritiva.",
+      "D": "em II, as vírgulas separam o sujeito do objeto direto de forma obrigatória.",
+      "E": "I delimita os estudantes referidos pela entrega; II apresenta a entrega como informação sobre o conjunto referido."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "A restritiva delimita a referência, sem afirmar necessariamente que alguém não entregou; a explicativa atribui a informação ao conjunto referido.",
+    "analise_distratores": {
+      "A": "A pontuação altera profundamente o sentido lógico.",
+      "B": "Altera completamente o sentido.",
+      "C": "Inverte exatamente os conceitos de restritiva e explicativa.",
+      "D": "As vírgulas isolam uma oração adjetiva explicativa, não objeto direto."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Coordenação e subordinação"
+  }
+}

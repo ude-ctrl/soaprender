@@ -1,0 +1,346 @@
+{
+  "RED-FCC-01-Q001": {
+    "questao_id": "RED-FCC-01-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — baseada no Capítulo 10 do Edital SEAD/MA nº 01/2026",
+    "enunciado": "De acordo com os critérios oficiais de avaliação da Prova Discursiva – Redação estabelecidos no Edital SEAD/MA nº 01/2026 (Banca FCC), a abordagem de um candidato que estrutura sua redação predominantemente em torno de citações de autores consagrados e produtos culturais, encerrando-a com uma proposta de solução desarticulada dos argumentos desenvolvidos,",
+    "alternativas": {
+      "A": "garante pontuação máxima em Recorte Temático e Progressão Textual por demonstrar amplo repertório sociocultural.",
+      "B": "é penalizada apenas em Morfossintaxe (0,60 ponto), sem afetar o bloco de Tema (7,00 pontos).",
+      "C": "tende a ser expressamente prejudicada pela banca tanto no Recorte Temático quanto na Progressão Textual.",
+      "D": "recebe nota zero automaticamente por configurar fuga à modalidade textual solicitada.",
+      "E": "atende integralmente ao padrão exigido pela FCC, que adota a mesma grade de proposta de intervenção do ENEM."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "As observações expressas nos itens 10.4.1.a e 10.4.1.c do Edital SEAD/MA nº 01/2026 alertam que o texto pode ser prejudicado quando se detém predominantemente em citações de autores/produtos culturais e que a conclusão não deve se reduzir a propostas de solução desarticuladas da discussão.",
+    "analise_distratores": {
+      "A": "Contraria diretamente a observação oficial do edital (item 10.4.1.a).",
+      "B": "Impacta diretamente o bloco de Tema (Recorte e Progressão), não apenas Morfossintaxe.",
+      "D": "Prejudica a nota, mas não consta entre as hipóteses taxativas de nota zero do item 10.10.",
+      "E": "O edital não impõe a grade de intervenção do ENEM."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Evitar tangenciamento e repertório decorado/artificial"
+  },
+  "RED-FCC-01-EXP-Q005": {
+    "questao_id": "RED-FCC-01-EXP-Q005",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — exercício autoral de redação, não questão oficial FCC",
+    "enunciado": "O item 10.10.j do edital de abertura prevê nota zero quando se identifica cópia de modelo pronto de acesso público, inclusive em parte. A prática adequada no estudo é",
+    "alternativas": {
+      "A": "memorizar um texto universal.",
+      "B": "copiar trechos alterando nomes de instituições.",
+      "C": "usar a mesma redação em concursos diferentes.",
+      "D": "decorar introduções públicas para inserção literal.",
+      "E": "analisar estratégias e elaborar texto próprio para cada proposta."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "O treino deve desenvolver autonomia, não reprodução de modelos.",
+    "analise_distratores": {
+      "A": "Modelo pronto pode zerar.",
+      "B": "Trocas superficiais não garantem autoria.",
+      "C": "Reutilização idêntica é hipótese prevista também no item k para cargos diferentes.",
+      "D": "Inserção literal pode configurar cópia."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Evitar tangenciamento e repertório decorado/artificial"
+  },
+  "RED-FCC-01-EXP-FC008": {
+    "card_id": "RED-FCC-01-EXP-FC008",
+    "frente": "Modelos públicos prontos",
+    "verso": "Cópia total ou parcial pode zerar, item 10.10.j.",
+    "tipo": "conceito",
+    "tags": [
+      "redacao-fcc",
+      "red-fcc-01"
+    ]
+  },
+  "RED-FCC-04-EXP-Q008": {
+    "questao_id": "RED-FCC-04-EXP-Q008",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — exercício autoral de redação, não questão oficial FCC",
+    "enunciado": "Uma redação de 27 linhas atende ao requisito de extensão, mas apresenta argumentos repetidos e conclusão desconectada. Qual procedimento é adequado?",
+    "alternativas": {
+      "A": "Considerar a nota máxima garantida pela extensão.",
+      "B": "Acrescentar frases até completar 30 linhas sem revisar.",
+      "C": "Trocar apenas o tamanho das letras.",
+      "D": "Revisar a progressão e o fechamento, mantendo a extensão exigida.",
+      "E": "Copiar um modelo público para resolver o problema."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "Extensão é apenas uma condição; conteúdo exige revisão.",
+    "analise_distratores": {
+      "A": "Não garante nota.",
+      "B": "Preenchimento não corrige argumentos.",
+      "C": "Não resolve coerência.",
+      "E": "Cópia pode zerar."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Controle rigoroso de 20 a 30 linhas"
+  },
+  "RED-FCC-04-EXP-Q007": {
+    "questao_id": "RED-FCC-04-EXP-Q007",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — exercício autoral de redação, não questão oficial FCC",
+    "enunciado": "Segundo os itens 10.8 e 10.11 da cópia do edital, é correto afirmar que",
+    "alternativas": {
+      "A": "o rascunho substitui a resposta definitiva.",
+      "B": "trecho ilegível pode ser desconsiderado, e o rascunho não é corrigido.",
+      "C": "qualquer trecho fora do espaço é pontuado normalmente.",
+      "D": "sinais de identificação são recomendados.",
+      "E": "é obrigatório preencher o rascunho."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Somente o definitivo é avaliado; a regra prevê desconsideração de trechos.",
+    "analise_distratores": {
+      "A": "Rascunho não é avaliado.",
+      "C": "Trecho fora do espaço pode ser desconsiderado.",
+      "D": "Identificação pode zerar.",
+      "E": "Rascunho é facultativo."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Controle rigoroso de 20 a 30 linhas"
+  },
+  "RED-FCC-01-FC006": {
+    "card_id": "RED-FCC-01-FC006",
+    "frente": "Qual o limite de linhas e qual regra existe sobre recuo de parágrafo na Redação FCC?",
+    "verso": "Mínimo 20 e máximo 30 linhas (até 7 linhas = zero). É proibido fazer sinais gráficos para indicar recuo de parágrafo (item 10.9).",
+    "tipo": "legislacao_dado",
+    "tags": [
+      "regras-formais",
+      "linhas"
+    ]
+  },
+  "RED-FCC-04-EXP-FC014": {
+    "card_id": "RED-FCC-04-EXP-FC014",
+    "frente": "Correção automatizada",
+    "verso": "Pode auxiliar análise, não equivale a nota oficial da FCC.",
+    "tipo": "conceito",
+    "tags": [
+      "redacao-fcc",
+      "red-fcc-04"
+    ]
+  },
+  "RED-FCC-01-Q005": {
+    "questao_id": "RED-FCC-01-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — baseada no Capítulo 10 do Edital SEAD/MA nº 01/2026",
+    "enunciado": "Em relação ao critério 'Interpretação Crítica do(s) Texto(s) de Apoio' (2,00 pontos), a postura esperada pela FCC do candidato ao Código 17 (Professor de Geografia) consiste em",
+    "alternativas": {
+      "A": "reproduzir trechos literais dos textos motivadores para comprovar leitura atenta.",
+      "B": "ignorar completamente os textos de apoio para evitar qualquer risco de paráfrase.",
+      "C": "resumir cada texto de apoio em um parágrafo separado antes de iniciar sua opinião.",
+      "D": "problematizar de forma crítica e sob perspectiva original as ideias presentes nos textos de apoio, evitando o predomínio da paráfrase.",
+      "E": "transformar obrigatoriamente o tema geral em uma aula técnica de Geografia Física."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "O item 10.4.1.b avalia se a redação discute e problematiza de forma crítica, sob perspectiva original, as ideias presentes nos textos de apoio, penalizando o predomínio da paráfrase.",
+    "analise_distratores": {
+      "A": "O item 10.7 penaliza em todos os critérios a reprodução de textos da prova.",
+      "B": "Ignorar os textos de apoio prejudica o critério de interpretação crítica (2,00 pts).",
+      "C": "Resumir os motivadores configura exatamente o predomínio de paráfrase penalizado pela banca.",
+      "E": "O item 10.3 explicita que o tema é de interesse geral, não necessariamente atrelado aos Conhecimentos Específicos."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Evitar tangenciamento e repertório decorado/artificial"
+  },
+  "RED-FCC-02-Q004": {
+    "questao_id": "RED-FCC-02-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Na leitura estratégica dos textos de apoio em uma prova discursiva da FCC, a função primordial desses textos para o candidato é",
+    "alternativas": {
+      "A": "delimitar o recorte temático e fornecer tensões conceituais a partir das quais o candidato construirá sua tese e argumentação autoral.",
+      "B": "servir como banco de frases prontas para economizar tempo na introdução.",
+      "C": "impor uma opinião única com a qual o candidato é obrigado a concordar integralmente.",
+      "D": "substituir a necessidade de progressão textual entre os parágrafos.",
+      "E": "fornecer dados obrigatórios de Geografia do Maranhão."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Os textos motivadores na FCC delimitam o recorte temático e oferecem pontos de problematização para que o candidato desenvolva um ponto de vista crítico e original.",
+    "analise_distratores": {
+      "B": "Cópia de frases da prova é penalizada em todos os critérios (item 10.7).",
+      "C": "O candidato pode problematizar ou tensionar criticamente as ideias apresentadas, desde que com coerência.",
+      "D": "Progressão textual é critério autônomo de 3,00 pontos.",
+      "E": "O tema da redação é de interesse geral (item 10.3)."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Construção de ponto de vista original a partir dos motivadores"
+  },
+  "RED-FCC-02-FC003": {
+    "card_id": "RED-FCC-02-FC003",
+    "frente": "Por que a paráfrase dos textos motivadores perde pontos na FCC?",
+    "verso": "Porque o item 10.4.1.b penaliza o predomínio da paráfrase e a compreensão superficial, exigindo problematização crítica sob perspectiva original.",
+    "tipo": "redacao",
+    "tags": [
+      "parafrase",
+      "critica"
+    ]
+  },
+  "RED-FCC-02-FC004": {
+    "card_id": "RED-FCC-02-FC004",
+    "frente": "Qual o protocolo de 3 passos para usar bem os textos de apoio na FCC?",
+    "verso": "1) Identificar a tese/paradoxo central; 2) Localizar a causa estrutural ou implicação não dita; 3) Retomar o dilema (sem copiar) avançando um degrau analítico.",
+    "tipo": "redacao",
+    "tags": [
+      "metodo",
+      "textos-apoio"
+    ]
+  },
+  "RED-FCC-02-Q003": {
+    "questao_id": "RED-FCC-02-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Considere o seguinte trecho motivador fictício: 'Na sociedade contemporânea, a aceleração do cotidiano converte o descanso em culpa.' Assinale a frase de desenvolvimento que demonstra efetiva problematização crítica (padrão FCC) em vez de mera paráfrase.",
+    "alternativas": {
+      "A": "Hoje em dia, a pressa do dia a dia transforma o momento de descansar em um sentimento de culpa.",
+      "B": "Quando a lógica produtivista coloniza até o tempo livre, o repouso deixa de ser reconhecido como condição de saúde e cidadania, sendo ressignificado como improdutividade individual.",
+      "C": "Como diz o texto de apoio, a sociedade atual é muito acelerada e faz as pessoas se sentirem culpadas ao repousar.",
+      "D": "Portanto, o Ministério do Trabalho deve criar campanhas na televisão para incentivar o descanso dos cidadãos.",
+      "E": "Desde a Antiguidade grega, o tempo sempre foi um tema discutido por muitos filósofos importantes."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "O trecho motivador associa aceleração e culpa. A frase selecionada desenvolve uma causa, a lógica produtivista estendida ao tempo livre, e uma consequência, o repouso passar a ser tratado como improdutividade. Essa relação amplia o argumento em vez de apenas reformular o texto de apoio.",
+    "analise_distratores": {
+      "A": "Paráfrase pura com sinônimos.",
+      "C": "Paráfrase explícita e superficial.",
+      "D": "A frase apresenta uma proposta de intervenção e não desenvolve a causa nem a consequência do problema.",
+      "E": "Clichê genérico e tangencial que não dialoga com o recorte."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Construção de ponto de vista original a partir dos motivadores"
+  },
+  "RED-FCC-03-Q004": {
+    "questao_id": "RED-FCC-03-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Entre as estratégias abaixo, qual constitui um planejamento didático razoável de quatro parágrafos para treinar uma redação de 26 a 28 linhas, sem representar exigência oficial de quantidade de parágrafos?",
+    "alternativas": {
+      "A": "1 parágrafo único de 28 linhas para evitar quebras de raciocínio.",
+      "B": "4 parágrafos proporcionais: Introdução estratégica (5–6 linhas), Desenvolvimento 1 (7–8 linhas), Desenvolvimento 2 (7–8 linhas) e Conclusão articulada (5–6 linhas).",
+      "C": "Introdução de 15 linhas, desenvolvimento de 10 linhas e conclusão de 2 linhas.",
+      "D": "7 parágrafos curtos de 3 linhas cada, sem desenvolvimento aprofundado.",
+      "E": "Introdução de 2 linhas e conclusão de 14 linhas com propostas governamentais."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "A distribuição proposta é uma possibilidade de planejamento, não garantia de qualidade ou exigência de quatro parágrafos. Exemplo: 6+8+8+6=28.",
+    "analise_distratores": {
+      "A": "Bloco monolítico destrói a organização paragráfica e a progressão.",
+      "C": "Desproporcional; introdução maior que o desenvolvimento compromete a argumentação.",
+      "D": "Fragmentação excessiva impede aprofundamento analítico.",
+      "E": "Desproporcional e focado em propostas desarticuladas."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Introdução estratégica e avanço argumentativo"
+  },
+  "RED-FCC-03-Q005": {
+    "questao_id": "RED-FCC-03-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Sobre o papel da introdução na avaliação de Progressão Textual da FCC (item 10.4.1.c), assinale a afirmação correta.",
+    "alternativas": {
+      "A": "A introdução deve esconder a tese até a última linha do texto para criar suspense literário.",
+      "B": "A introdução deve ser composta exclusivamente por perguntas retóricas sem posicionamento.",
+      "C": "A introdução estratégica expõe claramente a tese e antecipa as ideias/eixos que serão desenvolvidos nos parágrafos seguintes.",
+      "D": "A introdução é dispensável se os textos de apoio já explicarem o tema.",
+      "E": "A introdução deve resumir todos os textos de apoio antes de iniciar o tema."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "O item 10.4.1.c avalia expressamente 'o desenvolvimento estratégico da introdução, com exposição das ideias a serem abordadas na redação'.",
+    "analise_distratores": {
+      "A": "Suspense literário contraria o gênero dissertativo-argumentativo claro.",
+      "B": "Excesso de perguntas sem tese indica ausência de projeto de texto.",
+      "D": "Quebra a estrutura obrigatória da dissertação.",
+      "E": "Configura paráfrase penalizada no item 10.4.1.b."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Introdução estratégica e avanço argumentativo"
+  },
+  "RED-FCC-03-FC006": {
+    "card_id": "RED-FCC-03-FC006",
+    "frente": "Quais são os 3 elementos de um parágrafo de desenvolvimento bem estruturado?",
+    "verso": "Tópico frasal claro + desdobramento analítico/causal + fechamento articulador ligado à tese.",
+    "tipo": "redacao",
+    "tags": [
+      "paragrafo"
+    ]
+  },
+  "RED-FCC-03-FC003": {
+    "card_id": "RED-FCC-03-FC003",
+    "frente": "O que é circularidade argumentativa e como evitá-la?",
+    "verso": "Repetir a mesma ideia em D1 e D2 com outras palavras. Evita-se usando dois eixos complementares (ex.: causa estrutural → impacto institucional).",
+    "tipo": "redacao",
+    "tags": [
+      "argumentacao"
+    ]
+  },
+  "RED-FCC-04-EXP-Q005": {
+    "questao_id": "RED-FCC-04-EXP-Q005",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — exercício autoral de redação, não questão oficial FCC",
+    "enunciado": "Qual revisão melhora a precisão lexical sem acrescentar dado não demonstrado à frase 'O agendamento ficou mais rápido'?",
+    "alternativas": {
+      "A": "O tempo de espera caiu 80%.",
+      "B": "Todos os cidadãos foram atendidos.",
+      "C": "O sistema eliminou integralmente as filas.",
+      "D": "O governo solucionou todos os problemas.",
+      "E": "O procedimento de agendamento tornou-se mais ágil."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "Preserva a ideia sem fabricar número ou universalidade.",
+    "analise_distratores": {
+      "A": "Inventa percentual.",
+      "B": "Acrescenta universalização.",
+      "C": "Afirma eliminação não demonstrada.",
+      "D": "Amplia indevidamente o sentido."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Precisão lexical, concordância, regência, crase e pontuação"
+  },
+  "RED-FCC-04-Q001": {
+    "questao_id": "RED-FCC-04-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Considere a coesão referencial e a morfossintaxe. Assinale a frase redigida em conformidade com a norma-padrão formal escrita.",
+    "alternativas": {
+      "A": "Vivemos uma época onde houveram diversas transformações tecnológicas que implicam em novos desafios.",
+      "B": "Para que se alcance à equidade educacional, é preciso investir à longo prazo.",
+      "C": "A expansão das redes digitais, trouxe benefícios à todos os cidadãos.",
+      "D": "Fazem dez anos que o debate sobre privacidade ganhou relevância, porém, muitos ignoram seus riscos.",
+      "E": "Vivemos uma época em que houve diversas transformações tecnológicas que implicam novos desafios."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "“Em que” retoma “época” com valor temporal. “Houve” significa “existiram” e fica no singular por ser impessoal. No sentido de “acarretar”, “implicam” liga-se diretamente a “novos desafios” na regência formal cobrada.",
+    "analise_distratores": {
+      "A": "Houveram, com valor existencial, é inadequado; em que é mais preciso para referência temporal. A construção implicar mudanças segue a regência tradicional.",
+      "B": "Crase indevida antes de objeto direto ('alcance a equidade') e antes de palavra masculina ('a longo prazo').",
+      "C": "Vírgula proibida entre sujeito e verbo ('digitais, trouxe') e crase proibida antes de pronome indefinido masculino ('à todos').",
+      "D": "'Fazem' indicando tempo decorrido deve ficar no singular ('Faz dez anos')."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Precisão lexical, concordância, regência, crase e pontuação"
+  },
+  "RED-FCC-04-EXP-Q004": {
+    "questao_id": "RED-FCC-04-EXP-Q004",
+    "origem": "inedita_autoral_em_auditoria",
+    "referencia_prova": "SOaprender — exercício autoral de redação, não questão oficial FCC",
+    "enunciado": "Qual alternativa contém emprego adequado de crase?",
+    "alternativas": {
+      "A": "O relatório se refere àquela medida.",
+      "B": "A equipe começou à estudar.",
+      "C": "O texto se refere à ela.",
+      "D": "O acesso ocorre à pé.",
+      "E": "A medida beneficia à muitos."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "A preposição a funde-se com aquela.",
+    "analise_distratores": {
+      "B": "Não ocorre antes de infinitivo.",
+      "C": "Pronome pessoal não admite artigo.",
+      "D": "A pé, sem acento.",
+      "E": "Não há artigo feminino singular."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Precisão lexical, concordância, regência, crase e pontuação"
+  }
+}
