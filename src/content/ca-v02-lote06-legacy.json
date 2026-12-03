@@ -1,0 +1,1265 @@
+{
+  "CE-GEO-02-Q003": {
+    "questao_id": "CE-GEO-02-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Ao comparar as projeções cilíndricas de Mercator e de Gall-Peters em sala de aula, o professor de Geografia destaca que toda projeção envolve escolhas técnicas e implicações geopolíticas. Assinale a alternativa que caracteriza corretamente essas duas projeções.",
+    "alternativas": {
+      "A": "Mercator é equivalente (preserva áreas) e Peters é conforme (preserva ângulos e formas).",
+      "B": "Mercator é uma projeção azimutal centrada no Polo Sul, enquanto Peters é cônica centrada nos trópicos.",
+      "C": "Ambas são afiláticas, pois eliminam completamente qualquer distorção de área, forma e distância.",
+      "D": "Mercator é conforme (preserva ângulos e formas locais, exagerando áreas em altas latitudes), enquanto Gall-Peters é equivalente (preserva a proporção das áreas, distorcendo as formas).",
+      "E": "Peters foi criada exclusivamente para navegação marítima por manter linhas de rumo retas."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "Mercator é conforme: conserva ângulos locais, não áreas; o fator de escala aumenta em direção aos polos. Gall-Peters é cilíndrica equivalente: conserva relações de área, mas deforma formas.",
+    "analise_distratores": {
+      "A": "Inverte exatamente as propriedades de Mercator e Peters.",
+      "B": "Ambas são projeções cilíndricas, não azimutal/cônica.",
+      "C": "Nenhuma projeção plana elimina todas as distorções simultaneamente; afilática é a de Robinson.",
+      "E": "Essa é a característica histórica da projeção de Mercator (loxodromias retas), não de Peters."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Representações cartográficas, escalas e projeções"
+  },
+  "CE-GEO-02-Q004": {
+    "questao_id": "CE-GEO-02-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "De acordo com a legislação brasileira vigente sobre fusos horários (Lei nº 12.876/2013), um voo que decola de São Luís (MA) às 10h00 (horário local) com destino a Rio Branco (AC), tendo duração exata de 4 horas, pousará na capital acreana às",
+    "alternativas": {
+      "A": "12h00 (horário local de Rio Branco).",
+      "B": "14h00 (horário local de Rio Branco).",
+      "C": "13h00 (horário local de Rio Branco).",
+      "D": "16h00 (horário local de Rio Branco).",
+      "E": "11h00 (horário local de Rio Branco)."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "São Luís (MA) está em UTC-3 e Rio Branco (AC) está em UTC-5 (diferença de -2 horas para oeste). Partindo às 10h00 em São Luís, são 08h00 em Rio Branco; somando 4 horas de voo, chega-se às 12h00 locais em Rio Branco.",
+    "analise_distratores": {
+      "B": "Ignorou a diferença de fuso horário entre MA e AC.",
+      "C": "Considerou diferença de apenas 1 hora (como se o Acre estivesse em UTC-4, regime revogado de 2008).",
+      "D": "Somou +2h em vez de subtrair (erro de sentido Leste/Oeste).",
+      "E": "Subiu diferença incorreta de 3 horas."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Conceitos, histórico, coordenadas, movimentos da Terra e fusos horários"
+  },
+  "CE-GEO-02-Q005": {
+    "questao_id": "CE-GEO-02-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "No monitoramento do desmatamento e das queimadas na Amazônia maranhense, órgãos ambientais integram imagens orbitais, coordenadas coletadas em campo e bases fundiárias do CAR para gerar mapas de risco. A geotecnologia responsável por armazenar, sobrepor em camadas (vetoriais e matriciais) e realizar análises espaciais integradas desses dados é o",
+    "alternativas": {
+      "A": "Sistema de Posicionamento Global (GPS), por meio da emissão de ondas de radar.",
+      "B": "Sensoriamento Remoto passivo, restrito à fotografia aérea analógica.",
+      "C": "Teodolito óptico, utilizado para cruzar automaticamente imagens de satélite com tabelas censitárias.",
+      "D": "Cartograma de anamorfose, que substitui a necessidade de banco de dados espaciais.",
+      "E": "Sistema de Informações Geográficas (SIG), ambiente computacional voltado à integração e análise de dados georreferenciados."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "O SIG (GIS) é exatamente o sistema computacional que integra dados espaciais em camadas (vetor e raster) e atributos tabulares para análise espacial e tomada de decisão.",
+    "analise_distratores": {
+      "A": "GPS determina coordenadas por trilateração de sinais de satélite, não realiza sobreposição analítica de camadas fundiárias.",
+      "B": "Sensoriamento remoto capta radiação eletromagnética (e não se restringe à fotografia analógica).",
+      "C": "Teodolito é instrumento topográfico de medição angular em campo.",
+      "D": "Anamorfose é uma técnica de representação cartográfica temática, não um sistema de análise espacial."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Sensoriamento remoto, SIG e GPS"
+  },
+  "CE-GEO-02-LEG-v6-fix-8a27b1529f0b322d": {
+    "questao_id": "CE-GEO-02-LEG-v6-fix-8a27b1529f0b322d",
+    "origem": "autoral_legado_em_adaptacao",
+    "referencia_prova": "Missão Geo — questão autoral; sem atribuição à FCC",
+    "enunciado": "(Escala) Uma trilha mede 7,2 cm em um mapa 1:50.000. Sua extensão real é:",
+    "alternativas": {
+      "A": "360 m",
+      "B": "1,44 km",
+      "C": "3,6 km",
+      "D": "36 km",
+      "E": "360 km"
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "7,2×50.000 = 360.000 cm = 3,6 km.",
+    "analise_distratores": {
+      "A": "Faltou um zero. Maior denominador não significa maior detalhe; escala geográfica é abrangência de análise.",
+      "B": "Não corresponde à razão. Maior denominador não significa maior detalhe; escala geográfica é abrangência de análise.",
+      "D": "Dez vezes maior. Maior denominador não significa maior detalhe; escala geográfica é abrangência de análise.",
+      "E": "Cem vezes maior. Maior denominador não significa maior detalhe; escala geográfica é abrangência de análise."
+    },
+    "dificuldade": "basica",
+    "subtopico": "escalas-e-medidas",
+    "status": "em_auditoria",
+    "legacy_id": "v6-fix-8a27b1529f0b322d",
+    "source_unit": "cartografia-fundamentos",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_02_Cartografia_I_MATRIZ_OFICIAL_V2_6.html",
+        "legacy_id": "c_0",
+        "hash": "6b5bf4bf85ec2082579b196cd47fb0bde65593580877379946c0e3da087ad5fd"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fix-4240d9a66446c554": {
+    "questao_id": "CE-GEO-02-LEG-v6-fix-4240d9a66446c554",
+    "origem": "autoral_legado_em_adaptacao",
+    "referencia_prova": "Missão Geo — questão autoral; sem atribuição à FCC",
+    "enunciado": "(Fusos) Se em uma referência UTC−3 são 14h, em UTC−5 são:",
+    "alternativas": {
+      "A": "9h",
+      "B": "11h",
+      "C": "12h",
+      "D": "16h",
+      "E": "19h"
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "UTC−5 está duas horas atrás de UTC−3: 12h.",
+    "analise_distratores": {
+      "A": "Diferença de cinco horas foi aplicada incorretamente. Fuso horário ideal de 15° não é fuso UTM de 6°; limites civis não são faixas perfeitas.",
+      "B": "Diferença é duas, não três. Fuso horário ideal de 15° não é fuso UTM de 6°; limites civis não são faixas perfeitas.",
+      "D": "Seria adiantado, não atrasado. Fuso horário ideal de 15° não é fuso UTM de 6°; limites civis não são faixas perfeitas.",
+      "E": "Soma indevida. Fuso horário ideal de 15° não é fuso UTM de 6°; limites civis não são faixas perfeitas."
+    },
+    "dificuldade": "basica",
+    "subtopico": "fusos-utc-data",
+    "status": "em_auditoria",
+    "legacy_id": "v6-fix-4240d9a66446c554",
+    "source_unit": "cartografia-fundamentos",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_02_Cartografia_I_MATRIZ_OFICIAL_V2_6.html",
+        "legacy_id": "c_3",
+        "hash": "2745ebf8041da5ae7571233c061a7030761d120f07b3d827be30520634cb2a38"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fix-fdd24e6701e2ed7d": {
+    "questao_id": "CE-GEO-02-LEG-v6-fix-fdd24e6701e2ed7d",
+    "origem": "autoral_legado_em_adaptacao",
+    "referencia_prova": "Missão Geo — questão autoral; sem atribuição à FCC",
+    "enunciado": "(Conceito) Qual combinação está correta?",
+    "alternativas": {
+      "A": "escala maior → denominador maior → menos detalhe",
+      "B": "longitude → norte/sul do Equador",
+      "C": "latitude → leste/oeste de Greenwich",
+      "D": "escala maior → denominador menor → mais detalhe",
+      "E": "fuso horário ideal → 6° por hora"
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "Escala cartográfica maior é fração maior: denominador menor, maior detalhe.",
+    "analise_distratores": {
+      "A": "Relação invertida. Maior denominador não significa maior detalhe; escala geográfica é abrangência de análise.",
+      "B": "Longitude mede leste/oeste. Maior denominador não significa maior detalhe; escala geográfica é abrangência de análise.",
+      "C": "Latitude mede norte/sul. Maior denominador não significa maior detalhe; escala geográfica é abrangência de análise.",
+      "E": "Fuso ideal usa 15° por hora; 6° lembra UTM. Maior denominador não significa maior detalhe; escala geográfica é abrangência de análise."
+    },
+    "dificuldade": "basica",
+    "subtopico": "escalas-e-medidas",
+    "status": "em_auditoria",
+    "legacy_id": "v6-fix-fdd24e6701e2ed7d",
+    "source_unit": "cartografia-fundamentos",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_02_Cartografia_I_MATRIZ_OFICIAL_V2_6.html",
+        "legacy_id": "c_4",
+        "hash": "a0e5624f181d4bb06a310abfba48d536872475af913a6c4e1098adef676d8988"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fix-66fe69ac2bb0401f": {
+    "questao_id": "CE-GEO-02-LEG-v6-fix-66fe69ac2bb0401f",
+    "origem": "autoral_legado_em_adaptacao",
+    "referencia_prova": "Missão Geo — questão autoral; sem atribuição à FCC",
+    "enunciado": "(Semiologia) Um mapa municipal mostra renda per capita por bairro. Qual solução é mais adequada?",
+    "alternativas": {
+      "A": "símbolos proporcionais ao total de moradores",
+      "B": "coroplético com classes de renda per capita",
+      "C": "linhas de fluxo",
+      "D": "pontos aleatórios sem legenda",
+      "E": "cores nominais sem ordem"
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Renda per capita é indicador relativo por área, adequado a coroplético.",
+    "analise_distratores": {
+      "A": "Representaria magnitude populacional. População total e densidade respondem a perguntas diferentes; classes e denominador alteram a leitura.",
+      "C": "Fluxo é movimento. População total e densidade respondem a perguntas diferentes; classes e denominador alteram a leitura.",
+      "D": "Sem codificação útil. População total e densidade respondem a perguntas diferentes; classes e denominador alteram a leitura.",
+      "E": "Perde a ordem quantitativa. População total e densidade respondem a perguntas diferentes; classes e denominador alteram a leitura."
+    },
+    "dificuldade": "basica",
+    "subtopico": "semiologia-tematica",
+    "status": "em_auditoria",
+    "legacy_id": "v6-fix-66fe69ac2bb0401f",
+    "source_unit": "cartografia-representacao",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_03_Cartografia_II_MATRIZ_OFICIAL_V2_6_AUDITADA.html",
+        "legacy_id": "c_1",
+        "hash": "229ba18b97de1d561d3ff5ce402646c0ec8536ea438351b6716c7fc794464a6f"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-q-r04": {
+    "questao_id": "CE-GEO-02-LEG-v6-q-r04",
+    "origem": "autoral_legado_em_adaptacao",
+    "referencia_prova": "Missão Geo — questão autoral; sem atribuição à FCC",
+    "enunciado": "Entre dois pontos há desnível de 40 m e distância horizontal de 200 m. Qual é a declividade percentual média?",
+    "alternativas": {
+      "A": "20%.",
+      "B": "5%.",
+      "C": "20°.",
+      "D": "0,2%.",
+      "E": "80%."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "40/200×100=20%; o denominador é a distância horizontal.",
+    "analise_distratores": {
+      "B": "200/40 inverte a razão; declividade é vertical sobre horizontal.",
+      "C": "Percentual não é ângulo em graus; converter exige função trigonométrica.",
+      "D": "0,2 é a razão adimensional, que deve ser multiplicada por 100 para percentual.",
+      "E": "O produto das medidas não define declividade e tem unidade inadequada."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "graficos-perfis-relevo",
+    "status": "em_auditoria",
+    "legacy_id": "v6-q-r04",
+    "source_unit": "cartografia-representacao",
+    "refs": []
+  },
+  "CE-GEO-02-LEG-v6-fix-c9007e14ce62d664": {
+    "questao_id": "CE-GEO-02-LEG-v6-fix-c9007e14ce62d664",
+    "origem": "autoral_legado_em_adaptacao",
+    "referencia_prova": "Missão Geo — questão autoral; sem atribuição à FCC",
+    "enunciado": "Um sensor digital registra uma banda com quantização de 14 bits, permitindo em princípio 16.384 códigos digitais. A característica destacada relaciona-se principalmente à:",
+    "alternativas": {
+      "A": "resolução temporal",
+      "B": "resolução radiométrica",
+      "C": "resolução espacial",
+      "D": "projeção cartográfica",
+      "E": "topologia"
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "2^14 = 16.384 códigos possíveis. A quantização é um componente da resolução radiométrica; o número de bits de armazenamento sozinho não prova sensibilidade efetiva a todas as diferenças de radiância.",
+    "analise_distratores": {
+      "A": "Temporal = revisita. Melhor resolução espacial não garante revisita suficiente nem classe identificável.",
+      "C": "Espacial = pixel. Melhor resolução espacial não garante revisita suficiente nem classe identificável.",
+      "D": "Não é projeção. Melhor resolução espacial não garante revisita suficiente nem classe identificável.",
+      "E": "É conceito SIG. Melhor resolução espacial não garante revisita suficiente nem classe identificável."
+    },
+    "dificuldade": "basica",
+    "subtopico": "resolucoes-indices-classificacao",
+    "status": "em_auditoria",
+    "legacy_id": "v6-fix-c9007e14ce62d664",
+    "source_unit": "geotecnologias",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_03_Cartografia_II_MATRIZ_OFICIAL_V2_6_AUDITADA.html",
+        "legacy_id": "c_2",
+        "hash": "03e19ccb5dd707d617ee6658ede40c60d1df1b4d46f6de054546ffd08ec396af"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fix-df0accd0b0af1130": {
+    "questao_id": "CE-GEO-02-LEG-v6-fix-df0accd0b0af1130",
+    "origem": "autoral_legado_em_adaptacao",
+    "referencia_prova": "Missão Geo — questão autoral; sem atribuição à FCC",
+    "enunciado": "(SIG) Para localizar escolas que estão simultaneamente dentro de bairros vulneráveis e a até 500 m de rios, a estratégia central é:",
+    "alternativas": {
+      "A": "buffer nos rios e overlay com escolas/bairros",
+      "B": "apenas aumentar a resolução radiométrica",
+      "C": "converter tudo para gráfico de barras",
+      "D": "usar Mercator sem análise",
+      "E": "trocar GPS por Galileo"
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Buffer cria faixa de distância; overlay/seleção espacial cruza as condições.",
+    "analise_distratores": {
+      "B": "Não responde à relação espacial. Graus de longitude não são metros constantes e cruzar um município não significa expor toda a sua população.",
+      "C": "Perde a localização. Graus de longitude não são metros constantes e cruzar um município não significa expor toda a sua população.",
+      "D": "Projeção não substitui análise. Graus de longitude não são metros constantes e cruzar um município não significa expor toda a sua população.",
+      "E": "Constelação GNSS não resolve o cruzamento. Graus de longitude não são metros constantes e cruzar um município não significa expor toda a sua população."
+    },
+    "dificuldade": "basica",
+    "subtopico": "sig-modelos-operacoes",
+    "status": "em_auditoria",
+    "legacy_id": "v6-fix-df0accd0b0af1130",
+    "source_unit": "geotecnologias",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_03_Cartografia_II_MATRIZ_OFICIAL_V2_6_AUDITADA.html",
+        "legacy_id": "c_3",
+        "hash": "4c81d3ed7b883eb9c8c1b66f3950aa56f90deb50e06bb026ed2e1eaf93348762"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-q-g03": {
+    "questao_id": "CE-GEO-02-LEG-v6-q-g03",
+    "origem": "autoral_legado_em_adaptacao",
+    "referencia_prova": "Missão Geo — questão autoral; sem atribuição à FCC",
+    "enunciado": "Uma camada SAD69 e outra SIRGAS2000 não coincidem. Qual procedimento é tecnicamente mais adequado?",
+    "alternativas": {
+      "A": "Atribuir o rótulo SIRGAS2000 à camada SAD69 sem transformar valores.",
+      "B": "Confirmar os referenciais e aplicar transformação apropriada, validando o alinhamento.",
+      "C": "Mudar apenas a cor da camada superior.",
+      "D": "Converter todos os graus em metros sem projeção e datum definidos.",
+      "E": "Ignorar a diferença porque GPS e SIRGAS2000 são sinônimos."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Referenciais diferentes podem gerar deslocamento; parâmetros, área de uso e época devem ser considerados.",
+    "analise_distratores": {
+      "A": "Definir metadado não altera corretamente as coordenadas de origem.",
+      "C": "A simbologia altera a aparência, mas não transforma coordenadas nem corrige a diferença entre referenciais.",
+      "D": "A conversão exige uma referência matemática completa.",
+      "E": "GPS é uma constelação; SIRGAS2000 é um referencial geodésico."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "gnss-referenciais",
+    "status": "em_auditoria",
+    "legacy_id": "v6-q-g03",
+    "source_unit": "geotecnologias",
+    "refs": []
+  },
+  "CE-GEO-02-FC002": {
+    "card_id": "CE-GEO-02-FC002",
+    "frente": "Quais são os 4 fusos horários oficiais do Brasil (Lei nº 12.876/2013)?",
+    "verso": "UTC-2 (ilhas oceânicas), UTC-3 (Brasília/MA), UTC-4 (MT, MS, RO, RR, leste AM) e UTC-5 (AC e oeste AM).",
+    "tipo": "legislacao_dado",
+    "tags": [
+      "fusos",
+      "brasil"
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fc-83c4caf2bb43e393": {
+    "card_id": "CE-GEO-02-LEG-v6-fc-83c4caf2bb43e393",
+    "frente": "Azimute de 90°?",
+    "verso": "Leste/Este.",
+    "tipo": "autoral_legado",
+    "tags": [
+      "orientacao-azimute",
+      "orientacao"
+    ],
+    "status": "em_auditoria",
+    "legacy_id": "v6-fc-83c4caf2bb43e393",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_02_Cartografia_I_MATRIZ_OFICIAL_V2_6.html",
+        "legacy_id": "C_1",
+        "hash": "ea631cbf37cdf60f51fecab64be7ce0e642903f0061c241665a1265868efd04f"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fc-93d24996236a296d": {
+    "card_id": "CE-GEO-02-LEG-v6-fc-93d24996236a296d",
+    "frente": "Azimute de 180°?",
+    "verso": "Sul.",
+    "tipo": "autoral_legado",
+    "tags": [
+      "orientacao-azimute",
+      "orientacao"
+    ],
+    "status": "em_auditoria",
+    "legacy_id": "v6-fc-93d24996236a296d",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_02_Cartografia_I_MATRIZ_OFICIAL_V2_6.html",
+        "legacy_id": "C_2",
+        "hash": "3b4bbc88c775e96d70748a120ea20199f2c2acdec24dc9460fe19144e7589433"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fc-24998739fdcea7c8": {
+    "card_id": "CE-GEO-02-LEG-v6-fc-24998739fdcea7c8",
+    "frente": "Norte geográfico x magnético?",
+    "verso": "Polo geográfico x direção do campo magnético; podem diferir.",
+    "tipo": "autoral_legado",
+    "tags": [
+      "orientacao-azimute",
+      "orientacao"
+    ],
+    "status": "em_auditoria",
+    "legacy_id": "v6-fc-24998739fdcea7c8",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_02_Cartografia_I_MATRIZ_OFICIAL_V2_6.html",
+        "legacy_id": "C_3",
+        "hash": "8479f4579b51b91d85650bfc84c028cfa5c5e98e04f3e17aeda3c168d2ea5dff"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fc-f2ea566b42bb82b2": {
+    "card_id": "CE-GEO-02-LEG-v6-fc-f2ea566b42bb82b2",
+    "frente": "Paralelos medem o quê?",
+    "verso": "Paralelos unem pontos de mesma latitude; a latitude é o ângulo referido ao Equador.",
+    "tipo": "autoral_legado",
+    "tags": [
+      "coordenadas-gms",
+      "latitude"
+    ],
+    "status": "em_auditoria",
+    "legacy_id": "v6-fc-f2ea566b42bb82b2",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_02_Cartografia_I_MATRIZ_OFICIAL_V2_6.html",
+        "legacy_id": "C_4",
+        "hash": "1e1d9f91e970aa6b393168f3839acb0bd8028828146b8dcb9dd3e0ff17709b14"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fc-9c8435dadcdf9fd2": {
+    "card_id": "CE-GEO-02-LEG-v6-fc-9c8435dadcdf9fd2",
+    "frente": "Meridianos medem o quê?",
+    "verso": "Meridianos unem pontos de mesma longitude; a longitude é o ângulo referido ao meridiano de referência.",
+    "tipo": "autoral_legado",
+    "tags": [
+      "coordenadas-gms",
+      "longitude"
+    ],
+    "status": "em_auditoria",
+    "legacy_id": "v6-fc-9c8435dadcdf9fd2",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_02_Cartografia_I_MATRIZ_OFICIAL_V2_6.html",
+        "legacy_id": "C_5",
+        "hash": "644809b9495c3893bf939ad519093a3581c97a4fccef515832b364e337c6f5eb"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fc-224939a37ec33bc5": {
+    "card_id": "CE-GEO-02-LEG-v6-fc-224939a37ec33bc5",
+    "frente": "Mapa 1:100.000 ampliado 200%?",
+    "verso": "Passa aproximadamente a 1:50.000.",
+    "tipo": "autoral_legado",
+    "tags": [
+      "escalas-e-medidas",
+      "redimensionamento"
+    ],
+    "status": "em_auditoria",
+    "legacy_id": "v6-fc-224939a37ec33bc5",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_02_Cartografia_I_MATRIZ_OFICIAL_V2_6.html",
+        "legacy_id": "C_42",
+        "hash": "5dd8942d3482012feb356f2b17bb86b14c2b8fa992334fa647ff2f17a120476d"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fc-89c7dbb7a471d625": {
+    "card_id": "CE-GEO-02-LEG-v6-fc-89c7dbb7a471d625",
+    "frente": "Mapa 1:100.000 reduzido 50%?",
+    "verso": "Passa aproximadamente a 1:200.000.",
+    "tipo": "autoral_legado",
+    "tags": [
+      "escalas-e-medidas",
+      "redimensionamento"
+    ],
+    "status": "em_auditoria",
+    "legacy_id": "v6-fc-89c7dbb7a471d625",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_02_Cartografia_I_MATRIZ_OFICIAL_V2_6.html",
+        "legacy_id": "C_43",
+        "hash": "60e065ce1b594ecc1aa99c3876c551377bebefa4a78b833410bb3e2887422551"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fc-b98873abc3a7a6c1": {
+    "card_id": "CE-GEO-02-LEG-v6-fc-b98873abc3a7a6c1",
+    "frente": "False easting do meridiano central?",
+    "verso": "500.000 m.",
+    "tipo": "autoral_legado",
+    "tags": [
+      "mercator-peters-utm",
+      "utm"
+    ],
+    "status": "em_auditoria",
+    "legacy_id": "v6-fc-b98873abc3a7a6c1",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_03_Cartografia_II_MATRIZ_OFICIAL_V2_6_AUDITADA.html",
+        "legacy_id": "C_12",
+        "hash": "4ad48dd9e5514a26bed1fa52c1dd6f45c7346bb2cb03fd8257130c8db6669686"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fc-4672941e8e822d26": {
+    "card_id": "CE-GEO-02-LEG-v6-fc-4672941e8e822d26",
+    "frente": "False northing no Equador, Hemisfério Sul?",
+    "verso": "10.000.000 m.",
+    "tipo": "autoral_legado",
+    "tags": [
+      "mercator-peters-utm",
+      "utm"
+    ],
+    "status": "em_auditoria",
+    "legacy_id": "v6-fc-4672941e8e822d26",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_03_Cartografia_II_MATRIZ_OFICIAL_V2_6_AUDITADA.html",
+        "legacy_id": "C_13",
+        "hash": "4c41cabeb04fa40cab09e9d3f9dcff6350a63919cd37d766ea3d8c93f4396e97"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fc-57bb876602106779": {
+    "card_id": "CE-GEO-02-LEG-v6-fc-57bb876602106779",
+    "frente": "Implantações básicas?",
+    "verso": "Pontual, linear e zonal.",
+    "tipo": "autoral_legado",
+    "tags": [
+      "semiologia-tematica",
+      "semiologia"
+    ],
+    "status": "em_auditoria",
+    "legacy_id": "v6-fc-57bb876602106779",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_03_Cartografia_II_MATRIZ_OFICIAL_V2_6_AUDITADA.html",
+        "legacy_id": "C_14",
+        "hash": "3b5c026fb2021c0417d374a9b8fce99bfaf07f97ca7623b65f84bb36c8a21bed"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fc-dd89783a5619d84a": {
+    "card_id": "CE-GEO-02-LEG-v6-fc-dd89783a5619d84a",
+    "frente": "Checklist inicial?",
+    "verso": "Eixos, unidades, período, fonte e universo/base.",
+    "tipo": "autoral_legado",
+    "tags": [
+      "graficos-perfis-relevo",
+      "graficos"
+    ],
+    "status": "em_auditoria",
+    "legacy_id": "v6-fc-dd89783a5619d84a",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_03_Cartografia_II_MATRIZ_OFICIAL_V2_6_AUDITADA.html",
+        "legacy_id": "C_47",
+        "hash": "3ec2f49a4aaf1f453cf38f40aff058c9998842ba341a9af43e16df8fce1e68d8"
+      }
+    ]
+  },
+  "CE-GEO-02-LEG-v6-fc-88c95b23e3e4f579": {
+    "card_id": "CE-GEO-02-LEG-v6-fc-88c95b23e3e4f579",
+    "frente": "Pixel?",
+    "verso": "Célula da grade raster que armazena valor(es) do sensor.",
+    "tipo": "autoral_legado",
+    "tags": [
+      "resolucoes-indices-classificacao",
+      "resolucoes"
+    ],
+    "status": "em_auditoria",
+    "legacy_id": "v6-fc-88c95b23e3e4f579",
+    "refs": [
+      {
+        "legacy_source": "MissaoAprovacaoGeo/SEDUC_PA_Tema_03_Cartografia_II_MATRIZ_OFICIAL_V2_6_AUDITADA.html",
+        "legacy_id": "C_25",
+        "hash": "9b90ef30af74622e39592dd1bcaf9e95010559035dbb2c19f524fc0de26fbb29"
+      }
+    ]
+  },
+  "CE-GEO-02-EXP-FC003": {
+    "card_id": "CE-GEO-02-EXP-FC003",
+    "frente": "Qual a diferença entre dia solar médio e sideral?",
+    "verso": "24 h versus cerca de 23 h 56 min; o movimento orbital exige rotação adicional para o retorno solar aparente.",
+    "tipo": "conceito",
+    "tags": [
+      "movimentos-terra"
+    ],
+    "status": "em_auditoria"
+  },
+  "CG-GHM-01-Q002": {
+    "questao_id": "CG-GHM-01-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Em 2017, o IBGE atualizou a Divisão Regional do Brasil, substituindo o modelo de mesorregiões e microrregiões (1989) por Regiões Geográficas Intermediárias e Imediatas. No Maranhão, essa divisão vigente organiza os 217 municípios em",
+    "alternativas": {
+      "A": "6 Regiões Geográficas Intermediárias e 32 Regiões Geográficas Imediatas, criadas pela Constituição Estadual de 1989.",
+      "B": "5 Mesorregiões e 21 Microrregiões, delimitadas exclusivamente pelas bacias hidrográficas estaduais.",
+      "C": "4 Regiões Geográficas Intermediárias e 18 Regiões Geográficas Imediatas, definidas pelo bioma predominante.",
+      "D": "5 Regiões Geográficas Intermediárias e 22 Regiões Geográficas Imediatas, tendo a rede urbana e a polarização de centros como elemento de referência.",
+      "E": "3 Regiões Geográficas Intermediárias (Norte, Centro e Sul) e 15 Regiões Geográficas Imediatas, baseadas na produção agrícola."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "Na divisão regional vigente do IBGE (2017, com ajuste em 2018), o Maranhão possui 217 municípios agrupados em 5 Regiões Geográficas Intermediárias (São Luís, Santa Inês–Bacabal, Caxias, Presidente Dutra e Imperatriz) e 22 Regiões Geográficas Imediatas, com base na rede urbana.",
+    "analise_distratores": {
+      "A": "Confunde a divisão do IBGE com recortes estaduais de planejamento e erra os números.",
+      "B": "Refere-se à divisão revogada de 1989 e erra o critério.",
+      "C": "Quantitativos e critério (bioma) incorretos.",
+      "E": "Números e nomenclatura inexistentes na divisão do IBGE."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Divisão político-administrativa e regionalizações"
+  },
+  "CG-GHM-01-Q004": {
+    "questao_id": "CG-GHM-01-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Entre os vetores históricos de expansão colonial no Maranhão, duas frentes de ocupação frequentemente destacadas são",
+    "alternativas": {
+      "A": "mineração aurífera no extremo sul no século XVI e à industrialização têxtil em Imperatriz no século XVII.",
+      "B": "ocupação litorânea e dos vales úmidos do norte, voltada à agricultura de exportação, e à frente pastoril sertaneja no sul e leste, originária da expansão pecuarista nordestina.",
+      "C": "expansão cafeeira no litoral ocidental e à imigração europeia em colônias agrícolas no vale do Parnaíba no século XVIII.",
+      "D": "construção da ferrovia Carajás no século XIX e à implantação imediata de polos siderúrgicos em Balsas.",
+      "E": "ocupação exclusivamente fluvial a partir do Rio Tocantins, sem povoamento costeiro relevante até o século XX."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Frentes litorâneas e dos vales associam-se à agricultura e circulação; a pastoril, à interiorização. Não excluem a ocupação indígena anterior ou outros vetores.",
+    "analise_distratores": {
+      "A": "Anacronismo completo: Imperatriz foi fundada no século XIX e não houve ciclo industrial no século XVII.",
+      "C": "O café não estruturou o litoral ocidental maranhense no período colonial.",
+      "D": "A Estrada de Ferro Carajás foi inaugurada na década de 1980 (século XX), não no século XIX.",
+      "E": "Inverte a história: São Luís (litoral) foi o núcleo primordial de povoamento desde 1612."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Formação territorial e ocupação espacial"
+  },
+  "CG-GHM-01-Q005": {
+    "questao_id": "CG-GHM-01-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Sobre a inserção macrorregional do Estado do Maranhão no planejamento territorial brasileiro, é correto afirmar que",
+    "alternativas": {
+      "A": "o estado integra a Região Nordeste (IBGE) e possui grande parte de seu território, a oeste do meridiano de 44° W, incluída na Amazônia Legal.",
+      "B": "o estado pertence à Região Norte segundo o IBGE, mas integra a SUDENE por afinidade climática.",
+      "C": "todo o território maranhense está integralmente excluído da Amazônia Legal desde a reforma de 1988.",
+      "D": "o estado integra a sub-região da Zona da Mata nordestina em toda a sua extensão territorial.",
+      "E": "a divisa natural com o Estado do Piauí é formada pelo Rio Gurupi, enquanto o Rio Parnaíba separa o Maranhão do Pará."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "O Maranhão é oficialmente um estado da Região Nordeste (sub-região do Meio-Norte) e tem sua porção situada a oeste do meridiano 44° W inserida na Amazônia Legal.",
+    "analise_distratores": {
+      "B": "O Maranhão pertence à Região Nordeste no IBGE, não à Região Norte.",
+      "C": "Falso: grande parte do território maranhense integra a Amazônia Legal.",
+      "D": "O Maranhão integra o Meio-Norte, não a Zona da Mata.",
+      "E": "Armadilha clássica da FCC por inversão: o Parnaíba faz divisa com o Piauí e o Gurupi com o Pará."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Localização e limites geográficos"
+  },
+  "CG-GHM-01-FC002": {
+    "card_id": "CG-GHM-01-FC002",
+    "frente": "Com quais estados o Maranhão faz divisa terrestre e quais os principais rios divisores?",
+    "verso": "Pará (O — Rio Gurupi), Tocantins (S/SO — Rio Tocantins) e Piauí (L/SE — Rio Parnaíba).",
+    "tipo": "conceito",
+    "tags": [
+      "limites",
+      "hidrografia"
+    ]
+  },
+  "CG-GHM-01-FC004": {
+    "card_id": "CG-GHM-01-FC004",
+    "frente": "Quantas Regiões Geográficas Imediatas (RGI) existem no Maranhão e qual o critério central do IBGE 2017?",
+    "verso": "22 RGI; o critério central é a rede urbana e a polarização de centros urbanos (REGIC).",
+    "tipo": "legislacao_dado",
+    "tags": [
+      "regionalizacao",
+      "rede-urbana"
+    ]
+  },
+  "CG-GHM-05-Q001": {
+    "questao_id": "CG-GHM-05-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A fundação de São Luís, em 1612, insere-se no contexto das disputas coloniais europeias na América durante a União Ibérica. Esse empreendimento colonial ficou conhecido como",
+    "alternativas": {
+      "A": "França Equinocial, liderada por Daniel de La Touche (Senhor de La Ravardière), em aliança com os indígenas Tupinambá.",
+      "B": "França Antártica, liderada por Nicolas Durand de Villegagnon.",
+      "C": "Nova Holanda, fundada por Maurício de Nassau em 1612.",
+      "D": "Capitania de São Vicente, organizada por Martim Afonso de Sousa.",
+      "E": "Estado do Brasil, criado diretamente pelo Marquês de Pombal."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Em 1612, Daniel de La Touche (La Ravardière) liderou a França Equinocial na Ilha de Upaon-Açu, fundando São Luís em aliança com os Tupinambá.",
+    "analise_distratores": {
+      "B": "França Antártica foi no Rio de Janeiro (1555).",
+      "C": "A ocupação holandesa no Maranhão ocorreu apenas em 1641–1644.",
+      "D": "Capitania do litoral paulista (1532).",
+      "E": "O Marquês de Pombal atuou no século XVIII, não em 1612."
+    },
+    "dificuldade": "basica",
+    "subtopico": "França Equinocial e ocupação portuguesa"
+  },
+  "CG-GHM-05-Q003": {
+    "questao_id": "CG-GHM-05-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A Revolta de Beckman (ou de Bequimão), deflagrada em São Luís em 1684, figura entre os principais movimentos nativistas do período colonial. Entre as causas diretas dessa revolta, destacam-se",
+    "alternativas": {
+      "A": "a insatisfação dos colonos com os abusos monopolistas da Companhia de Comércio do Maranhão (Estanco) e o conflito com os jesuítas em torno do uso da mão de obra indígena.",
+      "B": "a luta dos colonos pela abolição imediata da escravidão africana e indígena em toda a colônia.",
+      "C": "o apoio dos senhores de terra maranhenses à instalação definitiva dos holandeses em São Luís.",
+      "D": "a reação popular contra a Proclamação da República em 1889.",
+      "E": "a disputa pela abertura da Rodovia Belém–Brasília."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Os irmãos Beckman lideraram os colonos contra o monopólio do Estanco (que vendia caro e não entregava o número prometido de escravizados africanos) e contra os jesuítas, que bloqueavam a escravização indígena pelos colonos.",
+    "analise_distratores": {
+      "B": "Armadilha clássica: a revolta não era abolicionista; os colonos reivindicavam justamente mão de obra escrava.",
+      "C": "Os holandeses já haviam sido expulsos em 1644.",
+      "D": "Anacronismo de mais de dois séculos.",
+      "E": "Anacronismo (século XX)."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Economia e sociedade colonial; escravidão indígena e africana"
+  },
+  "CG-GHM-05-FC004": {
+    "card_id": "CG-GHM-05-FC004",
+    "frente": "Quais foram as duas causas principais da Revolta de Beckman (1684)?",
+    "verso": "Os abusos monopolistas da Companhia de Comércio (Estanco) e o choque com os jesuítas que impediam a escravização indígena pelos colonos.",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "beckman",
+      "colonial"
+    ]
+  },
+  "CG-GHM-05-FC005": {
+    "card_id": "CG-GHM-05-FC005",
+    "frente": "O que impulsionou o boom algodoeiro do Maranhão na segunda metade do século XVIII?",
+    "verso": "A Companhia Geral do Grão-Pará e Maranhão (Pombal, 1755), o tráfico de escravizados africanos, a Revolução Industrial inglesa e a Independência dos EUA.",
+    "tipo": "conceito",
+    "tags": [
+      "algodao",
+      "pombal"
+    ]
+  },
+  "CG-GHM-05-FC006": {
+    "card_id": "CG-GHM-05-FC006",
+    "frente": "Qual a pegadinha clássica sobre França Equinocial vs. França Antártica?",
+    "verso": "França Equinocial = Maranhão (1612, La Ravardière); França Antártica = Rio de Janeiro (1555, Villegagnon).",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "fcc",
+      "franca-equinocial"
+    ]
+  },
+  "CG-GHM-06-Q001": {
+    "questao_id": "CG-GHM-06-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "O Maranhão oficializou a adesão ao Império brasileiro em 28 de julho de 1823. A resistência inicial de setores da capital explica-se principalmente",
+    "alternativas": {
+      "A": "pela ausência de portos marítimos na Ilha do Maranhão.",
+      "B": "pela proibição expressa de D. Pedro I à entrada do Maranhão no Império Brasileiro.",
+      "C": "pela ocupação militar francesa que ainda vigorava em São Luís em 1823.",
+      "D": "pela vitória dos balaios sobre as tropas portuguesas em 1822.",
+      "E": "pelos estreitos vínculos comerciais, administrativos e familiares da elite de São Luís com Lisboa, sendo a adesão precipitada pela pressão militar no interior e pelo bloqueio naval de Lord Cochrane."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "Vínculos comerciais e políticos com Lisboa e pressões independentistas internas e externas explicam o processo regional.",
+    "analise_distratores": {
+      "A": "São Luís era justamente um importante porto atlântico.",
+      "B": "D. Pedro I desejava justamente integrar as províncias do Norte.",
+      "C": "Os franceses foram expulsos em 1615.",
+      "D": "A Balaiada ocorreu em 1838–1841, mais de 15 anos depois."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Adesão do Maranhão à Independência e formação da província"
+  },
+  "CG-GHM-06-Q002": {
+    "questao_id": "CG-GHM-06-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Deflagrada no Maranhão durante o Período Regencial (1838–1841), a Balaiada reuniu diferentes segmentos sociais em torno de conflitos políticos e de graves tensões sociais. Assinale a alternativa que associa CORRETAMENTE o líder ao seu papel na revolta.",
+    "alternativas": {
+      "A": "Daniel de La Touche comandou os bem-te-vis na tomada de Caxias em 1839.",
+      "B": "Manuel Beckman iniciou a Balaiada em 1838 contra o monopólio do Estanco.",
+      "C": "Luís Alves de Lima e Silva (Duque de Caxias) atuou como principal líder revolucionário dos vaqueiros contra o Império.",
+      "D": "Raimundo Gomes foi o governador conservador que aprovou a Lei dos Prefeitos.",
+      "E": "Cosme Bento das Chagas (Negro Cosme) liderou milhares de escravizados e quilombolas em luta pela liberdade durante a revolta."
+    },
+    "gabarito": "E",
+    "justificativa_gabarito": "Cosme Bento das Chagas (Negro Cosme) liderou cerca de 3 mil escravizados e quilombolas na Balaiada, defendendo a liberdade e a abolição.",
+    "analise_distratores": {
+      "A": "La Touche foi o comandante francês de 1612.",
+      "B": "Beckman liderou a Revolta de 1684 (período colonial).",
+      "C": "Duque de Caxias foi o comandante das tropas imperiais que reprimiram os balaios.",
+      "D": "Raimundo Gomes foi o vaqueiro que deu início à revolta na Vila da Manga."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Balaiada: contexto, causas, personagens, desenvolvimento e consequências"
+  },
+  "CG-GHM-06-Q005": {
+    "questao_id": "CG-GHM-06-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Qual importante centro urbano do leste maranhense foi tomado pelas forças rebeldes durante a Balaiada (1839) e posteriormente retomado pelo comando imperial de Luís Alves de Lima e Silva?",
+    "alternativas": {
+      "A": "Balsas.",
+      "B": "Caxias.",
+      "C": "Açailândia.",
+      "D": "Barreirinhas.",
+      "E": "Pinheiro."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Caxias — então segundo maior polo econômico e urbano da província — foi tomada pelos balaios em julho de 1839 e deu o título nobiliárquico a Luís Alves de Lima e Silva (Barão/Duque de Caxias).",
+    "analise_distratores": {
+      "A": "Balsas só se desenvolveu como polo décadas depois.",
+      "C": "Açailândia é município emancipado no século XX (1981).",
+      "D": "Não foi o palco central da tomada rebelde de 1839.",
+      "E": "Fica na Baixada Ocidental, fora do eixo principal da tomada de 1839."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Balaiada: contexto, causas, personagens, desenvolvimento e consequências"
+  },
+  "CG-GHM-06-FC001": {
+    "card_id": "CG-GHM-06-FC001",
+    "frente": "Em que data o Maranhão aderiu à Independência do Brasil e quem comandou o bloqueio naval em São Luís?",
+    "verso": "28 de julho de 1823, após cerco em Caxias e pressão da esquadra comandada por Lord Thomas Cochrane.",
+    "tipo": "legislacao_dado",
+    "tags": [
+      "independencia",
+      "maranhao"
+    ]
+  },
+  "CG-GHM-06-FC006": {
+    "card_id": "CG-GHM-06-FC006",
+    "frente": "Por que São Luís recebeu o apelido de 'Atenas Brasileira' no século XIX?",
+    "verso": "Pela intensa produção literária e intelectual (Gonçalves Dias, Sousândrade, Aluísio Azevedo, Maria Firmina dos Reis, Coelho Neto).",
+    "tipo": "conceito",
+    "tags": [
+      "cultura",
+      "atenas-brasileira"
+    ]
+  },
+  "CG-GHM-07-Q001": {
+    "questao_id": "CG-GHM-07-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Na história política do Maranhão entre 1945 e 1965, o domínio eleitoral exercido por uma máquina partidária estadual articulada ao PSD e ao coronelismo rural ficou conhecido como 'Vitorinismo', em referência a Vitorino Freire. Esse ciclo foi encerrado nas eleições estaduais de 1965 com a vitória de",
+    "alternativas": {
+      "A": "Getúlio Vargas, nomeado interventor federal em 1965.",
+      "B": "Manuel Beckman, líder da oposição liberal.",
+      "C": "Benedito Leite, fundador da primeira república maranhense.",
+      "D": "José Sarney, com a plataforma do 'Maranhão Novo'.",
+      "E": "Raimundo Gomes, representante dos sertanejos."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "Em 1965, José Sarney derrotou o candidato vitorinista (Renato Archer) com o discurso modernizador do 'Maranhão Novo', encerrando a hegemonia de Vitorino Freire.",
+    "analise_distratores": {
+      "A": "Getúlio Vargas faleceu em 1954.",
+      "B": "Beckman viveu no século XVII (1684).",
+      "C": "Benedito Leite atuou na Primeira República (faleceu em 1909).",
+      "E": "Raimundo Gomes liderou a Balaiada em 1838."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Transformações econômicas, políticas e sociais no século XX"
+  },
+  "CG-GHM-07-Q002": {
+    "questao_id": "CG-GHM-07-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Na década de 1980, a economia e o território maranhenses foram profundamente reestruturados pela implantação de grandes projetos mínero-metalúrgicos e logísticos. Entre eles, destacam-se a Estrada de Ferro Carajás (EFC), o Terminal Marítimo de Ponta da Madeira e o Consórcio Alumar, que tiveram como consequência socioespacial",
+    "alternativas": {
+      "A": "a desativação completa de todos os portos de São Luís em favor do transporte fluvial exclusivo.",
+      "B": "a integração do estado ao circuito exportador de commodities minerais (minério de ferro do Pará e alumina/alumínio em São Luís), acompanhada de pressões fundiárias e ambientais ao longo do corredor ferroviário.",
+      "C": "a eliminação imediata da siderurgia de ferro-gusa no eixo de Açailândia.",
+      "D": "a transferência das jazidas de minério de ferro do Pará para a Ilha de São Luís por via marítima antes da construção da ferrovia.",
+      "E": "a substituição total da população urbana pela atividade extrativista de subsistência."
+    },
+    "gabarito": "B",
+    "justificativa_gabarito": "Os grandes projetos dos anos 1980 modernizaram a logística exportadora (EFC + Ponta da Madeira + Alumar), mas com perfil de enclave e fortes impactos socioambientais (desmatamento para carvão vegetal de guseiras, conflitos de terra).",
+    "analise_distratores": {
+      "A": "Pelo contrário: consolidou o complexo portuário de São Luís.",
+      "C": "A EFC estimulou justamente a instalação das guseiras em Açailândia.",
+      "D": "O minério sai de Carajás (PA) pela EFC até São Luís.",
+      "E": "Acelerou a urbanização e os fluxos migratórios."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Industrialização, urbanização, grandes projetos, mineração e infraestrutura"
+  },
+  "CG-GHM-07-Q003": {
+    "questao_id": "CG-GHM-07-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A abertura da Rodovia Belém–Brasília (BR-010), no final da década de 1950, provocou intensa reconfiguração territorial no oeste do Maranhão. O município maranhense que se consolidou como grande polo comercial, de serviços e receptor de fluxos migratórios impulsionado diretamente por esse eixo rodoviário foi",
+    "alternativas": {
+      "A": "Barreirinhas.",
+      "B": "Alcântara.",
+      "C": "Tutóia.",
+      "D": "Imperatriz.",
+      "E": "Rosário."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "Imperatriz, situada às margens do Rio Tocantins e cortada pela BR-010 (Belém–Brasília), experimentou explosão demográfica e econômica a partir do final dos anos 1950, tornando-se a 2ª maior cidade do Maranhão.",
+    "analise_distratores": {
+      "A": "Fica no litoral oriental (Lençóis Maranhenses).",
+      "B": "Fica no litoral próximo a São Luís, fora da BR-010.",
+      "C": "Fica no litoral oriental (Delta do Parnaíba).",
+      "E": "Fica próxima ao Golfão Maranhense."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Industrialização, urbanização, grandes projetos, mineração e infraestrutura"
+  },
+  "CG-GHM-07-Q004": {
+    "questao_id": "CG-GHM-07-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Instalado na década de 1980 em posição geográfica estratégica próxima à Linha do Equador, o Centro de Lançamento de Alcântara (CLA) relaciona-se historicamente a uma questão territorial sensível no Maranhão contemporâneo, referente",
+    "alternativas": {
+      "A": "ao represamento do Rio Parnaíba para construção de usina nuclear.",
+      "B": "à extração de carvão mineral no subsolo da Ilha do Maranhão.",
+      "C": "aos conflitos fundiários, reassentamentos e lutas pelo reconhecimento territorial das comunidades quilombolas locais.",
+      "D": "à substituição da língua portuguesa pelo francês no município.",
+      "E": "ao isolamento total de Alcântara em relação ao Golfão Maranhense."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "A implantação e os projetos de expansão do CLA envolveram desapropriações, reassentamentos e conflitos pelo reconhecimento dos direitos territoriais de comunidades quilombolas de Alcântara.",
+    "analise_distratores": {
+      "A": "Não há usina nuclear no Rio Parnaíba.",
+      "B": "Inexistente.",
+      "D": "Absurdo histórico.",
+      "E": "Alcântara integra o Golfão Maranhense e a RGI de São Luís."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Maranhão contemporâneo e processo de redemocratização"
+  },
+  "CG-GHM-07-FC003": {
+    "card_id": "CG-GHM-07-FC003",
+    "frente": "Quais foram os 3 grandes projetos implantados no Maranhão nos anos 1980?",
+    "verso": "Programa Grande Carajás / EFC + Ponta da Madeira (minério), Consórcio Alumar (alumina/alumínio em São Luís) e Centro de Lançamento de Alcântara (CLA).",
+    "tipo": "conceito",
+    "tags": [
+      "grandes-projetos",
+      "carajas"
+    ]
+  },
+  "CG-GHM-08-Q002": {
+    "questao_id": "CG-GHM-08-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Registrado pelo IPHAN em 2007 no Livro das Formas de Expressão, uma manifestação cultural afro-brasileira típica do Maranhão reúne dança circular feminina (coreiras), canto de toadas e três tambores afinados ao fogo, tendo como gesto característico a 'punga' (umbigada) e sendo praticada especialmente em louvor a São Benedito. Trata-se do",
+    "alternativas": {
+      "A": "Cacuriá de Alcântara apenas.",
+      "B": "Bumba Meu Boi de Orquestra.",
+      "C": "Tambor de Crioula.",
+      "D": "Reggae de Radiola.",
+      "E": "Carimbó paraense."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "O Tambor de Crioula do Maranhão (IPHAN 2007) é marcado pela roda feminina, percussão de três tambores (grande/rufador, meião e crivador), punga/umbigada e devoção a São Benedito.",
+    "analise_distratores": {
+      "A": "Cacuriá é dança associada às caixeiras do Divino, distinta do Tambor de Crioula.",
+      "B": "O Bumba Meu Boi envolve auto dramático com vaqueiros/cazumbás/boi, não punga em roda de São Benedito.",
+      "D": "Gênero musical caribenho apropriado em São Luís via radiolas.",
+      "E": "Expressão cultural típica do Pará."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Bumba meu boi, Tambor de Crioula, Tambor de Mina, reggae e manifestações populares"
+  },
+  "CG-GHM-08-Q004": {
+    "questao_id": "CG-GHM-08-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Assinale a alternativa que associa corretamente três reconhecimentos da UNESCO no Maranhão aos respectivos anos, sem pressupor que constituam lista exaustiva.",
+    "alternativas": {
+      "A": "Centro Histórico de Alcântara (1990), Delta do Parnaíba (2005) e Cidade de Imperatriz (2020).",
+      "B": "Porto do Itaqui (1985), Chapada das Mesas (2010) e Estrada de Ferro Carajás (1999).",
+      "C": "Centro Histórico de São Luís (1997), Complexo Cultural do Bumba Meu Boi (2019) e Parque Nacional dos Lençóis Maranhenses (2024).",
+      "D": "Teatro Arthur Azevedo (1997), Ponte José Sarney (2000) e Reserva Biológica do Gurupi (2015).",
+      "E": "Igreja da Sé (1980), Museu do Reggae (2018) e Lagoa da Jansen (2021)."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Os três reconhecimentos mundiais da UNESCO no Maranhão são: Centro Histórico de São Luís (Cultural Mundial, 1997), Bumba Meu Boi (Cultural Imaterial, 2019) e Lençóis Maranhenses (Natural Mundial, 2024).",
+    "analise_distratores": {
+      "A": "Nenhum dos três possui título UNESCO de Patrimônio da Humanidade.",
+      "B": "Infraestruturas portuárias/ferroviárias e Chapada das Mesas não têm título UNESCO.",
+      "D": "Não são Patrimônio Mundial da UNESCO.",
+      "E": "Não são Patrimônio Mundial da UNESCO."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Patrimônio material e imaterial"
+  },
+  "CG-GHM-08-FC002": {
+    "card_id": "CG-GHM-08-FC002",
+    "frente": "Qual a diferença entre Tambor de Crioula e Tambor de Mina?",
+    "verso": "Tambor de Crioula: dança circular feminina com punga/umbigada em louvor a São Benedito (IPHAN 2007). Tambor de Mina: religião afro-maranhense (Casa das Minas / Nagô).",
+    "tipo": "pegadinha_fcc",
+    "tags": [
+      "cultura-ma",
+      "afro"
+    ]
+  },
+  "CG-GHM-08-FC003": {
+    "card_id": "CG-GHM-08-FC003",
+    "frente": "Quem foi Maria Firmina dos Reis e qual sua obra mais famosa?",
+    "verso": "Escritora e professora negra, pioneira da literatura antiescravista; autora de Úrsula (1859).",
+    "tipo": "conceito",
+    "tags": [
+      "literatura",
+      "maria-firmina"
+    ]
+  },
+  "CG-GHM-02-FC002": {
+    "card_id": "CG-GHM-02-FC002",
+    "frente": "Quais duas bacias maranhenses têm destaque para drenagem e abastecimento?",
+    "verso": "Mearim (com Pindaré e Grajaú) e Itapecuru (captação do Sistema Italuís).",
+    "tipo": "conceito",
+    "tags": [
+      "hidrografia",
+      "itapecuru",
+      "mearim"
+    ]
+  },
+  "CG-GHM-02-EXP-FC002": {
+    "card_id": "CG-GHM-02-EXP-FC002",
+    "frente": "Qual bacia sedimentar se destaca no centro-sul?",
+    "verso": "Bacia do Parnaíba.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-02"
+    ]
+  },
+  "CG-GHM-02-EXP-FC003": {
+    "card_id": "CG-GHM-02-EXP-FC003",
+    "frente": "Como se formam as escarpas e topos das chapadas?",
+    "verso": "Dissecação e erosão diferencial de rochas ao longo do tempo.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-02"
+    ]
+  },
+  "CG-GHM-02-EXP-FC004": {
+    "card_id": "CG-GHM-02-EXP-FC004",
+    "frente": "Que solos se associam a saturação hídrica?",
+    "verso": "Gleissolos.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-02"
+    ]
+  },
+  "CG-GHM-02-EXP-FC005": {
+    "card_id": "CG-GHM-02-EXP-FC005",
+    "frente": "Que classe de solo pode apresentar textura muito arenosa?",
+    "verso": "Neossolos Quartzarênicos.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-02"
+    ]
+  },
+  "CG-GHM-03-FC004": {
+    "card_id": "CG-GHM-03-FC004",
+    "frente": "O que é o MATOPIBA e qual município lidera esse polo no Maranhão?",
+    "verso": "Recorte de municípios de MA, TO, PI e BA; Balsas é polo agrícola do sul maranhense.",
+    "tipo": "conceito",
+    "tags": [
+      "matopiba",
+      "economia"
+    ]
+  },
+  "CG-GHM-03-EXP-FC010": {
+    "card_id": "CG-GHM-03-EXP-FC010",
+    "frente": "Onde se destaca a produção de gás natural terrestre?",
+    "verso": "Bacia do Parnaíba, em Santo Antônio dos Lopes e entorno.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-03"
+    ]
+  },
+  "CG-GHM-04-FC005": {
+    "card_id": "CG-GHM-04-FC005",
+    "frente": "Qual a principal UC federal de proteção integral na Amazônia maranhense?",
+    "verso": "Reserva Biológica (Rebio) do Gurupi, localizada no oeste/noroeste sob pressão do Arco do Desmatamento.",
+    "tipo": "conceito",
+    "tags": [
+      "amazonia",
+      "uc"
+    ]
+  },
+  "CG-GHM-04-EXP-FC004": {
+    "card_id": "CG-GHM-04-EXP-FC004",
+    "frente": "Qual o grupo de proteção da APA da Baixada?",
+    "verso": "Uso sustentável.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-04"
+    ]
+  },
+  "CG-GHM-04-EXP-FC008": {
+    "card_id": "CG-GHM-04-EXP-FC008",
+    "frente": "Qual o total quilombola na segunda apuração do Censo 2022?",
+    "verso": "269.168 pessoas.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-04"
+    ]
+  },
+  "CG-GHM-04-Q002": {
+    "questao_id": "CG-GHM-04-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A Convenção de Ramsar reconhece áreas úmidas de importância internacional. Entre os sítios maranhenses documentados pelo MMA, assinale o conjunto correto.",
+    "alternativas": {
+      "A": "Porto do Itaqui, APA do Maracanã e Parque Estadual do Bacanga.",
+      "B": "Parque Nacional da Chapada das Mesas, Reserva Biológica do Gurupi e Parque Estadual do Mirador.",
+      "C": "Parque Nacional dos Lençóis Maranhenses, Terra Indígena Araribóia e Serra do Penitente.",
+      "D": "APA da Baixada Maranhense, APA das Reentrâncias Maranhenses e Parque Estadual Marinho do Parcel de Manuel Luís.",
+      "E": "APA da Baixada Maranhense, Chapada das Mesas e Delta do Parnaíba."
+    },
+    "gabarito": "D",
+    "justificativa_gabarito": "Os três Sítios Ramsar situados no Maranhão são: APA das Reentrâncias Maranhenses (1993), APA da Baixada Maranhense (2000) e Parque Estadual Marinho do Parcel de Manuel Luís (2000).",
+    "analise_distratores": {
+      "A": "Porto do Itaqui é complexo portuário, não área protegida Ramsar.",
+      "B": "São importantes UCs terrestres do Cerrado e da Amazônia, mas não são Sítios Ramsar.",
+      "C": "Lençóis é Patrimônio Mundial Natural da UNESCO (2024), não Sítio Ramsar.",
+      "E": "Chapada das Mesas não é área úmida Ramsar."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Questões ambientais, conservação da biodiversidade e desenvolvimento sustentável"
+  },
+  "CG-GHM-02-Q005": {
+    "questao_id": "CG-GHM-02-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Sobre o relevo e os solos do centro-sul maranhense — área onde se destaca a Chapada das Mesas e a expansão agrícola associada ao MATOPIBA — é correto afirmar que predominam",
+    "alternativas": {
+      "A": "planícies fluviomarinhas permanentemente alagadas pelas marés do Oceano Atlântico.",
+      "B": "cadeias montanhosas cristalinas de origem tectônica recente, com altitudes superiores a 2.500 metros.",
+      "C": "planaltos e chapadas associados à Bacia Sedimentar do Parnaíba, com solos como Latossolos que podem exigir correção de acidez e manejo.",
+      "D": "solos vulcânicos de alta fertilidade natural que dispensam calagem ou manejo.",
+      "E": "depressões tectônicas áridas cobertas exclusivamente por vegetação de mangue."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Rochas sedimentares e dissecação explicam formas de chapadas; aptidão agrícola depende do diagnóstico do solo, não só da classe.",
+    "analise_distratores": {
+      "A": "Descreve a Planície Costeira / Baixada no norte, não o centro-sul.",
+      "B": "Não há montanhas recentes nem altitudes acima de 2.500 m no Maranhão.",
+      "D": "Latossolos do Cerrado são intemperizados e ácidos, não vulcânicos férteis.",
+      "E": "Mangues são ecossistemas costeiros salobros, inexistentes no interior sul-maranhense."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Relevo, clima, solos e vegetação"
+  },
+  "CG-GHM-03-Q002": {
+    "questao_id": "CG-GHM-03-Q002",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Considerando o Censo 2022 e a REGIC 2018, assinale a alternativa correta sobre a população e rede urbana do Maranhão.",
+    "alternativas": {
+      "A": "Imperatriz é o segundo município mais populoso do estado e figura como Capital Regional C na REGIC 2018.",
+      "B": "Balsas possui população superior à de São Luís em razão da expansão da soja no MATOPIBA.",
+      "C": "Timon está geograficamente isolado do Estado do Piauí, não mantendo relações cotidianas com Teresina.",
+      "D": "A Região Metropolitana da Grande São Luís é composta apenas pelo município de São Luís.",
+      "E": "Nenhum município maranhense fora da Ilha do Maranhão ultrapassa 50 mil habitantes."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Imperatriz tem 273.110 habitantes no Censo 2022 e centralidade regional na REGIC 2018; população e hierarquia funcional são indicadores diferentes.",
+    "analise_distratores": {
+      "B": "Balsas tem ~101,7 mil habitantes, contra mais de 1 milhão em São Luís.",
+      "C": "Timon é conurbado a Teresina (PI), formando a RIDE Grande Teresina.",
+      "D": "A Grande Ilha inclui São Luís, São José de Ribamar, Paço do Lumiar e Raposa (além dos demais municípios da RMGSL).",
+      "E": "Vários municípios do continente ultrapassam 100 mil habitantes (Imperatriz, Timon, Caxias, Codó, Açailândia, Bacabal e Balsas)."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Dinâmica demográfica, migrações, urbanização e rede urbana"
+  },
+  "CG-GHM-03-Q004": {
+    "questao_id": "CG-GHM-03-Q004",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "No que diz respeito à atuação da fronteira agrícola do MATOPIBA no território maranhense, é correto afirmar que essa expansão ocorre predominantemente",
+    "alternativas": {
+      "A": "nos manguezais das Reentrâncias Maranhenses, voltada ao cultivo irrigado de uvas.",
+      "B": "exclusivamente na Ilha do Maranhão, substituindo toda a área urbana de São Luís.",
+      "C": "nos chapadões do Cerrado do sul e sudeste maranhense, com agricultura empresarial mecanizada de grãos (sobretudo soja) voltada à exportação.",
+      "D": "por meio do extrativismo artesanal de babaçu sem uso de mecanização ou insumos modernos.",
+      "E": "no Delta do Parnaíba, utilizando solos hidromórficos salinos para plantio de trigo."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "O MATOPIBA (Maranhão, Tocantins, Piauí e Bahia) caracteriza-se pela expansão da agricultura altamente tecnificada e mecanizada (soja, milho, algodão) sobre os chapadões do Cerrado.",
+    "analise_distratores": {
+      "A": "Manguezais não são área do MATOPIBA nem de viticultura.",
+      "B": "Absurdo geográfico.",
+      "D": "Extrativismo de babaçu é atividade tradicional da Mata dos Cocais, distinta do modelo empresarial do MATOPIBA.",
+      "E": "Solos salinos do Delta não são área de triticultura do MATOPIBA."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Agricultura, pecuária, extrativismo, indústria, mineração, comércio, serviços e turismo"
+  },
+  "CG-GHM-04-EXP-FC005": {
+    "card_id": "CG-GHM-04-EXP-FC005",
+    "frente": "O que diferencia Ramsar de UNESCO?",
+    "verso": "Ramsar reconhece áreas úmidas; UNESCO inscreve bens de patrimônio mundial.",
+    "tipo": "conceito",
+    "tags": [
+      "maranhao",
+      "cg-ghm-04"
+    ]
+  },
+  "CG-GHM-03-Q001": {
+    "questao_id": "CG-GHM-03-Q001",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Segundo a descrição da infraestrutura do Porto do Itaqui pela EMAP, sua integração ferroviária é estabelecida",
+    "alternativas": {
+      "A": "diretamente pela Estrada de Ferro Carajás e pela FTL, e indiretamente pela Ferrovia Norte-Sul via Açailândia.",
+      "B": "a Estrada de Ferro Vitória a Minas (EFVM) e a Ferrovia do Aço.",
+      "C": "a Ferrovia Oeste-Leste (FIOL) e o Ramal Ferroviário de Santos.",
+      "D": "exclusivamente rodovias vicinais não pavimentadas, sem acesso ferroviário direto.",
+      "E": "a Hidrovia Tietê-Paraná, diretamente ligada à Baía de São Marcos."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "A EMAP descreve duas ligações diretas (EFC e FTL) e uma indireta (FNS via EFC em Açailândia).",
+    "analise_distratores": {
+      "B": "EFVM e Ferrovia do Aço pertencem à Região Sudeste (MG/ES/RJ).",
+      "C": "FIOL está na Bahia e Santos em São Paulo.",
+      "D": "Contraria exatamente o diferencial multimodal do Itaqui.",
+      "E": "Tietê-Paraná localiza-se no Centro-Sul do Brasil."
+    },
+    "dificuldade": "basica",
+    "subtopico": "Infraestrutura logística: portos e ferrovias"
+  },
+  "CG-GHM-03-Q003": {
+    "questao_id": "CG-GHM-03-Q003",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "A espacialização das atividades industriais e energéticas no Maranhão apresenta polos regionais bem definidos. Assinale a associação CORRETA entre município/região e atividade produtiva de destaque.",
+    "alternativas": {
+      "A": "Balsas — polo siderúrgico de ferro-gusa e terminal portuário oceânico.",
+      "B": "São Luís — principal polo de produção mecanizada de soja do Cerrado sul-maranhense.",
+      "C": "Imperatriz — grande polo industrial de celulose articulado ao corredor ferroviário rumo ao Porto do Itaqui.",
+      "D": "Açailândia — polo turístico litorâneo das Reentrâncias Maranhenses.",
+      "E": "Barreirinhas — principal entroncamento entre a Ferrovia Norte-Sul e a Estrada de Ferro Carajás."
+    },
+    "gabarito": "C",
+    "justificativa_gabarito": "Imperatriz abriga um dos maiores polos de celulose do Brasil (Suzano), escoando sua produção por ferrovia até o Porto do Itaqui.",
+    "analise_distratores": {
+      "A": "Balsas é polo do agronegócio (soja) no extremo sul, sem porto oceânico nem polo siderúrgico.",
+      "B": "A soja mecanizada concentra-se no sul (Balsas), não na Ilha de São Luís.",
+      "D": "Açailândia fica no interior oeste (polo siderúrgico e entroncamento ferroviário), não no litoral.",
+      "E": "O entroncamento FNS × EFC fica em Açailândia, não em Barreirinhas (litoral oriental / Lençóis)."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Agricultura, pecuária, extrativismo, indústria, mineração, comércio, serviços e turismo"
+  },
+  "CG-GHM-03-Q005": {
+    "questao_id": "CG-GHM-03-Q005",
+    "origem": "inedita_padrao_fcc",
+    "referencia_prova": "Inédita — padrão FCC / Edital SEDUC-MA 01/2026",
+    "enunciado": "Ao diferenciar as infraestruturas portuárias localizadas na Baía de São Marcos (São Luís), assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O Porto do Itaqui é um porto público administrado pela Empresa Maranhense de Administração Portuária (EMAP), enquanto o Terminal Marítimo de Ponta da Madeira é um terminal privado operado pela Vale para exportação de minério de ferro.",
+      "B": "Tanto o Porto do Itaqui quanto Ponta da Madeira são administrados exclusivamente pela Marinha do Brasil para fins militares.",
+      "C": "O Porto do Itaqui opera apenas transporte fluvial de passageiros entre São Luís e Alcântara.",
+      "D": "O Terminal de Ponta da Madeira localiza-se em Imperatriz, às margens do Rio Tocantins.",
+      "E": "O Porto do Itaqui não movimenta granéis sólidos como a soja devido à baixa profundidade de seus berços."
+    },
+    "gabarito": "A",
+    "justificativa_gabarito": "Itaqui é o porto público organizado gerido pela EMAP (grãos, combustíveis, celulose, fertilizantes); Ponta da Madeira é o terminal de uso privado da Vale para o minério de Carajás.",
+    "analise_distratores": {
+      "B": "Ambos são complexos comerciais/exportadores de grande porte.",
+      "C": "O transporte de ferry/passageiros não resume a função de porto exportador do Itaqui.",
+      "D": "Ponta da Madeira fica em São Luís, na Baía de São Marcos.",
+      "E": "O Itaqui possui berços profundos (12 a 26 m) e bate recordes justamente na movimentação de soja/granéis sólidos."
+    },
+    "dificuldade": "intermediaria",
+    "subtopico": "Infraestrutura logística: portos e ferrovias"
+  }
+}

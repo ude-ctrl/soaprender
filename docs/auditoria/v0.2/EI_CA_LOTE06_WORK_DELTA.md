@@ -1,0 +1,42 @@
+# EI — Lote 06: reuso dirigido do Work
+02/12/2026. Main e4a35f77e3bb515a2077c04400d547c268f52419 (PR20 publicado). PR21 base, 0c72504: CI principal 46987593458 e compatibilidade 46987593448 aprovados. L06-01–07 e Cartografia C01/C02 já implementados: não reaplicados.
+Fonte integral: CORRECOES_COMPLETAS.md, atualização03, blocos AUD-CA-009 (linhas 877–1248), AUD-CA-011/012/013/014/015, C07 e AUD-CA-016 (1453–1981). Comparação de original e correção por campo, com precondição de igualdade do original; nenhum conflito. Apenas CG-GHM-02/03/04. P1 Ramsar/Baixada; P2 cartões, PIB, RIDE, MATOPIBA, C07; P3 paralelismo, rankings e dados operacionais. 36 campos em 18 itens: 7 questões, 11 cartões; dois trechos de teoria. Campos alterados:
+- CG-GHM-02-FC002 / frente
+- CG-GHM-02-FC002 / verso
+- CG-GHM-02-EXP-FC002 / frente
+- CG-GHM-02-EXP-FC002 / verso
+- CG-GHM-02-EXP-FC003 / frente
+- CG-GHM-02-EXP-FC003 / verso
+- CG-GHM-02-EXP-FC004 / frente
+- CG-GHM-02-EXP-FC004 / verso
+- CG-GHM-02-EXP-FC005 / frente
+- CG-GHM-02-EXP-FC005 / verso
+- CG-GHM-03-FC004 / frente
+- CG-GHM-03-FC004 / verso
+- CG-GHM-03-EXP-FC010 / frente
+- CG-GHM-03-EXP-FC010 / verso
+- CG-GHM-04-FC005 / frente
+- CG-GHM-04-FC005 / verso
+- CG-GHM-04-EXP-FC004 / frente
+- CG-GHM-04-EXP-FC004 / verso
+- CG-GHM-04-EXP-FC008 / frente
+- CG-GHM-04-EXP-FC008 / verso
+- CG-GHM-04-Q002 / justificativa_gabarito
+- CG-GHM-04-Q002 / analise_distratores.C
+- CG-GHM-02-Q005 / analise_distratores.A
+- CG-GHM-02-Q005 / analise_distratores.D
+- CG-GHM-03-Q002 / analise_distratores.C
+- CG-GHM-03-Q004 / justificativa_gabarito
+- CG-GHM-03-Q004 / analise_distratores.A
+- CG-GHM-03-Q004 / analise_distratores.B
+- CG-GHM-04-EXP-FC005 / frente
+- CG-GHM-04-EXP-FC005 / verso
+- CG-GHM-03-Q001 / alternativas.B
+- CG-GHM-03-Q001 / alternativas.C
+- CG-GHM-03-Q001 / alternativas.D
+- CG-GHM-03-Q001 / alternativas.E
+- CG-GHM-03-Q003 / justificativa_gabarito
+- CG-GHM-03-Q005 / analise_distratores.E
+- CG-GHM-03: teoria PIB pela ótica da produção.
+- CG-GHM-04: sítio regional Ramsar 2337, não lista exaustiva. Redação "incluindo Amapá, Pará e Maranhão" evita restringir a abrangência a três estados, dado registro de outras áreas costeiras em fontes institucionais. Fonte RSIS https://rsis.ramsar.org/ris/2337 (abertura direta indisponível; ficha indexada confirmou sítio e Maranhão); não alegar consulta integral à ficha. Fontes dirigidas IBGE, Embrapa e decreto RIDE incorporadas. Sem reauditoria de obras.
+Preservados 49 snapshots anteriores e acrescentados 18, total 67; versão editorial mantida porque PR21 ainda não publicado. IDs, chaves, origem e tags iguais à main. Total 45/628/1027. Biomas PR19 mantidos. L06-07 fixação/proveniência editorial, sem mudar métrica. Atualidades L06-06 já incluídas na entrega anterior. Nenhuma candidata inserida. Testes proporcionais acrescentados; CI do novo commit a conferir. Sem homologação psicométrica, WCAG integral, cotejo bibliográfico integral ou merge sem autorização.
