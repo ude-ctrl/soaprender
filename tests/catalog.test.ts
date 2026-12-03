@@ -30,7 +30,7 @@ test.each([
   ['CG-POR-06-Q005', 'E', 'ver ou presenciar'],
   ['CG-POR-07-Q005', 'E', 'objetiva direta'],
   ['CG-POR-08-Q004', 'C', 'preposição vem antes'],
-  ['RED-FCC-02-Q003', 'B', 'uma causa'],
+  ['RED-FCC-02-Q003', 'B', 'um mecanismo'],
   ['RED-FCC-04-Q001', 'E', 'fica no singular'],
 ])('mantém o gabarito e a explicação revisada de %s', (id, letter, keyConcept) => {
   const item = catalog.items.get(id);
