@@ -16,8 +16,8 @@ const legacy = { version: 1, appearance: 'dark', intensity: 'focus', streakFreez
 test('resultado histórico exibe a versão anterior e não reclassifica nem duplica tentativa', async ({ page }) => {
   await page.addInitScript(progress => {
     const key = 'question:CG-GHM-04';
-    if (!localStorage.getItem('soaprender.progress.v1')) localStorage.setItem('soaprender.progress.v1', JSON.stringify(progress));
-    if (!sessionStorage.getItem('soaprender.practice.v1')) sessionStorage.setItem('soaprender.practice.v1', JSON.stringify({
+    if (!localStorage.getItem('de-v1.4:soaprender.progress.v1')) localStorage.setItem('de-v1.4:soaprender.progress.v1', JSON.stringify(progress));
+    if (!sessionStorage.getItem('de-v1.4:soaprender.practice.v1')) sessionStorage.setItem('de-v1.4:soaprender.practice.v1', JSON.stringify({
       active: key, saved: { [key]: { id: 'historical', itemIds: ['CG-GHM-04-Q001'], index: 0, recovery: false,
         returnTo: 'home', unitId: 'CG-GHM-04', discipline: 'CG-GHM', scrollY: 0,
         draft: { answer: 'D', excluded: [], confidence: 'think' } } }
@@ -35,7 +35,7 @@ test('resultado histórico exibe a versão anterior e não reclassifica nem dupl
 
 test('backup inválido e cancelamento não alteram dados existentes', async ({ page }) => {
   await page.addInitScript(progress => {
-    if (!localStorage.getItem('soaprender.progress.v1')) localStorage.setItem('soaprender.progress.v1', JSON.stringify(progress));
+    if (!localStorage.getItem('de-v1.4:soaprender.progress.v1')) localStorage.setItem('de-v1.4:soaprender.progress.v1', JSON.stringify(progress));
   }, legacy);
   await page.goto('/');
   expect(await exportProgress(page)).toEqual(legacy);

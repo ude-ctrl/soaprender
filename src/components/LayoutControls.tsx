@@ -1,17 +1,32 @@
+import { PersonalizationDialog } from './PersonalizationDialog';
+import { experimentKey } from '../store/experiment';
 import { Maximize, Minimize, type LucideIcon } from 'lucide-react';
-import { useEffect, useLayoutEffect, useRef, useState, type ButtonHTMLAttributes, type Ref } from 'react';
+import { useEffect, useLayoutEffect, useRef, useSyncExternalStore, type ButtonHTMLAttributes, type Ref } from 'react';
+
+const fallbackValues = new Map<string, string>();
+const layoutEvent = 'soaprender-layout-change';
+
+function subscribe(listener: () => void) {
+  window.addEventListener('storage', listener);
+  window.addEventListener(layoutEvent, listener);
+  return () => {
+    window.removeEventListener('storage', listener);
+    window.removeEventListener(layoutEvent, listener);
+  };
+}
 
 export function usePreference<T extends string | boolean>(key: string, fallback: T, values: readonly T[]) {
-  const [value, setValue] = useState(() => {
-    try {
-      const saved = localStorage.getItem(`soaprender.layout.${key}`);
-      return values.find(candidate => String(candidate) === saved) ?? fallback;
-    } catch { return fallback; }
+  const storageKey = experimentKey(`soaprender.layout.${key}`);
+  const value = useSyncExternalStore(subscribe, () => {
+    let saved = fallbackValues.get(storageKey);
+    try { saved = localStorage.getItem(storageKey) ?? saved; } catch { /* Memory-only layout. */ }
+    return values.find(candidate => String(candidate) === saved) ?? fallback;
   });
-  useEffect(() => {
-    try { localStorage.setItem(`soaprender.layout.${key}`, String(value)); }
-    catch { /* The current layout remains usable without local storage. */ }
-  }, [key, value]);
+  function setValue(next: T) {
+    fallbackValues.set(storageKey, String(next));
+    try { localStorage.setItem(storageKey, String(next)); } catch { /* Memory-only layout. */ }
+    window.dispatchEvent(new Event(layoutEvent));
+  }
   return [value, setValue] as const;
 }
 
@@ -54,6 +69,6 @@ export function useImmersion(active: boolean, onChange: (active: boolean) => voi
     return () => window.removeEventListener('keydown', handleEscape);
   }, [active, onChange]);
 
-  return { area, button: <IconButton label={active ? 'Sair da leitura imersiva' : 'Leitura imersiva'}
-    icon={active ? Minimize : Maximize} buttonRef={control} aria-pressed={active} onClick={() => toggle(!active)} /> };
+  return { area, button: <>{active && <PersonalizationDialog />}<IconButton label={active ? 'Sair do Foco Total' : 'Foco Total'}
+    icon={active ? Minimize : Maximize} buttonRef={control} aria-pressed={active} onClick={() => toggle(!active)} /></> };
 }

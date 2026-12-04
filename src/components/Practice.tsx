@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
-import { ArrowRight, BookOpen, CalendarClock, ChartNoAxesCombined, Check, CheckCircle2, CircleAlert, Clock3, Eye, Layers3, Target, Trophy, Undo2, X, Zap } from 'lucide-react';
+import { ArrowRight, BookOpen, CalendarClock, ChartNoAxesCombined, Check, CheckCircle2, CircleAlert, Clock3, Eye, Layers3, Undo2, X, Zap } from 'lucide-react';
 import { catalog, type Item } from '../content/catalog';
 import { letters, type Letter } from '../content/schema';
 import { displayLetter, historicalItem, labelForFeedback, presentationOrder, revisionFor } from '../engine/presentation';
 import { day, ratings, schedule, type Rating, type Review, type StudyAttempt } from '../engine/progress';
+import { useVisual } from '../store/visual';
+import { studySound } from './studySound';
 import { useStudy } from '../store/study';
 import { emptyDraft, type Draft, type PracticeSession } from '../store/session';
 import { Editorial, Media, Prose } from './Content';
@@ -97,8 +99,9 @@ function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, 
   const [saving, setSaving] = useState(false);
   const [seconds, setSeconds] = useState(arenaSeconds);
   const record = useStudy(state => state.record);
-  const preferences = useStudy(state => state.preferences);
-  const reduced = useReducedMotion();
+  const { settings } = useVisual();
+  const systemReduced = useReducedMotion();
+  const reduced = systemReduced || settings.motion === 'reduce';
   const heading = useRef<HTMLHeadingElement>(null);
   const feedback = useRef<HTMLButtonElement>(null);
   const revealed = useRef<HTMLDivElement>(null);
@@ -140,7 +143,9 @@ function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, 
     if (submitted.current || result) return;
     submitted.current = true;
     setSaving(true);
-    await record(attempt(rating, Date.now()));
+    if (await record(attempt(rating, Date.now())) && settings.sound === 'on' && isQuestion) {
+      studySound(rating !== 'again', Number(settings.volume));
+    }
     submitted.current = false;
     setSaving(false);
   }
@@ -161,17 +166,12 @@ function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, 
       </div>
       <div className="practice-tools">
         <div className="practice-meta">
-          {isQuestion && <div className="practice-modes" role="group" aria-label="Intensidade da prática">
-            <button aria-pressed={!arena} onClick={() => preferences(current => ({ ...current, intensity: 'focus' }))}><Target size={16} /> Foco</button>
-            <button aria-pressed={arena} onClick={() => preferences(current => ({ ...current, intensity: 'arena' }))}><Trophy size={16} /> Arena</button>
-          </div>}
           {arena && combo > 1 && <span className="xp"><Zap size={15} /> Combo ×{combo}</span>}
-          {timed && <span><Clock3 size={16} /> {seconds}s</span>}
+          {timed && <span className="training-clock"><Clock3 size={16} /> {seconds}s</span>}
           <div className="immerse-control">{immersionControl}</div>
         </div>
-        {isQuestion && <div className="question-segments" aria-hidden="true">
-          {Array.from({ length: total }, (_, i) => <span key={i} className={i + 1 === ordinal && !result ? 'current' : i < ordinal - 1 || (i + 1 === ordinal && result) ? 'answered' : ''} />)}
-        </div>}
+        {isQuestion && <progress className="session-progress" value={ordinal - (result ? 0 : 1)} max={total}
+          aria-label="Questões respondidas nesta sessão" />}
       </div>
     </header>
     <div className={`practice-layout ${hasAside ? 'practice-has-aside' : ''} ${isQuestion ? 'question-layout' : 'flashcard-layout'}`}>
@@ -181,7 +181,7 @@ function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, 
         {timed && <div className="timer" aria-hidden="true">
           <motion.div initial={false} animate={{ scaleX: seconds / arenaSeconds }} transition={{ duration: reduced ? 0 : .2 }} />
         </div>}
-        {timed && seconds === 0 && <p role="status">Tempo de treino encerrado. Você ainda pode responder.</p>}
+        {timed && seconds === 0 && <p className="training-clock" role="status">Tempo de treino encerrado. Você ainda pode responder.</p>}
         <div className="practice-context">
           {item.kind === 'question' && <p className="eyebrow">{item.data.origem === 'inedita_padrao_fcc' ? 'Questão inédita · padrão FCC' :
             `Origem: ${item.data.origem.replaceAll('_', ' ')}`} · {difficultyLabels[item.data.dificuldade] ?? item.data.dificuldade}</p>}
@@ -261,9 +261,9 @@ function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, 
         </button>
         {showFeedback && <div className="feedback-copy">
           <h2><BookOpen size={21} /> Gabarito {labelForFeedback(order, item.data.gabarito)}</h2>{presentationVersion === 1 && <p className="muted">As explicações mantêm as letras originais do banco, indicadas junto às alternativas apresentadas.</p>}<Prose>{item.data.justificativa_gabarito}</Prose>
-          <h3>Análise dos distratores</h3>
+          <details open={settings.distractors === 'open'}><summary>Análise dos distratores</summary>
           <dl>{order.filter(letter => letter !== item.data.gabarito).map(letter =>
-            <div key={letter}><dt>Alternativa {labelForFeedback(order, letter)}</dt><dd>{item.data.analise_distratores[letter]}</dd></div>)}</dl>
+            <div key={letter}><dt>Alternativa {labelForFeedback(order, letter)}</dt><dd>{item.data.analise_distratores[letter]}</dd></div>)}</dl></details>
           <small>{item.data.referencia_prova}</small>
         </div>}
       </aside>}

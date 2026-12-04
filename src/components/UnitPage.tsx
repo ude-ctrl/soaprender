@@ -9,21 +9,27 @@ import type { Unit } from '../content/schema';
 import { useStudy } from '../store/study';
 import { Editorial, Prose, Summary, Theory } from './Content';
 import { useImmersion, usePreference } from './LayoutControls';
+import { experimentKey } from '../store/experiment';
+import { useVisual } from '../store/visual';
 import { Confirm } from './Settings';
-
-const textSizes = ['compact', 'standard', 'large'] as const;
-const labels = ['Menor', 'Padrão', 'Maior'];
 
 export function UnitPage({ unit, score, settingsHost, onBack, onPractice, immersive, onImmersion, intent }: {
   unit: Unit; score: number; settingsHost: HTMLDivElement | null; onBack: () => void; onPractice: (kind: Item['kind']) => void;
   immersive: boolean; onImmersion: (active: boolean) => void;
   intent?: { unitId: string; sectionId?: string; nonce: number } | null;
 }) {
-  const [tab, setTab] = useState<'theory' | 'summary'>('theory');
+  const tabKey = experimentKey('reader-tab.' + unit.topico_id);
+  const [tab, setTab] = useState<'theory' | 'summary'>(() => {
+    try { return sessionStorage.getItem(tabKey) === 'summary' ? 'summary' : 'theory'; }
+    catch { return 'theory'; }
+  });
+  useLayoutEffect(() => {
+    try { sessionStorage.setItem(tabKey, tab); } catch { /* Optional reading checkpoint. */ }
+  }, [tabKey, tab]);
   const [recallRevealed, setRecallRevealed] = useState(false);
   const [reset, setReset] = useState(false);
-  const [right, setRight] = usePreference('reader-tools', true, [true, false]);
-  const [size, setSize] = usePreference('reader-size', 'standard', textSizes);
+  const [right, setRight] = usePreference('reader-tools', false, [true, false]);
+  const { settings: visual, change } = useVisual();
   const [compact, setCompact] = useState(() => window.matchMedia('(max-width: 1040px)').matches);
   const resetProgress = useStudy(state => state.reset);
   const { area, button } = useImmersion(immersive, onImmersion);
@@ -57,7 +63,6 @@ export function UnitPage({ unit, score, settingsHost, onBack, onPractice, immers
   }
 
   const tools = <>
-    {tab === 'theory' && !compact && !immersive && showRight && <SectionMenu sections={sections} variant="side" />}
     <div className="reader-links">
       <button onClick={() => onPractice('card')}><Layers3 size={17} /> Flashcards <ArrowUpRight size={14} /></button>
       <button onClick={() => onPractice('question')}><ListChecks size={17} /> Questões <ArrowUpRight size={14} /></button>
@@ -81,10 +86,9 @@ export function UnitPage({ unit, score, settingsHost, onBack, onPractice, immers
 
   const textSetting = <>
     <label className="type-control"><span><Type size={16} /> Tamanho do texto</span>
-      <select value={size} onChange={event => {
-        const selected = textSizes.find(value => value === event.target.value);
-        if (selected) setSize(selected);
-      }}>{textSizes.map((value, index) => <option key={value} value={value}>{labels[index]}</option>)}</select>
+      <select value={visual.size} onChange={event => change('size', event.target.value)}>
+        {Array.from({length: 9}, (_, i) => i + 16).map(n => <option key={n} value={n}>{n} px</option>)}
+      </select>
     </label>
   </>;
   const settings = <>{textSetting}
@@ -98,7 +102,7 @@ export function UnitPage({ unit, score, settingsHost, onBack, onPractice, immers
         <button aria-pressed={tab === 'theory'} onClick={() => switchTab('theory')}>Teoria</button>
         <button aria-pressed={tab === 'summary'} onClick={() => switchTab('summary')}>Síntese</button>
       </div>
-      <div className="immerse-control">{tab === 'theory' && (immersive || compact || !showRight) && <SectionMenu sections={sections} variant={immersive ? 'immersive' : 'inline'} />}{(immersive || !settingsHost || compact) && <details className="reader-adjustments" onKeyDown={event => { if (event.key === 'Escape' && event.currentTarget.open) { event.preventDefault(); event.stopPropagation(); event.currentTarget.open = false; event.currentTarget.querySelector('summary')?.focus(); } }}><summary>Ajustes de leitura</summary><div>{immersive ? textSetting : settings}</div></details>}{button}</div>
+      <div className="immerse-control">{tab === 'theory' && <SectionMenu sections={sections} variant={immersive ? 'immersive' : 'inline'} />}{(immersive || !settingsHost || compact) && <details name="reader-popover" className="reader-adjustments" onKeyDown={event => { if (event.key === 'Escape' && event.currentTarget.open) { event.preventDefault(); event.stopPropagation(); event.currentTarget.open = false; event.currentTarget.querySelector('summary')?.focus(); } }}><summary>Ajustes de leitura</summary><div>{immersive ? <>{textSetting}<div className="reader-links"><button onClick={() => onPractice('card')}>Flashcards</button><button onClick={() => onPractice('question')}>Questões</button></div></> : settings}</div></details>}{button}</div>
     </div>
     {settingsHost && !compact && !immersive && createPortal(<section className="reader-settings" aria-label="Ajustes de leitura">
       <h2>Ajustes de leitura</h2>
@@ -107,7 +111,7 @@ export function UnitPage({ unit, score, settingsHost, onBack, onPractice, immers
     <div className={`reader-layout ${showRight ? 'with-tools' : ''}`}>
       <ReaderPanel title="Ferramentas" open={showRight} className="reader-tools" onToggle={() =>
         compact ? setMobileRight(!mobileRight) : setRight(!right)}>{tools}</ReaderPanel>
-      <article className={`reader-copy type-${size}`}>
+      <article className="reader-copy">
         <header className="page-heading reader-heading">
           <p className="eyebrow">{unit.topico_id} <span>·</span> {unit.tempo_leitura_min} min de leitura</p>
           <h1 id={unitStart(unit.topico_id)} tabIndex={-1}>{unit.titulo}</h1>

@@ -1,19 +1,22 @@
 import { ArrowRight, BookX, CalendarClock } from 'lucide-react';
+import { useImmersion } from './LayoutControls';
 import { useState } from 'react';
 import { catalog, type Item } from '../content/catalog';
 import type { Review } from '../engine/progress';
 
 const dateFormat = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'short', timeStyle: 'short' });
 
-export function ReviewPage({ due, reviews, onPractice }: {
+export function ReviewPage({ due, reviews, onPractice, immersive, onImmersion }: {
+  immersive: boolean; onImmersion: (active: boolean) => void;
   due: Item[]; reviews: ReadonlyMap<string, Review>; onPractice: (items: Item[]) => void;
 }) {
+  const { area, button } = useImmersion(immersive, onImmersion);
   const [tab, setTab] = useState<'due' | 'errors'>('due');
   const errors = [...catalog.items.values()].filter(item => reviews.get(item.id)?.error);
   const items = tab === 'due' ? due : errors;
   const future = [...reviews.values()].map(review => review.due).filter(dueAt => dueAt > Date.now()).sort((a, b) => a - b)[0];
 
-  return <>
+  return <div ref={area} className="review-page"><div className="immerse-control">{button}</div>
     <header className="page-heading"><h1>Revisões</h1>
       <p className="muted">Recupere o conteúdo no intervalo programado e retome os itens que errou.</p></header>
     <div className="actions unit-actions">
@@ -35,5 +38,5 @@ export function ReviewPage({ due, reviews, onPractice }: {
       <p>{tab === 'errors' ? 'Questões e flashcards com erro ficam aqui até serem recuperados.' :
         future ? `Próxima revisão em ${dateFormat.format(future)}.` : 'Pratique questões ou flashcards para agendar a primeira revisão.'}</p>
     </section>}
-  </>;
+  </div>;
 }
