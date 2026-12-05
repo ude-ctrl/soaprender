@@ -7,9 +7,10 @@ const button = (page: Page, name: string) => page.getByRole('button', { name, ex
 const bundle = JSON.parse(readFileSync(new URL('../../seduc-ma-bundle.json', import.meta.url), 'utf8')) as { unidades: Unit[] };
 const firstUnit = bundle.unidades[0];
 const question = (page: Page, index: number) => page.getByRole('heading', { name: `Questão ${index} de ${firstUnit.questoes.length}`, exact: true });
-const feedback = (page: Page) => page.getByRole('heading', { name: 'Análise dos distratores' });
+const feedback = (page: Page) => page.getByRole('complementary', { name: 'Feedback da questão' });
 
 async function backup(page: Page): Promise<UserProgress> {
+  await page.bringToFront();
   await button(page, 'Ajustes').click();
   const pending = page.waitForEvent('download');
   await button(page, 'Exportar progresso').click();
@@ -28,8 +29,8 @@ test('duas abas preservam o histórico v1 e serializam tentativas e preferência
   test.setTimeout(60_000);
   const legacy: UserProgress = { version: 1, appearance: 'light', intensity: 'focus', streakFreezes: 0, attempts: [{ itemId: 'CE-GEO-01-Q001', at: 1000, rating: 'good', wasRecovery: false }] };
   await context.addInitScript(progress => {
-    if (!localStorage.getItem('soaprender.progress.v1')) {
-      localStorage.setItem('soaprender.progress.v1', JSON.stringify(progress));
+    if (!localStorage.getItem('de-v1.4:soaprender.progress.v1')) {
+      localStorage.setItem('de-v1.4:soaprender.progress.v1', JSON.stringify(progress));
     }
   }, legacy);
 

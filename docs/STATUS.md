@@ -77,3 +77,7 @@ A auditoria científica do acervo segue pendente. Sincronização entre disposit
 - [Relatório e pacotes de evidências](auditoria/v0.1/README.md) preservados no repositório, com checksums SHA-256.
 - Diagnóstico parcial: alcance, limitações e pendências CA/DE/EI registrados no relatório integrado. Não constitui homologação integral.
 - Esta entrega documental não implementa as correções propostas no aplicativo. Retomar pela fila consolidada, evitando repetir verificações concluídas.
+
+## Missão 007 — avaliação experimental DE v1.4
+
+O PR #25 integrou as correções CA v0.2 à base publicada `e280bb8`. A homologação científica permanece com o CA. O refinamento DE v1.4 está em avaliação na branch experimental. O relatório reúne o build navegável, os testes, as evidências visuais e o ensaio de restauração. [Abrir entrega da Missão 007](experimento-de-v1.4/README.md)

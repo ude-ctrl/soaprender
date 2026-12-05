@@ -19,7 +19,7 @@ test('permutação mantém seleção e ordem na recarga; feedback usa mapeamento
 test('rascunho anterior de item corrigido requer escolha explícita antes de substituir', async ({ page }) => {
   await page.addInitScript(() => {
     const key = 'question:CG-GHM-04';
-    if (!sessionStorage.getItem('soaprender.practice.v1')) sessionStorage.setItem('soaprender.practice.v1', JSON.stringify({
+    if (!sessionStorage.getItem('de-v1.4:soaprender.practice.v1')) sessionStorage.setItem('de-v1.4:soaprender.practice.v1', JSON.stringify({
       active: key, saved: { [key]: { id: 'old-session', itemIds: ['CG-GHM-04-Q001'], index: 0, recovery: false,
         returnTo: 'home', unitId: 'CG-GHM-04', discipline: 'CG-GHM', scrollY: 0, draft: { answer: 'A', excluded: ['B'], confidence: 'think' } } }
     }));

@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { Download, RotateCcw, Upload } from 'lucide-react';
 import { type UserProgress } from '../engine/progress';
+import { PreferenceFields } from './VisualControls';
+import { Personalization } from './Personalization';
 import { parseBackup } from '../engine/storage';
 import { useStudy } from '../store/study';
 
@@ -46,16 +48,13 @@ export function Settings() {
   const [message, setMessage] = useState('');
   return <>
     <header className="page-heading"><h1>Configurações</h1></header>
+    <Personalization />
     <section className="panel preferences">
-      <h2>Preferências</h2>
-      <fieldset><legend>Aparência</legend><div className="actions">
-        <button aria-pressed={progress.appearance === 'light'} onClick={() => preferences(p => ({ ...p, appearance: 'light' }))}>Clara</button>
-        <button aria-pressed={progress.appearance === 'dark'} onClick={() => preferences(p => ({ ...p, appearance: 'dark' }))}>Escura</button>
-      </div></fieldset>
-      <fieldset><legend>Intensidade</legend><div className="actions">
-        <button aria-pressed={progress.intensity === 'focus'} onClick={() => preferences(p => ({ ...p, intensity: 'focus' }))}>Foco</button>
-        <button aria-pressed={progress.intensity === 'arena'} onClick={() => preferences(p => ({ ...p, intensity: 'arena' }))}>Arena</button>
-      </div><p className="muted">Foco oferece prática sem relógio. Arena adiciona tempo de treino e combos às sessões.</p></fieldset>
+      <h2>Comportamento da prática</h2>
+      <label className="training-setting"><input type="checkbox" checked={progress.intensity === 'arena'}
+        onChange={event => { const intensity = event.target.checked ? 'arena' : 'focus';
+          void preferences(p => ({ ...p, intensity })); }} /> Mostrar tempo de treino e sequência de acertos</label>
+      <details className="advanced"><summary>Preferências de estudo e acessibilidade</summary><PreferenceFields behavioral /></details>
     </section>
     <section className="panel preferences">
       <h2>Dados locais</h2><p>Exporte um backup para guardar seu histórico ou transferi-lo para outro dispositivo.</p>
