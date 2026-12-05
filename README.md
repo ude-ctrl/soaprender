@@ -31,3 +31,7 @@ Para executar também as regressões de navegador após o build:
 npx playwright install chromium
 npm run test:browser
 ```
+
+## Avaliação experimental DE v1.4
+
+A Missão 007 dispõe de versão privada com histórico isolado para avaliação do proprietário. [Acesso, build portátil e evidências](docs/experimento-de-v1.4/README.md)
