@@ -38,7 +38,7 @@ export function IconButton({ label, icon: Icon, buttonRef, className = '', ...pr
   </span>;
 }
 
-export function useImmersion(active: boolean, onChange: (active: boolean) => void) {
+export function useImmersion(active: boolean, onChange: (active: boolean) => void, reading = false) {
   const area = useRef<HTMLDivElement>(null);
   const control = useRef<HTMLButtonElement>(null);
   const position = useRef<{ block?: Element; offset: number; y: number }>(undefined);
@@ -69,6 +69,6 @@ export function useImmersion(active: boolean, onChange: (active: boolean) => voi
     return () => window.removeEventListener('keydown', handleEscape);
   }, [active, onChange]);
 
-  return { area, button: <>{active && <PersonalizationDialog />}<IconButton label={active ? 'Sair do Foco Total' : 'Foco Total'}
+  return { area, button: <>{active && <PersonalizationDialog reading={reading} />}<IconButton label={active ? 'Sair do Foco Total' : 'Foco Total'}
     icon={active ? Minimize : Maximize} buttonRef={control} aria-pressed={active} onClick={() => toggle(!active)} /></> };
 }

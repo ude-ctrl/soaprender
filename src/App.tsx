@@ -43,7 +43,6 @@ export default function App() {
   const [unitId, setUnitId] = useState(() => session?.unitId ?? previous?.unitId ?? '');
   const [now, setNow] = useState(Date.now);
   const [collapsed, setCollapsed] = usePreference('navigation', false, [true, false]);
-  const [settingsHost, setSettingsHost] = useState<HTMLDivElement | null>(null);
   const [immersive, setImmersive] = useState(previous?.immersive ?? false);
   const pendingScroll = useRef<number | null>(previous?.scrollY ?? null);
   const [readerIntent, setReaderIntent] = useState<{ unitId: string; sectionId?: string; nonce: number } | null>(null);
@@ -163,7 +162,6 @@ export default function App() {
           <span className="nav-tip" aria-hidden="true">{label}</span>
         </button>)}
       </nav>
-      <div className="sidebar-context" ref={setSettingsHost} />
       <Contours />
       <p className="sidebar-exam"><span>SEDUC–MA</span><small>Professor de Geografia</small></p>
     </aside>
@@ -185,7 +183,7 @@ export default function App() {
               <span title={`${scores.streak} dias de prática consecutiva`}><Flame size={16} /> {scores.streak}</span>
               <span className="xp" title={`Nível ${scores.level}`}><Zap size={16} /> {scores.xp} XP</span>
             </div>}
-            <PersonalizationDialog />
+            <PersonalizationDialog reading={reading} />
             <IconButton label={profile === 'dark' ? 'Usar aparência clara' : 'Usar aparência escura'}
               icon={profile === 'dark' ? Sun : Moon} onClick={() => void select(profile === 'dark' ? 'standard' : 'dark')} />
             <IconButton className="mobile-settings" label="Abrir ajustes" icon={Settings2} onClick={() => go('settings')} />
@@ -199,7 +197,7 @@ export default function App() {
         {session && <p className="search-session-note muted">Saia da sessão para buscar conteúdo.</p>}
         {(error || checkpoints.error) && <p className="storage-error" role="alert">{error || checkpoints.error}</p>}
         {page === 'unit' && unit && <div hidden={Boolean(session)}><UnitPage key={unitId} unit={unit}
-          score={mastery(unit, reviews)} settingsHost={reading && !collapsed ? settingsHost : null} onBack={() => go('map')} onPractice={practiceUnit}
+          score={mastery(unit, reviews)} onBack={() => go('map')} onPractice={practiceUnit}
           immersive={!session && immersive} onImmersion={setImmersive} intent={readerIntent} /></div>}
         {page === 'review' && <div className="standard-page" hidden={Boolean(session)}>
           <ReviewPage immersive={!session && immersive} onImmersion={setImmersive} due={due} reviews={reviews} onPractice={items => start(items, true)} />

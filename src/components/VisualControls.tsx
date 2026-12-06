@@ -29,14 +29,17 @@ const behaviorFields: Field[] = [
   ['volume', 'Volume', [0, 100, 5, '%']],
 ];
 
-export function PreferenceFields({ behavioral = false }: { behavioral?: boolean }) {
+export function PreferenceFields({ group = 'visual' }: { group?: 'visual' | 'reading' | 'other-visual' | 'behavior' }) {
+  const quick = ['size', 'leading'];
+  const visible = group === 'behavior' ? behaviorFields : fields.filter(([key]) =>
+    group === 'visual' || quick.includes(key) === (group === 'reading'));
   const { settings, change, auto, dark, select } = useVisual();
   return <div className="preference-fields">
-    {!behavioral && <label>Tema<select value={auto ? 'auto' : dark ? 'dark' : 'light'} onChange={event =>
+    {(group === 'visual' || group === 'other-visual') && <label>Tema<select value={auto ? 'auto' : dark ? 'dark' : 'light'} onChange={event =>
       event.target.value === 'auto' ? change('theme','auto') : void select(event.target.value === 'dark' ? 'dark' : 'standard')}>
       <option value="light">Claro</option><option value="dark">Escuro</option><option value="auto">Automático</option>
     </select></label>}
-    {(behavioral ? behaviorFields : fields).map(([key, label, options]) => <label key={key}>{label}
+    {visible.map(([key, label, options]) => <label key={key}>{label}
       {Array.isArray(options) ? <>
         <output>{settings[key]}{options[3]}</output><input type="range" aria-label={label} min={options[0]}
           max={options[1]} step={options[2]} value={settings[key]} onChange={e => change(key, e.target.value)}/>

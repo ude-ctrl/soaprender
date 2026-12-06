@@ -32,7 +32,7 @@
 .question-sheet .prompt-title, .flashcard-sheet .prompt-title { font: var(--study-weight) max(1.25rem, var(--study-size))/var(--study-leading) var(--study-font); }
 .question-sheet .option-text { font: 400 var(--study-size)/var(--study-leading) var(--study-font); }
 .question-sheet, .flashcard-sheet, .sample-panel { padding: var(--study-space); border-radius: var(--study-radius); box-shadow: var(--lift); }
-:root .option-row, :root .ratings button, .sample-panel, .toc-trigger > button { border-width: var(--study-stroke); border-radius: var(--study-radius); }
+:root .option-row, :root .ratings button, .sample-panel { border-width: var(--study-stroke); border-radius: var(--study-radius); }
 .options { gap: var(--study-gap); }
 [data-contrast="high"] .option-row, [data-question="strong"] .option-row, [data-card="strong"] .flashcard-sheet { border-color: var(--accent-border, var(--accent)); }
 [data-card="minimal"] .flashcard-sheet { background: transparent; box-shadow: none; border-color: transparent; }
@@ -93,7 +93,7 @@ input { accent-color: var(--accent); }
   .profiles button { padding: 6px; }
   .topbar-inner { gap: 4px; }
   .top-controls { gap: 2px; }
-  .is-immersive .reader-toolbar .immerse-control { justify-content: space-between; }
+
 }
 .focus-navigation { margin-block: 6px 12px; }
 .focus-navigation > button { background: transparent; color: var(--accent); border-color: transparent; padding-inline: 0; }
@@ -117,6 +117,16 @@ input { accent-color: var(--accent); }
 @media (max-width: 400px) {
   .profiles { gap: 4px; }
   .profile-palette { gap: 2px; }
-  .is-immersive .reader-adjustments > summary { font-size: 0; padding-inline: 8px; }
-  .is-immersive .reader-adjustments > summary::after { content: 'Ajustes'; font-size: .95rem; }
+}
+
+.reader-toolbar { justify-content: flex-start; }
+.reader-toolbar .immerse-control { flex: 0 0 auto; flex-wrap: nowrap; gap: 0; }
+.reader-toolbar .icon-button { color: var(--muted); border: 0; background: transparent; }
+.reader-toolbar .icon-button:is(:hover, :focus-visible) { color: var(--accent); background: var(--accent-wash); }
+.is-immersive .reader-toolbar .immerse-control { border: 0; background: transparent; }
+.reader-tools .reader-reset { margin-top: 12px; }
+@media (max-width: 400px) {
+  .reader-toolbar { gap: 2px; }
+  .reader-primary-tools { gap: 0; }
+  .reader-primary-tools button { padding-inline: 6px; }
 }

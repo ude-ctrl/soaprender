@@ -9,7 +9,7 @@ test('Foco Total conserva a resposta, troca de ambiente e restaura a leitura', a
   await page.locator('.search-results li button').first().click();
   await expect(page.getByRole('navigation', { name: 'Nesta unidade' })).toBeHidden();
   await button(page, 'Foco Total').click();
-  await button(page, 'Nesta unidade').click();
+  await button(page, 'Sumário da unidade').click();
   const dialog = page.getByRole('dialog', { name: 'Sumário da unidade' });
   await dialog.getByRole('navigation').getByRole('button').nth(2).click();
   const heading = await page.evaluate(() => document.activeElement?.id);

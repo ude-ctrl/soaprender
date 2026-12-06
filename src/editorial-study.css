@@ -176,7 +176,6 @@
 .section-menu-details summary { min-height: 44px; padding-block: 10px; cursor: pointer; }
 .is-immersive .immerse-control { display: flex; align-items: center; }
 .section-menu-immersive { margin: 0; border: 0; }
-.section-menu-immersive .section-menu { position: absolute; right: 0; top: 100%; width: min(92vw, 380px); max-height: 65dvh; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
 dialog.search-dialog { max-height: 85dvh; overflow: auto; }
 .search-dialog .search-results { list-style: none; padding: 0; }
 .search-dialog .search-results button { min-height: 44px; white-space: normal; overflow-wrap: anywhere; }
@@ -200,7 +199,6 @@ dialog.search-dialog { max-height: 85dvh; overflow: auto; }
 .reader-toolbar .section-menu-details, .reader-adjustments { position: relative; margin: 0; border: 1px solid var(--control-line); border-radius: 8px; background: var(--surface); padding-inline: 6px; }
 .reader-adjustments summary { min-height: 44px; padding-block: 10px; cursor: pointer; }
 .reader-toolbar .section-menu-details .section-menu, .reader-adjustments > div { position: absolute; right: 0; top: 100%; width: min(85vw, 360px); max-height: 60dvh; overflow: auto; background: var(--surface); border: 1px solid var(--control-line); border-radius: 8px; padding: 8px; z-index: 9; }
-.reader-toolbar .section-menu-immersive .section-menu { position: absolute; }
 .reader-adjustments > div { width: min(85vw, 260px); }
 .reader-copy .prose h4 { font: 680 1rem/1.4 var(--sans); margin-block: 1.1em .5em; }
 .search-session-note { margin: 0 0 8px; font-size: .85rem; }

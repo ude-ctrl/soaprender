@@ -11,7 +11,7 @@ const swatches = {
   comfort: ['#526b59','#eee9dc','#f8f5eb','#806329'],
 };
 
-export function Personalization() {
+export function Personalization({ reading = false }: { reading?: boolean }) {
   const title = useId();
   const { profile, custom, select } = useVisual();
   const [sample, setSample] = useState<'reading' | 'question' | 'card'>('reading');
@@ -22,7 +22,8 @@ export function Personalization() {
   const question = unit.questoes[0];
   const card = unit.flashcards[0];
   return <section className="personalization" aria-labelledby={title}>
-    <h2 id={title}>Personalização</h2>
+    <h2 id={title}>{reading ? 'Ajustes de leitura' : 'Personalização'}</h2>
+    {reading && <PreferenceFields group="reading" />}
     <fieldset className="profiles"><legend>Perfil visual</legend>
       {(Object.keys(profileNames) as Profile[]).map(id => <button key={id} aria-pressed={!custom && profile === id}
         onClick={() => void select(id)}><span className="profile-palette" aria-hidden="true">{swatches[id].map(color =>
@@ -51,7 +52,7 @@ export function Personalization() {
       <p className="font-caption">Source Serif 4 · Source Sans 3 · Manrope</p>
     </div>
     <details className="advanced"><summary>Ajustes avançados de aparência</summary>
-      <PreferenceFields />
+      <PreferenceFields group={reading ? 'other-visual' : 'visual'} />
     </details>
   </section>;
 }

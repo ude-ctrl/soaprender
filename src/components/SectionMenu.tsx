@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { List } from 'lucide-react';
 import type { Section } from '../content/sections';
 
 type Branch = { section: Section; children: Branch[] };
@@ -66,14 +67,14 @@ export function SectionMenu({ sections, variant }: { sections: Section[]; varian
   }
   if (!headings.length) return null;
   const navigation = <nav aria-label="Nesta unidade" className="section-menu">{list(hierarchy(headings))}</nav>;
-  return <span className={'toc-trigger section-menu-' + variant}>
+  return <span className={'icon-control toc-trigger section-menu-' + variant}>
     {variant === 'immersive' && <progress className="reading-progress" aria-label="Posição no sumário"
       value={Math.max(1, headings.findIndex(section => section.sectionId === current) + 1)} max={headings.length} />}
-    <button ref={trigger} aria-haspopup="dialog" onClick={() => {
-      document.querySelectorAll<HTMLDetailsElement>('details[name="reader-popover"][open]').forEach(el => el.open = false);
+    <button ref={trigger} type="button" className="icon-button" aria-label="Sumário da unidade" aria-haspopup="dialog" onClick={() => {
       dialog.current?.showModal();
       dialog.current?.querySelector<HTMLButtonElement>('button[aria-current]')?.focus();
-    }}>Nesta unidade</button>
+    }}><List size={17} strokeWidth={1.6} aria-hidden="true" /></button>
+    <span className="tooltip" aria-hidden="true">Sumário da unidade</span>
     <dialog ref={dialog} className="toc-dialog" aria-label="Sumário da unidade" onClose={() => {
       const id = destination.current;
       destination.current = null;

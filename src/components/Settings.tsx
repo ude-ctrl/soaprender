@@ -54,7 +54,7 @@ export function Settings() {
       <label className="training-setting"><input type="checkbox" checked={progress.intensity === 'arena'}
         onChange={event => { const intensity = event.target.checked ? 'arena' : 'focus';
           void preferences(p => ({ ...p, intensity })); }} /> Mostrar tempo de treino e sequência de acertos</label>
-      <details className="advanced"><summary>Preferências de estudo e acessibilidade</summary><PreferenceFields behavioral /></details>
+      <details className="advanced"><summary>Preferências de estudo e acessibilidade</summary><PreferenceFields group="behavior" /></details>
     </section>
     <section className="panel preferences">
       <h2>Dados locais</h2><p>Exporte um backup para guardar seu histórico ou transferi-lo para outro dispositivo.</p>
