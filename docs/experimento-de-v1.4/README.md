@@ -2,7 +2,7 @@
 
 **Acesso do proprietário.** [Abrir a versão experimental privada](https://soaprender-ensaio-de14.cheerfulzebu8.chatgpt.site) · [Baixar o build portátil](./SOaprender-DE-v1.4.zip) · [PR em rascunho #26](https://github.com/ude-ctrl/soaprender/pull/26)
 
-O aplicativo usa o catálogo completo e começa com histórico experimental vazio. No início, abra uma unidade pela busca. No leitor, **Nesta unidade** abre o sumário. O botão de expansão ativa o **Foco Total**. Dentro dele, **Ambientes de estudo** dá acesso a teoria, questões, flashcards e revisão. **Escape** fecha primeiro o diálogo aberto. **Personalizar aparência** permite experimentar os perfis durante o estudo.
+O aplicativo usa o catálogo completo e começa com histórico experimental vazio. No início, abra uma unidade pela busca. No leitor, o ícone de lista ao lado do Foco Total abre o sumário. O ícone de ajustes no topo abre tamanho do texto e entrelinha. O botão de expansão ativa o **Foco Total**. Dentro dele, **Ambientes de estudo** dá acesso a teoria, questões, flashcards e revisão. **Escape** fecha primeiro o diálogo aberto. Os perfis ficam disponíveis no painel de ajustes de leitura.
 
 Para usar o ZIP, extraia todo o conteúdo e execute `python3 -m http.server 4174 --bind 127.0.0.1 --directory dist` na pasta do LEIA-ME. No Windows com o inicializador do Python, substitua `python3` por `py -3`. Abra `http://127.0.0.1:4174/`.
 
@@ -13,7 +13,7 @@ Para usar o ZIP, extraia todo o conteúdo e execute `python3 -m http.server 4174
 | Base da implementação | `e280bb8d57adda17b9646d900b619dc5fb621ae5` nas duas branches ao iniciar. PR #25 integrado e publicação da base concluída no run 47151232918. |
 | Segurança | Tag anotada remota `stable-pre-de-v1.4`, objeto `f06aff5d824b1a20b26fea532c27d61bffc21778`, aponta para a base. |
 | Branch existente | `experiment/de-v1.4-editorial-geografico` |
-| Código do build e das capturas | `0c839a3805be499964589c4ed68afd4f507f2310`. O commit subsequente acrescenta documentos e artefatos de avaliação. |
+| Código do build | `6bea2016e1dacb5c324e1807d5f3f0a89fd9cf26`. Refinamento da barra do leitor sobre a implementação inicial `0c839a3`. |
 | Origem da referência | HTML v1.4 fornecido pelo proprietário, SHA-256 `280f8cdad1b533f3901f7eeb0529f8aa5870f2890d808d29570523c4eb271dda`. As paletas, perfis e parâmetros vieram da proposta embutida. Os quatro arquivos do pacote técnico DE não foram fornecidos separadamente. |
 
 O leitor e a prática mantêm as fontes locais Source Serif 4, Source Sans 3 e Manrope. Padrão usa texto de 18 px, entrelinha 1,70, coluna de até 760 px e títulos de peso 560. Escuro aplica fonte sem serifa, contraste reforçado, verde luminoso e sombra suave. Conforto usa leitura de 21 px, entrelinha 1,85 e coluna de até 680 px. Ajustes manuais são identificados como **Personalizado**. A central apresenta os exemplos reais em abas para que a questão completa também caiba no celular. Preferências de som, movimento, foco, exibição dos distratores e relógio de treino são independentes do perfil visual.
@@ -58,7 +58,7 @@ Confira o SHA da tag na tabela acima. A tag recupera o código. Para recuperar h
 | Ambiente | Capturas |
 |---|---|
 | Início | [Desktop](capturas/01-inicio.png) · [Celular](capturas/02-inicio-celular.png) · [Bancada de referência](capturas/bancada-inicio.png) |
-| Teoria e navegação | [Leitor](capturas/03-teoria.png) · [Sumário aberto](capturas/04-sumario.png) · [Bancada de referência](capturas/bancada-teoria.png) |
+| Teoria e navegação | [Barra em celular](capturas/barra-leitura-390.png) · [Barra em janela de 700 px](capturas/barra-leitura-700.png) · [Leitor](capturas/03-teoria.png) · [Sumário aberto](capturas/04-sumario.png) · [Bancada de referência](capturas/bancada-teoria.png) |
 | Foco Total | [Leitura](capturas/05-foco-total.png) · [Tela compacta](capturas/06-foco-compacto.png) |
 | Prática | [Feedback da questão](capturas/07-feedback.png) · [Flashcard revelado](capturas/08-flashcard.png) · [Revisão](capturas/09-revisao.png) |
 | Personalização | [Padrão](capturas/10-padrao.png) · [Escuro](capturas/11-escuro.png) · [Conforto](capturas/12-conforto.png) · [Celular](capturas/13-central-celular.png) · [Zoom 200%](capturas/14-zoom-200.png) |
