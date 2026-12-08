@@ -1,11 +1,13 @@
 import { useLayoutEffect } from 'react';
+import { Minus, Plus } from 'lucide-react';
 import { useVisual, type BehaviorKey, type VisualKey } from '../store/visual';
 
 type Field = [VisualKey | BehaviorKey, string, Record<string, string> | [number, number, number, string]];
+const fontSizeRange: [number, number, number, string] = [16, 24, 1, ' px'];
 const fields: Field[] = [
   ['palette', 'Paleta', { classic: 'Verde botânico', emerald: 'Verde luminoso', comfort: 'Tons suaves' }],
   ['font', 'Família tipográfica', { serif: 'Source Serif 4', sans: 'Source Sans 3' }],
-  ['size', 'Tamanho do texto', [16, 24, 1, ' px']],
+  ['size', 'Tamanho do texto', fontSizeRange],
   ['leading', 'Entrelinha', [1.5, 1.9, .05, '']],
   ['measure', 'Largura de leitura', [560, 840, 20, ' px']],
   ['weight', 'Peso dos títulos', [500, 700, 20, '']],
@@ -28,6 +30,19 @@ const behaviorFields: Field[] = [
   ['sound', 'Sons de acerto e erro', {off: 'Desativados', on: 'Ativados'}],
   ['volume', 'Volume', [0, 100, 5, '%']],
 ];
+
+export function FontSizeShortcut() {
+  const { settings, change } = useVisual();
+  const [min, max, step] = fontSizeRange;
+  const size = Number(settings.size);
+  return <div className="font-size-shortcut" role="group" aria-label="Tamanho do texto">
+    <button type="button" className="icon-button" title="Diminuir fonte" aria-label="Diminuir fonte"
+      disabled={size <= min} onClick={() => change('size', String(size - step))}><Minus size={16} /></button>
+    <button type="button" className="icon-button" title="Aumentar fonte" aria-label="Aumentar fonte"
+      disabled={size >= max} onClick={() => change('size', String(size + step))}><Plus size={16} /></button>
+    <output className="sr-only">{size} px</output>
+  </div>;
+}
 
 export function PreferenceFields({ group = 'visual' }: { group?: 'visual' | 'reading' | 'other-visual' | 'behavior' }) {
   const quick = ['size', 'leading'];

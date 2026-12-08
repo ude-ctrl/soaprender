@@ -120,18 +120,25 @@ input { accent-color: var(--accent); }
 }
 
 .reader-toolbar { justify-content: flex-start; }
+.font-size-shortcut { display: flex; align-items: center; }
 .reader-toolbar .immerse-control { flex: 0 0 auto; flex-wrap: nowrap; gap: 0; }
 .reader-toolbar .icon-button { color: var(--muted); border: 0; background: transparent; }
 .reader-toolbar .icon-button:is(:hover, :focus-visible) { color: var(--accent); background: var(--accent-wash); }
 .is-immersive .reader-toolbar .immerse-control { border: 0; background: transparent; }
 .reader-tools .reader-reset { margin-top: 12px; }
-@media (max-width: 400px) {
-  .reader-toolbar { gap: 2px; }
+@media (max-width: 430px) {
+  .reader-toolbar { margin-inline: -8px; gap: 0; }
   .reader-primary-tools { gap: 0; }
-  .reader-primary-tools button { padding-inline: 6px; }
+  .reader-primary-tools button { min-width: 44px; padding-inline: 3px; }
 }
 @media (max-width: 359px) {
   .mobile-brand .brand-name { display: none; }
   .mobile-brand { min-width: 44px; }
   .unit-search { flex-shrink: 0; }
+}
+@media (max-width: 379px) {
+  .reader-toolbar { margin-inline: -12px; }
+  .reader-toolbar .back { width: 44px; justify-content: center; }
+  .reader-toolbar .back span { display: none; }
+  .reader-primary-tools button { padding-inline: 0; font-size: .875rem; }
 }

@@ -112,6 +112,41 @@ test('DE v0.2: sumário acompanha leitura e ajustes continuam acessíveis', asyn
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
 });
 
+test('atalhos de fonte usam o tamanho da central e cabem na barra compacta', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 568 });
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Buscar unidade ou assunto' }).click();
+  await page.getByRole('searchbox').fill('CE-GEO-02');
+  await page.locator('.search-results li button').first().click();
+  const toolbar = page.locator('.reader-toolbar');
+  const minus = toolbar.getByRole('button', { name: 'Diminuir fonte' });
+  const plus = toolbar.getByRole('button', { name: 'Aumentar fonte' });
+  const prose = page.locator('.reader-copy .prose').first();
+  const settings = page.getByRole('button', { name: 'Ajustes de leitura' });
+  const slider = page.getByRole('slider', { name: 'Tamanho do texto' });
+  await expect(prose).toHaveCSS('font-size', '18px');
+  expect((await toolbar.boundingBox())!.height).toBeLessThanOrEqual(48);
+  await plus.click();
+  await expect(prose).toHaveCSS('font-size', '19px');
+  await expect(page.getByRole('dialog')).toBeHidden();
+  await settings.click();
+  await expect(slider).toHaveValue('19');
+  await slider.press('End');
+  await page.keyboard.press('Escape');
+  await expect(plus).toBeDisabled();
+  await minus.click();
+  await expect(prose).toHaveCSS('font-size', '23px');
+  await settings.click();
+  await slider.press('Home');
+  await page.keyboard.press('Escape');
+  await expect(minus).toBeDisabled();
+  await plus.press('Enter');
+  await expect(prose).toHaveCSS('font-size', '17px');
+  await page.reload();
+  await expect(page.locator('html')).toHaveAttribute('data-size', '17');
+  await expect(page.locator('html')).toHaveAttribute('data-leading', '1.7');
+});
+
 test('DE v0.2: bordas essenciais têm contraste nos dois temas', async ({ page }) => {
   await page.goto('/');
   for (let i = 0; i < 2; i++) {

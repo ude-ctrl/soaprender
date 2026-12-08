@@ -10,6 +10,7 @@ import { Editorial, Prose, Summary, Theory } from './Content';
 import { useImmersion, usePreference } from './LayoutControls';
 import { experimentKey } from '../store/experiment';
 import { Confirm } from './Settings';
+import { FontSizeShortcut } from './VisualControls';
 
 export function UnitPage({ unit, score, onBack, onPractice, immersive, onImmersion, intent }: {
   unit: Unit; score: number; onBack: () => void; onPractice: (kind: Item['kind']) => void;
@@ -84,12 +85,13 @@ export function UnitPage({ unit, score, onBack, onPractice, immersive, onImmersi
 
   return <div ref={area} className="reader">
     <div className="reader-toolbar">
-      <button className="back" onClick={onBack}><ArrowLeft size={17} /> Trilha</button>
+      <button className="back" aria-label="Trilha" title="Trilha" onClick={onBack}><ArrowLeft size={17} /><span>Trilha</span></button>
       <div className="reader-primary-tools">
         <button aria-pressed={tab === 'theory'} onClick={() => switchTab('theory')}>Teoria</button>
         <button aria-pressed={tab === 'summary'} onClick={() => switchTab('summary')}>Síntese</button>
       </div>
       <div className="immerse-control">
+        <FontSizeShortcut />
         {tab === 'theory' && <SectionMenu sections={sections} variant={immersive ? 'immersive' : 'inline'} />}
         {button}
       </div>
