@@ -130,3 +130,8 @@ input { accent-color: var(--accent); }
   .reader-primary-tools { gap: 0; }
   .reader-primary-tools button { padding-inline: 6px; }
 }
+@media (max-width: 359px) {
+  .mobile-brand .brand-name { display: none; }
+  .mobile-brand { min-width: 44px; }
+  .unit-search { flex-shrink: 0; }
+}
