@@ -11,10 +11,11 @@ test('Foco Total conserva a resposta, troca de ambiente e restaura a leitura', a
   await button(page, 'Foco Total').click();
   await button(page, 'Sumário da unidade').click();
   const dialog = page.getByRole('dialog', { name: 'Sumário da unidade' });
-  await dialog.getByRole('navigation').getByRole('button').nth(2).click();
-  const heading = await page.evaluate(() => document.activeElement?.id);
-  expect(heading).toBeTruthy();
-  const target = page.locator('[id="' + heading + '"]');
+  const entry = dialog.getByRole('navigation').getByRole('button').nth(2);
+  const title = await entry.innerText();
+  await entry.click();
+  const target = page.getByRole('heading', { name: title, exact: true }).first();
+  await expect(target).toBeFocused();
   await expect(target).toBeInViewport();
   await page.reload();
   await expect(target).toBeInViewport();
