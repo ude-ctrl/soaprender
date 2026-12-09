@@ -2,7 +2,7 @@
 
 **Acesso do proprietário.** [Abrir a versão experimental privada](https://soaprender-ensaio-de14.cheerfulzebu8.chatgpt.site) · [Baixar o build portátil](./SOaprender-DE-v1.4.zip) · [PR em rascunho #26](https://github.com/ude-ctrl/soaprender/pull/26)
 
-O aplicativo usa o catálogo completo e começa com histórico experimental vazio. No início, abra uma unidade pela busca. No leitor, o ícone de lista ao lado do Foco Total abre o sumário. Na mesma barra, os botões **−** e **+** ajustam a fonte de 16 a 24 px. Cada toque muda 1 px. A central de ajustes no topo mostra o mesmo tamanho e permite ajustar a entrelinha. O botão de expansão ativa o **Foco Total**. Dentro dele, **Ambientes de estudo** dá acesso a teoria, questões, flashcards e revisão. **Escape** fecha primeiro o diálogo aberto. Os perfis ficam disponíveis no painel de ajustes de leitura.
+O aplicativo usa o catálogo completo e começa com histórico experimental vazio. No início, abra uma unidade pela busca. No leitor, o ícone de lista ao lado do Foco Total abre o sumário. Na mesma barra, os botões **−** e **+** ajustam a fonte de 16 a 24 px. Cada toque muda 1 px e mantém o trecho visível. Ao atingir um limite pelo teclado, o foco passa ao botão que permite voltar. A central de ajustes no topo mostra o mesmo tamanho e permite ajustar a entrelinha. O botão de expansão ativa o **Foco Total**. Dentro dele, **Ambientes de estudo** dá acesso a teoria, questões, flashcards e revisão. **Escape** fecha primeiro o diálogo aberto. Os perfis ficam disponíveis no painel de ajustes de leitura.
 
 Para usar o ZIP, extraia todo o conteúdo e execute `python3 -m http.server 4174 --bind 127.0.0.1 --directory dist` na pasta do LEIA-ME. No Windows com o inicializador do Python, substitua `python3` por `py -3`. Abra `http://127.0.0.1:4174/`.
 
@@ -13,7 +13,7 @@ Para usar o ZIP, extraia todo o conteúdo e execute `python3 -m http.server 4174
 | Base da implementação | `e280bb8d57adda17b9646d900b619dc5fb621ae5` nas duas branches ao iniciar. PR #25 integrado e publicação da base concluída no run 47151232918. |
 | Segurança | Tag anotada remota `stable-pre-de-v1.4`, objeto `f06aff5d824b1a20b26fea532c27d61bffc21778`, aponta para a base. |
 | Branch existente | `experiment/de-v1.4-editorial-geografico` |
-| Código do build | `2e33ad11a465cc420c5befc76daaf992ab8b4ea5`. Refinamento da barra do leitor sobre a implementação inicial `0c839a3`. |
+| Código do build | `ad4d51fe3ea68f73f96fda40d2a8dc040f0689da`. Refinamento da barra do leitor sobre a implementação inicial `0c839a3`. |
 | Origem da referência | HTML v1.4 fornecido pelo proprietário, SHA-256 `280f8cdad1b533f3901f7eeb0529f8aa5870f2890d808d29570523c4eb271dda`. As paletas, perfis e parâmetros vieram da proposta embutida. Os quatro arquivos do pacote técnico DE não foram fornecidos separadamente. |
 
 O leitor e a prática mantêm as fontes locais Source Serif 4, Source Sans 3 e Manrope. Padrão usa texto de 18 px, entrelinha 1,70, coluna de até 760 px e títulos de peso 560. Escuro aplica fonte sem serifa, contraste reforçado, verde luminoso e sombra suave. Conforto usa leitura de 21 px, entrelinha 1,85 e coluna de até 680 px. Ajustes manuais são identificados como **Personalizado**. A central apresenta os exemplos reais em abas para que a questão completa também caiba no celular. Preferências de som, movimento, foco, exibição dos distratores e relógio de treino são independentes do perfil visual.
@@ -25,9 +25,9 @@ As mudanças se concentram em `App`, `UnitPage`, `Practice`, `ReviewPage`, `Sett
 | Verificação | Evidência |
 |---|---|
 | Node 24, instalação pelo lockfile, typecheck, Vitest e build Vite | Typecheck e build concluídos. 42 testes unitários aprovados em 12 arquivos. O Vite sinalizou um chunk acima de 500 kB. |
-| Chromium | 19 testes de navegador aprovados localmente. Cobrem sincronização dos atalhos de fonte com a central, limites de tamanho, recarga, sessão, Foco Total, teclado, sumário, perfis, histórico, importação e concorrência entre abas. |
-| Firefox e WebKit | Ambos os jobs do código funcional passaram no [CI de compatibilidade](https://github.com/ude-ctrl/soaprender/actions/runs/47315899526). A instalação local dos binários esbarrou em HTTP 403 no CDN do Playwright. |
-| CI principal | A etapa de verificação passou e o deploy do GitHub Pages foi pulado. [Execução do PR](https://github.com/ude-ctrl/soaprender/actions/runs/47315899300) |
+| Chromium | 20 testes de navegador aprovados localmente. Cobrem sincronização dos atalhos de fonte com a central, preservação do trecho visível, foco nos limites de tamanho, recarga, sessão, Foco Total, teclado, sumário, perfis, histórico, importação e concorrência entre abas. |
+| Firefox e WebKit | [Testes do build em Firefox e WebKit](https://github.com/ude-ctrl/soaprender/actions/runs/48271480431). A instalação local dos binários esbarrou em HTTP 403 no CDN do Playwright. |
+| CI principal | [Verificação do build experimental](https://github.com/ude-ctrl/soaprender/actions/runs/48271480864) |
 | Layout | Início, teoria, Foco Total, questões, flashcards, revisão e personalização em 1440×900, 1024×768, 390×844, 320×568, 568×320 e 720×450. Sem transbordamento horizontal da página nessas verificações. A barra contínua de progresso corrige a rolagem causada por 58 segmentos na sessão de Cartografia. |
 | Zoom | Zoom nativo do Chromium em 200%. A largura CSS passou de 1440 para 720 e a razão de pixels de 1 para 2. Busca, sumário, Foco Total, resposta, feedback e central foram exercitados. |
 | Contraste em três perfis | Texto principal sobre o fundo entre 9,60:1 e 15,83:1. Texto secundário a partir de 4,80:1, borda essencial sobre o painel a partir de 3,53:1. A avaliação dirigida cobre também teclado, Escape e retorno de foco. A homologação integral WCAG e a avaliação com tecnologias assistivas continuam abertas. |
