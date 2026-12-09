@@ -26,7 +26,7 @@ As mudanças se concentram em `App`, `UnitPage`, `Practice`, `ReviewPage`, `Sett
 |---|---|
 | Node 24, instalação pelo lockfile, typecheck, Vitest e build Vite | Typecheck e build concluídos. 42 testes unitários aprovados em 12 arquivos. O Vite sinalizou um chunk acima de 500 kB. |
 | Chromium | 20 testes de navegador aprovados localmente. Cobrem sincronização dos atalhos de fonte com a central, preservação do trecho visível, foco nos limites de tamanho, recarga, sessão, Foco Total, teclado, sumário, perfis, histórico, importação e concorrência entre abas. |
-| Firefox e WebKit | [Testes do build em Firefox e WebKit](https://github.com/ude-ctrl/soaprender/actions/runs/48271480431). A instalação local dos binários esbarrou em HTTP 403 no CDN do Playwright. |
+| Firefox e WebKit | [Testes do build em Firefox e WebKit](https://github.com/ude-ctrl/soaprender/pull/26/checks). A instalação local dos binários esbarrou em HTTP 403 no CDN do Playwright. |
 | CI principal | [Verificação do build experimental](https://github.com/ude-ctrl/soaprender/actions/runs/48271480864) |
 | Layout | Início, teoria, Foco Total, questões, flashcards, revisão e personalização em 1440×900, 1024×768, 390×844, 320×568, 568×320 e 720×450. Sem transbordamento horizontal da página nessas verificações. A barra contínua de progresso corrige a rolagem causada por 58 segmentos na sessão de Cartografia. |
 | Zoom | Zoom nativo do Chromium em 200%. A largura CSS passou de 1440 para 720 e a razão de pixels de 1 para 2. Busca, sumário, Foco Total, resposta, feedback e central foram exercitados. |

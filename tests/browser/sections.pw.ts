@@ -179,7 +179,10 @@ test('mudar a fonte preserva o trecho visível no leitor e no Foco Total', async
     await page.getByRole('button', { name: 'Ajustes de leitura' }).click();
     await page.getByRole('slider', { name: 'Tamanho do texto' }).press('End');
     await page.keyboard.press('Escape');
-    await expect.poll(async () => Math.abs(await middle() - original)).toBeLessThan(4);
+    // A large slider jump rewraps the text. Keep the passage within half a line of its prior position.
+    const halfLine = await paragraph.evaluate(el => parseFloat(getComputedStyle(el).lineHeight) / 2);
+    await expect(paragraph).toBeInViewport();
+    await expect.poll(async () => Math.abs(await middle() - original)).toBeLessThan(halfLine);
     await page.getByRole('button', { name: 'Ajustes de leitura' }).click();
     await page.getByRole('slider', { name: 'Tamanho do texto' }).press('Home');
     await page.keyboard.press('Escape');
