@@ -1,6 +1,7 @@
-import { useLayoutEffect } from 'react';
+import { useLayoutEffect, useRef } from 'react';
 import { Minus, Plus } from 'lucide-react';
 import { useVisual, type BehaviorKey, type VisualKey } from '../store/visual';
+import { captureReadingPosition } from './readingPosition';
 
 type Field = [VisualKey | BehaviorKey, string, Record<string, string> | [number, number, number, string]];
 const fontSizeRange: [number, number, number, string] = [16, 24, 1, ' px'];
@@ -35,11 +36,19 @@ export function FontSizeShortcut() {
   const { settings, change } = useVisual();
   const [min, max, step] = fontSizeRange;
   const size = Number(settings.size);
+  const decrease = useRef<HTMLButtonElement>(null);
+  const increase = useRef<HTMLButtonElement>(null);
+
+  function adjust(next: number) {
+    if (next === max && document.activeElement === increase.current) decrease.current?.focus({ preventScroll: true });
+    if (next === min && document.activeElement === decrease.current) increase.current?.focus({ preventScroll: true });
+    change('size', String(next));
+  }
   return <div className="font-size-shortcut" role="group" aria-label="Tamanho do texto">
     <button type="button" className="icon-button" title="Diminuir fonte" aria-label="Diminuir fonte"
-      disabled={size <= min} onClick={() => change('size', String(size - step))}><Minus size={16} /></button>
+      ref={decrease} disabled={size <= min} onClick={() => adjust(size - step)}><Minus size={16} /></button>
     <button type="button" className="icon-button" title="Aumentar fonte" aria-label="Aumentar fonte"
-      disabled={size >= max} onClick={() => change('size', String(size + step))}><Plus size={16} /></button>
+      ref={increase} disabled={size >= max} onClick={() => adjust(size + step)}><Plus size={16} /></button>
     <output className="sr-only">{size} px</output>
   </div>;
 }
@@ -68,12 +77,14 @@ export function VisualSettings() {
   const { settings, dark, profile } = useVisual();
   useLayoutEffect(() => {
     const root = document.documentElement;
+    const restore = root.dataset.size && root.dataset.size !== settings.size ? captureReadingPosition() : undefined;
     root.dataset.appearance = dark ? 'dark' : 'light';
     root.dataset.profile = profile;
     for (const [key, value] of Object.entries(settings)) root.dataset[key] = value;
     for (const key of ['size', 'measure', 'weight', 'leading', 'radius', 'stroke'] as const) {
       root.style.setProperty('--study-' + key, settings[key] + (key === 'weight' || key === 'leading' ? '' : 'px'));
     }
+    restore?.();
   }, [dark, profile, settings]);
   return null;
 }

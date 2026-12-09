@@ -136,15 +136,54 @@ test('atalhos de fonte usam o tamanho da central e cabem na barra compacta', asy
   await expect(plus).toBeDisabled();
   await minus.click();
   await expect(prose).toHaveCSS('font-size', '23px');
+  await plus.press('Enter');
+  await expect(plus).toBeDisabled();
+  await expect(minus).toBeFocused();
   await settings.click();
   await slider.press('Home');
   await page.keyboard.press('Escape');
   await expect(minus).toBeDisabled();
   await plus.press('Enter');
   await expect(prose).toHaveCSS('font-size', '17px');
+  await minus.press('Space');
+  await expect(minus).toBeDisabled();
+  await expect(plus).toBeFocused();
+  await page.keyboard.press('Enter');
   await page.reload();
   await expect(page.locator('html')).toHaveAttribute('data-size', '17');
   await expect(page.locator('html')).toHaveAttribute('data-leading', '1.7');
+});
+
+test('mudar a fonte preserva o trecho visível no leitor e no Foco Total', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Buscar unidade ou assunto' }).click();
+  await page.getByRole('searchbox').fill('CE-GEO-02');
+  await page.locator('.search-results li button').first().click();
+  await page.evaluate(() => document.fonts.ready.then(() => true));
+  const paragraph = page.locator('.theory-body .prose p').nth(20);
+  const increase = page.getByRole('button', { name: 'Aumentar fonte' });
+  const decrease = page.getByRole('button', { name: 'Diminuir fonte' });
+  for (const immersive of [false, true]) {
+    if (immersive) await page.getByRole('button', { name: 'Foco Total', exact: true }).click();
+    await paragraph.evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
+    const middle = () => paragraph.evaluate(el => {
+      const rect = el.getBoundingClientRect();
+      return rect.top + rect.height / 2;
+    });
+    const original = await middle();
+    for (const button of [increase, increase, decrease, decrease]) {
+      await button.click();
+      await expect.poll(async () => Math.abs(await middle() - original)).toBeLessThan(4);
+    }
+    await page.getByRole('button', { name: 'Ajustes de leitura' }).click();
+    await page.getByRole('slider', { name: 'Tamanho do texto' }).press('End');
+    await page.keyboard.press('Escape');
+    await expect.poll(async () => Math.abs(await middle() - original)).toBeLessThan(4);
+    await page.getByRole('button', { name: 'Ajustes de leitura' }).click();
+    await page.getByRole('slider', { name: 'Tamanho do texto' }).press('Home');
+    await page.keyboard.press('Escape');
+  }
 });
 
 test('DE v0.2: bordas essenciais têm contraste nos dois temas', async ({ page }) => {
