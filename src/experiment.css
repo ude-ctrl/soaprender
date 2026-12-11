@@ -142,3 +142,26 @@ input { accent-color: var(--accent); }
   .reader-toolbar .back span { display: none; }
   .reader-primary-tools button { padding-inline: 0; font-size: .875rem; }
 }
+
+/* DE · Microdesign localizado: barras editoriais sem caixas concorrentes.
+   Mantém a altura do cabeçalho, alvos de 44px e todas as ações já homologadas. */
+.reading-view .topbar-section { gap: 6px; }
+.reading-view .topbar-section strong { font-size: 1.04rem; font-weight: 600; }
+.reading-view .topbar-section > span { font-size: .94rem; color: var(--muted); }
+.reading-view .top-controls .icon-button { color: var(--muted); border-color: transparent; background: transparent; }
+.reading-view .top-controls .icon-button:is(:hover, :focus-visible) { color: var(--accent); background: var(--accent-wash); }
+.reader-toolbar .reader-primary-tools button {
+  position: relative; border: 0; background: transparent; color: var(--muted); font-weight: 500;
+}
+.reader-toolbar .reader-primary-tools button[aria-pressed="true"] {
+  color: var(--accent); background: transparent; font-weight: 650;
+}
+.reader-toolbar .reader-primary-tools button[aria-pressed="true"]::after {
+  content: ''; position: absolute; inset-inline: 8px; bottom: 1px; height: 2px;
+  background: currentColor; border-radius: 2px; pointer-events: none;
+}
+.reader-toolbar .reader-primary-tools button:hover { color: var(--accent); background: var(--accent-wash); }
+@media (min-width: 1025px) {
+  .reading-view:not(.is-immersive) .reader-toolbar .immerse-control { margin-inline-start: auto; }
+  .reader-toolbar .font-size-shortcut { box-shadow: 1px 0 var(--line); margin-inline-end: 4px; }
+}
