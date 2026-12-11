@@ -2,7 +2,7 @@
 
 ## Geografia · encerramento do ciclo DE v1.4
 
-Candidata disponível para homologação do proprietário no PR #26. A compilação destinada ao Pages conserva os dados da versão estável. A edição privada mantém armazenamento próprio. [Checkpoint, evidências e restauração](experimento-de-v1.4/README.md)
+O proprietário homologou o DE v1.4 e autorizou sua publicação. O PR #26 foi integrado à `main`. O SOaprender Geografia entra em manutenção com a versão `stable-de-v1.4`. [Abrir a produção](https://ude-ctrl.github.io/soaprender/) · [Checkpoint e restauração](experimento-de-v1.4/README.md)
 
 ## Missão 003 — Editorial Tecnológico Premium
 

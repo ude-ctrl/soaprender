@@ -1,20 +1,20 @@
-# Missão 007 · Avaliação do refinamento DE v1.4
+# Missão 007 · Encerramento do refinamento DE v1.4
 
-**Acesso do proprietário.** [Abrir a versão experimental privada](https://soaprender-ensaio-de14.cheerfulzebu8.chatgpt.site) · [Baixar o build portátil](./SOaprender-DE-v1.4.zip) · [PR em rascunho #26](https://github.com/ude-ctrl/soaprender/pull/26)
+**Acesso do proprietário.** [Abrir a versão experimental privada](https://soaprender-ensaio-de14.cheerfulzebu8.chatgpt.site) · [Baixar o build portátil](./SOaprender-DE-v1.4.zip) · [PR #26 integrado](https://github.com/ude-ctrl/soaprender/pull/26)
 
 O aplicativo usa o catálogo completo e começa com histórico experimental vazio. No início, abra uma unidade pela busca. No leitor, o ícone de lista ao lado do Foco Total abre o sumário. Na mesma barra, os botões **−** e **+** ajustam a fonte de 16 a 24 px. Cada toque muda 1 px e mantém o trecho visível. Ao atingir um limite pelo teclado, o foco passa ao botão que permite voltar. A central de ajustes no topo mostra o mesmo tamanho e permite ajustar a entrelinha. O botão de expansão ativa o **Foco Total**. Dentro dele, **Ambientes de estudo** dá acesso a teoria, questões, flashcards e revisão. **Escape** fecha primeiro o diálogo aberto. Os perfis ficam disponíveis no painel de ajustes de leitura.
 
 Para usar o ZIP, extraia todo o conteúdo e execute `python3 -m http.server 4174 --bind 127.0.0.1 --directory dist` na pasta do LEIA-ME. No Windows com o inicializador do Python, substitua `python3` por `py -3`. Abra `http://127.0.0.1:4174/`.
 
-## Checkpoint de homologação do ciclo
+## Checkpoint definitivo do ciclo
 
-O código candidato é `a54974f`. A aprovação do proprietário e a autorização expressa para integrar o PR #26 e publicar em produção estão pendentes. A referência estável vigente é `stable-pre-de-v1.4`.
+O proprietário homologou a candidata `9ae9975` e autorizou a publicação. O PR #26 entrou na `main` pelo commit `0b29c63d3e7ec7f668ad278717292dc7e81c4424`. A versão estável do encerramento é [`stable-de-v1.4`](https://github.com/ude-ctrl/soaprender/tree/stable-de-v1.4). A tag `stable-pre-de-v1.4` conserva a base anterior.
 
 O Pages usa `npm run build` e publica `dist/`. Essa edição abre o mesmo IndexedDB, rascunhos, preferências de layout e canal entre abas da versão anterior. Os tamanhos de leitura Menor e Maior correspondem a 17 e 22 px. O modo Padrão segue a tipografia aprovada. Para o ensaio privado, `npm run build:experiment` gera `dist-experiment/` com o prefixo de isolamento anterior. O ZIP contém essa edição privada.
 
 Na aceitação, a versão da tag gravou uma questão e um flashcard. A candidata abriu esses dados na mesma origem, manteve os 12 XP medidos, a aparência escura, o modo Arena, a fonte Maior, o menu recolhido e o rascunho com a alternativa B. O JSON v1 reexportado coincidiu com o original. Após responder à terceira atividade, o build da tag leu os três registros e exportou o mesmo JSON da candidata. O experimento permaneceu com histórico próprio durante todo o ensaio.
 
-Após a autorização, o encerramento exige a integração do PR, a confirmação do deploy no Pages e o registro da tag estável, do commit publicado e do endereço de produção. Esses registros concluem o checkpoint e iniciam o regime de manutenção.
+O SOaprender Geografia passa ao regime de manutenção. O registro da versão estável reúne o commit final e a execução de publicação. [Produção](https://ude-ctrl.github.io/soaprender/) · [Registro da versão estável](https://github.com/ude-ctrl/soaprender/releases/tag/stable-de-v1.4) · [Publicação do PR integrado](https://github.com/ude-ctrl/soaprender/actions/runs/48690469219)
 
 ## Base e implementação
 
@@ -61,7 +61,7 @@ npm run build
 npm run preview -- --host 127.0.0.1 --port 4175
 ```
 
-Confira o SHA da tag na tabela acima. A tag recupera o código. Para recuperar histórico, use um backup JSON do estudante. Se uma integração futura for autorizada, exporte o backup antes dela. Uma reversão dessa integração deve ser feita em PR dedicado, com o inverso do commit de integração e verificação das mudanças posteriores.
+Confira o SHA da tag na tabela acima. A tag recupera o código. Para recuperar histórico, use um backup JSON do estudante. Antes de uma restauração em produção, exporte o backup. Faça a reversão em PR dedicado e verifique as mudanças posteriores à integração.
 
 ## Evidências visuais
 
@@ -73,4 +73,4 @@ Confira o SHA da tag na tabela acima. A tag recupera o código. Para recuperar h
 | Prática | [Feedback da questão](capturas/07-feedback.png) · [Flashcard revelado](capturas/08-flashcard.png) · [Revisão](capturas/09-revisao.png) |
 | Personalização | [Padrão](capturas/10-padrao.png) · [Escuro](capturas/11-escuro.png) · [Conforto](capturas/12-conforto.png) · [Celular](capturas/13-central-celular.png) · [Zoom 200%](capturas/14-zoom-200.png) |
 
-A aprovação visual da integração pertence ao proprietário. A homologação científica permanece com o CA.
+O proprietário aprovou a integração visual. A homologação científica permanece com o CA.
