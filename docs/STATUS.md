@@ -1,5 +1,9 @@
 # Continuidade do SOaprender
 
+## Geografia · encerramento do ciclo DE v1.4
+
+Candidata disponível para homologação do proprietário no PR #26. A compilação destinada ao Pages conserva os dados da versão estável. A edição privada mantém armazenamento próprio. [Checkpoint, evidências e restauração](experimento-de-v1.4/README.md)
+
 ## Missão 003 — Editorial Tecnológico Premium
 
 - Home com missão recomendada pelo peso do edital, última prática ou fila de revisão. Trilha, revisões, desempenho, edital e ajustes seguem a mesma identidade clara e escura.

@@ -6,6 +6,16 @@ O aplicativo usa o catálogo completo e começa com histórico experimental vazi
 
 Para usar o ZIP, extraia todo o conteúdo e execute `python3 -m http.server 4174 --bind 127.0.0.1 --directory dist` na pasta do LEIA-ME. No Windows com o inicializador do Python, substitua `python3` por `py -3`. Abra `http://127.0.0.1:4174/`.
 
+## Checkpoint de homologação do ciclo
+
+O código candidato é `a54974f`. A aprovação do proprietário e a autorização expressa para integrar o PR #26 e publicar em produção estão pendentes. A referência estável vigente é `stable-pre-de-v1.4`.
+
+O Pages usa `npm run build` e publica `dist/`. Essa edição abre o mesmo IndexedDB, rascunhos, preferências de layout e canal entre abas da versão anterior. Os tamanhos de leitura Menor e Maior correspondem a 17 e 22 px. O modo Padrão segue a tipografia aprovada. Para o ensaio privado, `npm run build:experiment` gera `dist-experiment/` com o prefixo de isolamento anterior. O ZIP contém essa edição privada.
+
+Na aceitação, a versão da tag gravou uma questão e um flashcard. A candidata abriu esses dados na mesma origem, manteve os 12 XP medidos, a aparência escura, o modo Arena, a fonte Maior, o menu recolhido e o rascunho com a alternativa B. O JSON v1 reexportado coincidiu com o original. Após responder à terceira atividade, o build da tag leu os três registros e exportou o mesmo JSON da candidata. O experimento permaneceu com histórico próprio durante todo o ensaio.
+
+Após a autorização, o encerramento exige a integração do PR, a confirmação do deploy no Pages e o registro da tag estável, do commit publicado e do endereço de produção. Esses registros concluem o checkpoint e iniciam o regime de manutenção.
+
 ## Base e implementação
 
 | Referência | Resultado verificado |
@@ -13,7 +23,7 @@ Para usar o ZIP, extraia todo o conteúdo e execute `python3 -m http.server 4174
 | Base da implementação | `e280bb8d57adda17b9646d900b619dc5fb621ae5` nas duas branches ao iniciar. PR #25 integrado e publicação da base concluída no run 47151232918. |
 | Segurança | Tag anotada remota `stable-pre-de-v1.4`, objeto `f06aff5d824b1a20b26fea532c27d61bffc21778`, aponta para a base. |
 | Branch existente | `experiment/de-v1.4-editorial-geografico` |
-| Código do build | `ad4d51fe3ea68f73f96fda40d2a8dc040f0689da`. Refinamento da barra do leitor sobre a implementação inicial `0c839a3`. |
+| Código do build | `a54974f57714d5ed4390fee911525fd7d1271a3b`. Refinamento da barra do leitor sobre a implementação inicial `0c839a3`. |
 | Origem da referência | HTML v1.4 fornecido pelo proprietário, SHA-256 `280f8cdad1b533f3901f7eeb0529f8aa5870f2890d808d29570523c4eb271dda`. As paletas, perfis e parâmetros vieram da proposta embutida. Os quatro arquivos do pacote técnico DE não foram fornecidos separadamente. |
 
 O leitor e a prática mantêm as fontes locais Source Serif 4, Source Sans 3 e Manrope. Padrão usa texto de 18 px, entrelinha 1,70, coluna de até 760 px e títulos de peso 560. Escuro aplica fonte sem serifa, contraste reforçado, verde luminoso e sombra suave. Conforto usa leitura de 21 px, entrelinha 1,85 e coluna de até 680 px. Ajustes manuais são identificados como **Personalizado**. A central apresenta os exemplos reais em abas para que a questão completa também caiba no celular. Preferências de som, movimento, foco, exibição dos distratores e relógio de treino são independentes do perfil visual.
@@ -25,9 +35,9 @@ As mudanças se concentram em `App`, `UnitPage`, `Practice`, `ReviewPage`, `Sett
 | Verificação | Evidência |
 |---|---|
 | Node 24, instalação pelo lockfile, typecheck, Vitest e build Vite | Typecheck e build concluídos. 42 testes unitários aprovados em 12 arquivos. O Vite sinalizou um chunk acima de 500 kB. |
-| Chromium | 20 testes de navegador aprovados localmente. Cobrem sincronização dos atalhos de fonte com a central, preservação do trecho visível, foco nos limites de tamanho, recarga, sessão, Foco Total, teclado, sumário, perfis, histórico, importação e concorrência entre abas. |
+| Chromium | 21 testes de navegador aprovados localmente. Cobrem sincronização dos atalhos de fonte com a central, preservação do trecho visível, foco nos limites de tamanho, recarga, sessão, Foco Total, teclado, sumário, perfis, histórico, importação e concorrência entre abas. |
 | Firefox e WebKit | [Testes do build em Firefox e WebKit](https://github.com/ude-ctrl/soaprender/pull/26/checks). A instalação local dos binários esbarrou em HTTP 403 no CDN do Playwright. |
-| CI principal | [Verificação do build experimental](https://github.com/ude-ctrl/soaprender/actions/runs/48271480864) |
+| CI principal | [Verificação do build experimental](https://github.com/ude-ctrl/soaprender/pull/26/checks) |
 | Layout | Início, teoria, Foco Total, questões, flashcards, revisão e personalização em 1440×900, 1024×768, 390×844, 320×568, 568×320 e 720×450. Sem transbordamento horizontal da página nessas verificações. A barra contínua de progresso corrige a rolagem causada por 58 segmentos na sessão de Cartografia. |
 | Zoom | Zoom nativo do Chromium em 200%. A largura CSS passou de 1440 para 720 e a razão de pixels de 1 para 2. Busca, sumário, Foco Total, resposta, feedback e central foram exercitados. |
 | Contraste em três perfis | Texto principal sobre o fundo entre 9,60:1 e 15,83:1. Texto secundário a partir de 4,80:1, borda essencial sobre o painel a partir de 3,53:1. A avaliação dirigida cobre também teclado, Escape e retorno de foco. A homologação integral WCAG e a avaliação com tecnologias assistivas continuam abertas. |
