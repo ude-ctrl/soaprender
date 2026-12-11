@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, CalendarClock, ChartNoAxesCombined, BookOpen, ChevronRight, FileText, Flame, House, Layers3, ListChecks, Map, Moon, PanelLeftClose, PanelLeftOpen, Settings2, Sun, Zap } from 'lucide-react';
 import { catalog, type Item } from './content/catalog';
 import { mastery, reviewIndex, reviewQueue, stats } from './engine/progress';
+import { experimental } from './store/experiment';
 import { useStudy } from './store/study';
 import { useSessionCheckpoints, type Page } from './store/session';
 import { Contours } from './components/EditorialArt';
@@ -11,6 +12,11 @@ import { IconButton, usePreference } from './components/LayoutControls';
 import { StudyMap } from './components/Map';
 import { Practice } from './components/Practice';
 import { ReviewPage } from './components/ReviewPage';
+import { FocusNavigation } from './components/FocusNavigation';
+import { PersonalizationDialog } from './components/PersonalizationDialog';
+import { VisualSettings } from './components/VisualControls';
+import { useVisual } from './store/visual';
+import { useViewCheckpoint } from './store/viewCheckpoint';
 import { Settings } from './components/Settings';
 import { PerformancePage, StudyHome } from './components/StudyOverview';
 import { UnitPage } from './components/UnitPage';
@@ -28,26 +34,27 @@ const navigation = [
 ] as const;
 
 export default function App() {
-  const { progress, error, ready, preferences } = useStudy();
+  const { progress, error, ready } = useStudy();
   const checkpoints = useSessionCheckpoints();
   const session = checkpoints.active;
-  const [page, setPage] = useState<Page>(() => session?.returnTo ?? 'home');
-  const [discipline, setDiscipline] = useState(() => session?.discipline ?? 'CE-GEO');
-  const [unitId, setUnitId] = useState(() => session?.unitId ?? '');
+  const { profile, select } = useVisual();
+  const { previous, saveView } = useViewCheckpoint();
+  const [page, setPage] = useState<Page>(() => session?.returnTo ?? previous?.page ?? 'home');
+  const [discipline, setDiscipline] = useState(() => session?.discipline ?? previous?.discipline ?? 'CE-GEO');
+  const [unitId, setUnitId] = useState(() => session?.unitId ?? previous?.unitId ?? '');
   const [now, setNow] = useState(Date.now);
   const [collapsed, setCollapsed] = usePreference('navigation', false, [true, false]);
-  const [settingsHost, setSettingsHost] = useState<HTMLDivElement | null>(null);
-  const [immersive, setImmersive] = useState(false);
-  const pendingScroll = useRef<number | null>(null);
+  const [immersive, setImmersive] = useState(previous?.immersive ?? false);
+  const pendingScroll = useRef<number | null>(previous?.scrollY ?? null);
   const [readerIntent, setReaderIntent] = useState<{ unitId: string; sectionId?: string; nonce: number } | null>(null);
   const intentCounter = useRef(0);
   const reviews = useMemo(() => reviewIndex(progress.attempts), [progress.attempts]);
   const due = useMemo(() => reviewQueue(catalog.items.values(), reviews, now), [reviews, now]);
   const scores = useMemo(() => stats(progress.attempts, new Date(now)), [progress.attempts, now]);
   const unit = catalog.units.get(unitId);
+  const activeUnit = session && catalog.items.get(session.itemIds[session.index] ?? session.itemIds[0])?.unit;
 
   useLayoutEffect(() => {
-    document.documentElement.dataset.appearance = progress.appearance;
     document.documentElement.dataset.intensity = progress.intensity;
   }, [progress.appearance, progress.intensity]);
   useEffect(() => {
@@ -55,16 +62,24 @@ export default function App() {
     return () => window.clearInterval(timer);
   }, []);
   useLayoutEffect(() => {
-    if (pendingScroll.current === null) return;
+    if (!ready || pendingScroll.current === null) return;
     window.scrollTo(0, pendingScroll.current);
     pendingScroll.current = null;
   });
+
+  useEffect(() => {
+    if (!ready) return;
+    const save = () => saveView({ page, unitId, discipline, immersive, scrollY: window.scrollY });
+    save();
+    window.addEventListener('pagehide', save);
+    return () => window.removeEventListener('pagehide', save);
+  }, [ready, page, unitId, discipline, immersive, session, saveView]);
 
   function go(next: Page, position = 0) {
     pendingScroll.current = position;
     setReaderIntent(null);
     checkpoints.suspend();
-    setImmersive(false);
+    setImmersive(immersive && (next === 'unit' || next === 'review'));
     setPage(next);
     setNow(Date.now());
     if (!position) window.scrollTo(0, 0);
@@ -75,7 +90,6 @@ export default function App() {
     if (!target) return;
     pendingScroll.current = null;
     checkpoints.suspend();
-    setImmersive(false);
     setDiscipline(target.disciplina_id);
     setUnitId(id);
     setPage('unit');
@@ -91,8 +105,16 @@ export default function App() {
 
   function start(items: Item[], recovery: boolean) {
     checkpoints.start(items, recovery, { returnTo: page, scrollY: session?.scrollY ?? window.scrollY, unitId, discipline });
-    setImmersive(false);
     pendingScroll.current = 0;
+  }
+
+  function resumeTheory() {
+    const target = activeUnit || unit || catalog.bundle.unidades[0];
+    if (page === 'unit' && target.topico_id === unitId) {
+      if (session) go('unit', session.scrollY);
+      return;
+    }
+    openUnit(target.topico_id);
   }
 
   function practiceUnit(kind: Item['kind'], target = unit) {
@@ -110,7 +132,7 @@ export default function App() {
     }
     const last = progress.attempts.at(-1);
     const recentUnit = last && catalog.items.get(last.itemId)?.unit;
-    practiceUnit(target, unit ?? recentUnit ?? catalog.bundle.unidades[0]);
+    practiceUnit(target, activeUnit || unit || recentUnit || catalog.bundle.unidades[0]);
   }
 
   const focusPractice = session && progress.intensity === 'focus';
@@ -123,6 +145,7 @@ export default function App() {
   if (!ready) return <main className="site-main"><p role="status">Carregando seu progresso…</p></main>;
 
   return <div className={`app-shell ${reading ? 'study-view reading-view' : session ? 'study-view' : ''} ${collapsed ? 'nav-collapsed' : ''} ${immersive ? 'is-immersive' : ''}`}>
+    <VisualSettings />
     <a href="#main-content" className="skip-link" onClick={event => { event.preventDefault(); document.getElementById('main-content')?.focus(); }}>Ir para o conteúdo</a>
     <aside className="site-sidebar">
       <button className="brand" onClick={() => go('home')} aria-label="SOaprender, início">
@@ -140,7 +163,6 @@ export default function App() {
           <span className="nav-tip" aria-hidden="true">{label}</span>
         </button>)}
       </nav>
-      <div className="sidebar-context" ref={setSettingsHost} />
       <Contours />
       <p className="sidebar-exam"><span>SEDUC–MA</span><small>Professor de Geografia</small></p>
     </aside>
@@ -162,25 +184,24 @@ export default function App() {
               <span title={`${scores.streak} dias de prática consecutiva`}><Flame size={16} /> {scores.streak}</span>
               <span className="xp" title={`Nível ${scores.level}`}><Zap size={16} /> {scores.xp} XP</span>
             </div>}
-            {(!session || sessionType === 'card') && <button className="mode" aria-pressed={progress.intensity === 'arena'} onClick={() =>
-              preferences(p => ({ ...p, intensity: p.intensity === 'focus' ? 'arena' : 'focus' }))}>
-              {progress.intensity === 'focus' ? 'Foco' : 'Arena'}
-            </button>}
-            <IconButton label={progress.appearance === 'light' ? 'Usar aparência escura' : 'Usar aparência clara'}
-              icon={progress.appearance === 'light' ? Moon : Sun}
-              onClick={() => preferences(p => ({ ...p, appearance: p.appearance === 'light' ? 'dark' : 'light' }))} />
+            <PersonalizationDialog reading={reading} />
+            <IconButton label={profile === 'dark' ? 'Usar aparência clara' : 'Usar aparência escura'}
+              icon={profile === 'dark' ? Sun : Moon} onClick={() => void select(profile === 'dark' ? 'standard' : 'dark')} />
             <IconButton className="mobile-settings" label="Abrir ajustes" icon={Settings2} onClick={() => go('settings')} />
           </div>
         </div>
       </header>
       <main id="main-content" tabIndex={-1} className={reading ? 'site-main reader-main' : session ? 'site-main practice-main' : 'site-main'}>
+        {experimental && <p className="environment-note">Edição experimental <span>· DE v1.4</span></p>}
+        {immersive && <FocusNavigation onTheory={resumeTheory}
+          onSelect={openNavigation} />}
         {session && <p className="search-session-note muted">Saia da sessão para buscar conteúdo.</p>}
         {(error || checkpoints.error) && <p className="storage-error" role="alert">{error || checkpoints.error}</p>}
         {page === 'unit' && unit && <div hidden={Boolean(session)}><UnitPage key={unitId} unit={unit}
-          score={mastery(unit, reviews)} settingsHost={reading && !collapsed ? settingsHost : null} onBack={() => go('map')} onPractice={practiceUnit}
+          score={mastery(unit, reviews)} onBack={() => go('map')} onPractice={practiceUnit}
           immersive={!session && immersive} onImmersion={setImmersive} intent={readerIntent} /></div>}
         {page === 'review' && <div className="standard-page" hidden={Boolean(session)}>
-          <ReviewPage due={due} reviews={reviews} onPractice={items => start(items, true)} />
+          <ReviewPage immersive={!session && immersive} onImmersion={setImmersive} due={due} reviews={reviews} onPractice={items => start(items, true)} />
         </div>}
         {session ? <>
           <button className="back session-exit" onClick={exitSession}><ArrowLeft size={17} /> Sair da sessão</button>

@@ -1,5 +1,9 @@
 # Continuidade do SOaprender
 
+## Geografia · encerramento do ciclo DE v1.4
+
+Candidata disponível para homologação do proprietário no PR #26. A compilação destinada ao Pages conserva os dados da versão estável. A edição privada mantém armazenamento próprio. [Checkpoint, evidências e restauração](experimento-de-v1.4/README.md)
+
 ## Missão 003 — Editorial Tecnológico Premium
 
 - Home com missão recomendada pelo peso do edital, última prática ou fila de revisão. Trilha, revisões, desempenho, edital e ajustes seguem a mesma identidade clara e escura.
@@ -77,3 +81,7 @@ A auditoria científica do acervo segue pendente. Sincronização entre disposit
 - [Relatório e pacotes de evidências](auditoria/v0.1/README.md) preservados no repositório, com checksums SHA-256.
 - Diagnóstico parcial: alcance, limitações e pendências CA/DE/EI registrados no relatório integrado. Não constitui homologação integral.
 - Esta entrega documental não implementa as correções propostas no aplicativo. Retomar pela fila consolidada, evitando repetir verificações concluídas.
+
+## Missão 007 — avaliação experimental DE v1.4
+
+O PR #25 integrou as correções CA v0.2 à base publicada `e280bb8`. A homologação científica permanece com o CA. O refinamento DE v1.4 está em avaliação na branch experimental. O relatório reúne o build navegável, os testes, as evidências visuais e o ensaio de restauração. [Abrir entrega da Missão 007](experimento-de-v1.4/README.md)
