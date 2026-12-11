@@ -3,6 +3,7 @@ import { expect, test } from '@playwright/test';
 test('permutação mantém seleção e ordem na recarga; feedback usa mapeamento correto', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'Questões FCC', exact: true }).click();
+  await page.getByRole('button', { name: 'Iniciar prática', exact: true }).click();
   const labels = page.locator('.option input');
   const order = await labels.evaluateAll(nodes => nodes.map(node => (node as HTMLInputElement).value));
   expect([...order].sort()).toEqual(['A','B','C','D','E']);

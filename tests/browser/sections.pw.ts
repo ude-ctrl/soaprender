@@ -42,6 +42,7 @@ test('busca e sumário compartilham âncoras, inclusive ao voltar da síntese', 
 test('busca suspensa na prática; recarga e retomada preservam rascunho', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'Questões FCC', exact: true }).click();
+  await page.getByRole('button', { name: 'Iniciar prática', exact: true }).click();
   const search = page.getByRole('button', { name: 'Buscar unidade ou assunto' });
   await expect(search).toBeDisabled();
   await page.keyboard.press('Control+k');
@@ -50,6 +51,7 @@ test('busca suspensa na prática; recarga e retomada preservam rascunho', async 
   await page.getByRole('button', { name: 'Sair da sessão' }).click();
   await expect(search).toBeEnabled();
   await page.getByRole('button', { name: 'Questões FCC', exact: true }).click();
+  await page.getByRole('button', { name: 'Iniciar prática', exact: true }).click();
   await expect(page.locator('input[value="B"]')).toBeChecked();
 });
 

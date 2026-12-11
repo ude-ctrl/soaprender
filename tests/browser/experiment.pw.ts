@@ -88,6 +88,7 @@ test('experimento ignora progresso, layout e sessão da origem estável', async 
   await expect(page.locator('html')).toHaveAttribute('data-profile','standard');
   await expect(button(page, 'Recolher menu lateral')).toBeVisible();
   await button(page,'Flashcards').click();
+  await page.getByRole('button', { name: 'Iniciar prática', exact: true }).click();
   await button(page,'Mostrar resposta').click();
   await page.getByRole('button',{name:/^Bom em /}).click();
   expect(await page.evaluate(() => sessionStorage.getItem('soaprender.practice.v1'))).toBe('sentinela');

@@ -11,9 +11,10 @@ import { useImmersion, usePreference } from './LayoutControls';
 import { editionKey } from '../store/experiment';
 import { Confirm } from './Settings';
 import { FontSizeShortcut } from './VisualControls';
+import { UnitContinuation } from './UnitContinuation';
 
-export function UnitPage({ unit, score, onBack, onPractice, immersive, onImmersion, intent }: {
-  unit: Unit; score: number; onBack: () => void; onPractice: (kind: Item['kind']) => void;
+export function UnitPage({ unit, score, onBack, onPractice, onUnit, immersive, onImmersion, intent }: {
+  unit: Unit; score: number; onBack: () => void; onPractice: (kind: Item['kind']) => void; onUnit: (id: string) => void;
   immersive: boolean; onImmersion: (active: boolean) => void;
   intent?: { unitId: string; sectionId?: string; nonce: number } | null;
 }) {
@@ -110,6 +111,7 @@ export function UnitPage({ unit, score, onBack, onPractice, immersive, onImmersi
         </header>
         {notice && <p role="status" className="muted">{notice}</p>}
         <div>{tab === 'theory' ? <Theory unit={unit} /> : <Summary unit={unit} />}</div>
+        <UnitContinuation unit={unit} onPractice={onPractice} onUnit={onUnit} onBack={onBack} />
       </article>
     </div>
     {reset && <Confirm title="Zerar esta unidade?" action="Zerar unidade" onCancel={() => setReset(false)}

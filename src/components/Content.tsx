@@ -58,11 +58,11 @@ export function Theory({ unit }: { unit: Unit }) {
   return <section className="theory-body"><Prose plugins={[remarkSectionIds(unit.topico_id)]} components={annotated.get(unit.topico_id) ?? theoryHeadings}>
     {markdown}
   </Prose>
-    <h2>Referências da unidade</h2>
+    <details className="unit-references"><summary>Fontes e referências ({unit.fontes_primarias.length})</summary>
     <ul className="reference-list">{unit.fontes_primarias.map((source, index) => {
       const url = safeUrl(source.url);
       return <li key={index}>{url ? <a href={url}>{source.referencia_abnt}</a> : source.referencia_abnt}</li>;
-    })}</ul>
+    })}</ul></details>
   </section>;
 }
 
@@ -104,7 +104,7 @@ export function Summary({ unit }: { unit: Unit }) {
   return <article className="summary-body prose">
     <h2>Conceitos nucleares</h2>
     <dl>{summary.conceitos_nucleares.map(item => <div key={item.termo}>
-      <dt>{item.termo}</dt><dd>{item.definicao_precisa}<small>{item.fonte}</small></dd>
+      <dt>{item.termo}</dt><dd>{item.definicao_precisa}<details className="concept-reference"><summary>Fonte</summary><small>{item.fonte}</small></details></dd>
     </div>)}</dl>
     {columns.length > 0 && <>
       <h2>Quadro comparativo</h2>

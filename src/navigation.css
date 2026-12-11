@@ -1,0 +1,39 @@
+/* DE v1.5 — navegação contextual, sem alteração do acervo ou do motor. */
+dialog.practice-selector { position: fixed; inset: 0; margin: auto; width: min(490px, calc(100% - 24px));
+  max-height: calc(100dvh - 24px); overflow: auto; padding: 18px; font-family: var(--sans); }
+.practice-selector::backdrop { background: #071c1766; }
+.practice-selector-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.practice-selector-head > div { min-width: 0; }
+.practice-selector-head h2 { margin: 4px 0 16px; font-size: 1.35rem; }
+.practice-selector .eyebrow { display: flex; gap: 6px; align-items: center; margin: 0 0 4px; }
+.practice-selector-head > button { flex: 0 0 44px; min-height: 44px; }
+.practice-selection-feature { border: 1px solid var(--accent); padding: 14px; border-radius: 10px; }
+.practice-selection-feature h3 { margin: 6px 0; overflow-wrap: anywhere; font-size: 1.16rem; line-height: 1.35; }
+.practice-selection-feature p { margin: 4px 0; }
+.practice-selection-feature .primary { width: 100%; margin-top: 12px; min-height: 44px; justify-content: center; }
+.practice-selection-toggle, .practice-selection-review { display: flex; width: 100%; min-height: 44px;
+  align-items: center; justify-content: space-between; gap: 8px; text-align: left; margin-top: 6px; border: 0;
+  background: transparent; color: var(--text); padding-inline: 3px; }
+.practice-selection-review { justify-content: flex-start; border-top: 1px solid var(--line); }
+.practice-selection-review span { flex: 1; }
+.practice-selection-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+.practice-selection-fields { display: grid; gap: 10px; padding: 6px 0 10px; }
+.practice-selection-fields label { display: grid; gap: 4px; font-size: .92rem; min-width: 0; }
+.practice-selection-fields select { width: 100%; min-width: 0; min-height: 44px; overflow: hidden; text-overflow: ellipsis; }
+.unit-references { border-top: 1px solid var(--line); margin-top: 22px; }
+.unit-references > summary, .reader-copy .concept-reference > summary { cursor: pointer; color: var(--muted);
+  min-height: 44px; padding-block: 10px; font: 600 .95rem/1.5 var(--sans); }
+.reader-copy .unit-references .reference-list, .reader-copy .concept-reference small { font: 400 .95rem/1.5 var(--sans); overflow-wrap: anywhere; }
+.reader-copy .concept-reference { margin: 0; padding: 0; border: 0; background: transparent; }
+.reader-copy .concept-reference small { display: block; padding-bottom: 8px; }
+.unit-continuation { border-top: 1px solid var(--line); padding-top: 18px; margin-top: 24px; font-family: var(--sans); }
+.unit-continuation h2 { font-size: 1.25rem; margin: 0 0 14px; }
+.unit-practice-actions, .unit-continuation-nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.unit-continuation button { display: flex; align-items: center; gap: 8px; min-height: 44px; flex: 1 1 180px;
+  min-width: 0; padding: 10px; text-align: left; white-space: normal; }
+.unit-continuation button svg { flex-shrink: 0; color: var(--accent); }
+.unit-continuation button span { min-width: 0; overflow-wrap: anywhere; }
+.unit-continuation small { display: block; color: var(--muted); font-size: .87rem; font-weight: 400; }
+.unit-continuation-nav { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 9px; }
+.unit-continuation-nav button { background: transparent; border: 0; }
+.unit-continuation-nav .unit-next { justify-content: flex-end; text-align: right; }

@@ -37,6 +37,7 @@ test('duas abas preservam o histórico v1 e serializam tentativas e preferência
   const second = await context.newPage();
   await Promise.all([page.goto('/'), second.goto('/')]);
   await Promise.all([button(page, 'Questões FCC').click(), button(second, 'Flashcards').click()]);
+  await Promise.all([button(page, 'Iniciar prática').click(), button(second, 'Iniciar prática').click()]);
   await selectAnswer(page, 'A');
   await button(page, 'Confirmar resposta').click();
   await expect(feedback(page)).toBeVisible();
@@ -71,6 +72,7 @@ test('duas abas preservam o histórico v1 e serializam tentativas e preferência
 test('retoma questão e flashcard após recarga, com rascunho e sem duplicar resposta', async ({ page }) => {
   await page.goto('/');
   await button(page, 'Questões FCC').click();
+  await page.getByRole('button', { name: 'Iniciar prática', exact: true }).click();
   await expect(question(page, 1)).toBeVisible();
   await selectAnswer(page, 'B');
   const visibleC = await page.locator('label.option:has(input[value="C"]) .letter').innerText();
@@ -89,6 +91,8 @@ test('retoma questão e flashcard após recarga, com rascunho e sem duplicar res
   await expect(question(page, 2)).toBeVisible();
 
   await button(page, 'Flashcards').click();
+
+  await page.getByRole('button', { name: 'Iniciar prática', exact: true }).click();
   await expect(page.locator('.card-position')).toHaveText(`1 / ${firstUnit.flashcards.length}`);
   await expect(page.getByRole('heading', { name: 'Resposta', exact: true })).toHaveCount(0);
   await button(page, 'Mostrar resposta').click();
@@ -96,6 +100,8 @@ test('retoma questão e flashcard após recarga, com rascunho e sem duplicar res
   await expect(page.getByRole('heading', { name: 'Resposta', exact: true })).toBeVisible();
 
   await button(page, 'Questões FCC').click();
+
+  await page.getByRole('button', { name: 'Iniciar prática', exact: true }).click();
   await expect(question(page, 2)).toBeVisible();
   expect((await backup(page)).attempts).toHaveLength(1);
 });
@@ -117,6 +123,7 @@ test('mobile tem atalhos de prática, títulos completos e revisões disponívei
   expect(overflowing).toEqual([]);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
   await button(page, 'Questões FCC').click();
+  await page.getByRole('button', { name: 'Iniciar prática', exact: true }).click();
   await expect(question(page, 1)).toBeVisible();
   await button(page, 'Revisões').click();
   await expect(button(page, 'Disponíveis (0)')).toBeVisible();

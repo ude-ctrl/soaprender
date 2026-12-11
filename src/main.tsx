@@ -9,5 +9,6 @@ import './styles.css';
 import './editorial.css';
 import './editorial-study.css';
 import './experiment.css';
+import './navigation.css';
 
 createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>);
