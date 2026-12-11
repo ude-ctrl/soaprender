@@ -1,5 +1,7 @@
 # Continuidade do SOaprender
 
+**Entrada institucional:** [Direção Executiva — contexto e protocolo de continuidade](DIRECAO_EXECUTIVA.md). Consulte o estado remoto e os registros mais recentes antes de retomar missões históricas.
+
 ## Geografia · encerramento do ciclo DE v1.4
 
 O proprietário homologou o DE v1.4 e autorizou sua publicação. O PR #26 foi integrado à `main`. O SOaprender Geografia entra em manutenção com a versão `stable-de-v1.4`. [Abrir a produção](https://ude-ctrl.github.io/soaprender/) · [Checkpoint e restauração](experimento-de-v1.4/README.md)

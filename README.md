@@ -1,5 +1,7 @@
 # SOaprender
 
+**Contexto institucional para assistentes de IA:** ao trabalhar neste repositório pela primeira vez, leia [AGENTS.md](AGENTS.md), [Direção Executiva — protocolo universal](docs/DIRECAO_EXECUTIVA.md) e [estado atual](docs/STATUS.md). Os protocolos especializados de [CA](docs/agentes/CA.md), [DE](docs/agentes/DE.md) e [EI](docs/agentes/EI.md) definem os mandatos de cada papel. O protocolo institucional identifica os papéis CA, DE e EI e recupera a continuidade do projeto sem depender da memória da conta.
+
 Plataforma de estudo para Professor de Geografia da SEDUC-MA, código 17, com questões inéditas no padrão FCC. O acervo inicial está em auditoria editorial.
 
 ## Desenvolvimento
