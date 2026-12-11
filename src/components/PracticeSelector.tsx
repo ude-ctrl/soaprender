@@ -45,13 +45,13 @@ export function PracticeSelector({ kind, suggested, suggestionLabel, dueCount, o
     <button className="practice-selection-toggle" aria-expanded={choosing} aria-controls="practice-selection-fields"
       onClick={() => setChoosing(!choosing)}>Selecionar outra unidade <ChevronDown size={18} aria-hidden="true" /></button>
     {choosing && <div id="practice-selection-fields" className="practice-selection-fields">
-      <label>Disciplina<select value={disciplineId} onChange={event => {
+      <label>Disciplina<select aria-label="Disciplina" value={disciplineId} onChange={event => {
         const next = catalog.disciplines.find(item => item.disciplina_id === event.target.value);
         if (!next || !next.unidades.length) return;
         setDisciplineId(next.disciplina_id);
         setUnitId(next.unidades[0].id);
       }}>{catalog.disciplines.map(item => <option key={item.disciplina_id} value={item.disciplina_id}>{item.nome}</option>)}</select></label>
-      <label>Unidade<select value={unitId} onChange={event => setUnitId(event.target.value)}>
+      <label>Unidade<select aria-label="Unidade" value={unitId} onChange={event => setUnitId(event.target.value)}>
         {discipline.unidades.map(topic => <option key={topic.id} value={topic.id}>{topic.titulo}</option>)}
       </select></label>
     </div>}
