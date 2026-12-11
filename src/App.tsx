@@ -20,6 +20,7 @@ import { useViewCheckpoint } from './store/viewCheckpoint';
 import { Settings } from './components/Settings';
 import { PerformancePage, StudyHome } from './components/StudyOverview';
 import { UnitPage } from './components/UnitPage';
+import { PracticeSelector } from './components/PracticeSelector';
 
 type NavTarget = Exclude<Page, 'unit'> | Item['kind'];
 const navigation = [
@@ -43,6 +44,7 @@ export default function App() {
   const [discipline, setDiscipline] = useState(() => session?.discipline ?? previous?.discipline ?? 'CE-GEO');
   const [unitId, setUnitId] = useState(() => session?.unitId ?? previous?.unitId ?? '');
   const [now, setNow] = useState(Date.now);
+  const [practiceSelection, setPracticeSelection] = useState<Item['kind'] | null>(null);
   const [collapsed, setCollapsed] = usePreference('navigation', false, [true, false]);
   const [immersive, setImmersive] = useState(previous?.immersive ?? false);
   const pendingScroll = useRef<number | null>(previous?.scrollY ?? null);
@@ -125,14 +127,20 @@ export default function App() {
     start(items, false);
   }
 
+  const last = progress.attempts.at(-1);
+  const recentUnit = last && catalog.items.get(last.itemId)?.unit;
+  const suggestedUnit = activeUnit || unit || recentUnit || catalog.bundle.unidades[0];
+  const suggestionLabel = activeUnit ? 'Unidade da sessão' : unit ? 'Última unidade aberta' :
+    recentUnit ? 'Última unidade praticada' : 'Unidade sugerida';
+
   function openNavigation(target: NavTarget) {
-    if (target !== 'question' && target !== 'card') {
-      go(target);
-      return;
-    }
-    const last = progress.attempts.at(-1);
-    const recentUnit = last && catalog.items.get(last.itemId)?.unit;
-    practiceUnit(target, activeUnit || unit || recentUnit || catalog.bundle.unidades[0]);
+    if (target === 'question' || target === 'card') setPracticeSelection(target);
+    else go(target);
+  }
+
+  function openFocusNavigation(target: 'question' | 'card' | 'review') {
+    if (target === 'review') go('review');
+    else practiceUnit(target, suggestedUnit);
   }
 
   const focusPractice = session && progress.intensity === 'focus';
@@ -146,6 +154,10 @@ export default function App() {
 
   return <div className={`app-shell ${reading ? 'study-view reading-view' : session ? 'study-view' : ''} ${collapsed ? 'nav-collapsed' : ''} ${immersive ? 'is-immersive' : ''}`}>
     <VisualSettings />
+    {practiceSelection && <PracticeSelector kind={practiceSelection} suggested={suggestedUnit}
+      suggestionLabel={suggestionLabel} dueCount={due.length} onDismiss={() => setPracticeSelection(null)}
+      onStart={target => { setPracticeSelection(null); practiceUnit(practiceSelection, target); }}
+      onReview={() => { setPracticeSelection(null); go('review'); }} />}
     <a href="#main-content" className="skip-link" onClick={event => { event.preventDefault(); document.getElementById('main-content')?.focus(); }}>Ir para o conteúdo</a>
     <aside className="site-sidebar">
       <button className="brand" onClick={() => go('home')} aria-label="SOaprender, início">
@@ -194,11 +206,11 @@ export default function App() {
       <main id="main-content" tabIndex={-1} className={reading ? 'site-main reader-main' : session ? 'site-main practice-main' : 'site-main'}>
         {experimental && <p className="environment-note">Edição experimental <span>· DE v1.4</span></p>}
         {immersive && <FocusNavigation onTheory={resumeTheory}
-          onSelect={openNavigation} />}
+          onSelect={openFocusNavigation} />}
         {session && <p className="search-session-note muted">Saia da sessão para buscar conteúdo.</p>}
         {(error || checkpoints.error) && <p className="storage-error" role="alert">{error || checkpoints.error}</p>}
         {page === 'unit' && unit && <div hidden={Boolean(session)}><UnitPage key={unitId} unit={unit}
-          score={mastery(unit, reviews)} onBack={() => go('map')} onPractice={practiceUnit}
+          score={mastery(unit, reviews)} onBack={() => go('map')} onPractice={practiceUnit} onUnit={openUnit}
           immersive={!session && immersive} onImmersion={setImmersive} intent={readerIntent} /></div>}
         {page === 'review' && <div className="standard-page" hidden={Boolean(session)}>
           <ReviewPage immersive={!session && immersive} onImmersion={setImmersive} due={due} reviews={reviews} onPractice={items => start(items, true)} />
