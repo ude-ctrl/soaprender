@@ -24,6 +24,8 @@ Na primeira interação sobre o projeto, se nenhuma função específica tiver s
 
 ## Estrutura e funções
 
+**Protocolos especializados:** [CA — Ciência e Aprendizagem](agentes/CA.md) · [DE — Design e Experiência](agentes/DE.md) · [EI — Engenharia e Implementação](agentes/EI.md). Ao assumir um papel específico, consulte o protocolo correspondente antes de executar a missão. A Direção e o STATUS são compartilhados; os protocolos não substituem a evidência vigente.
+
 | Papel | Mandato | Limite |
 |---|---|---|
 | Direção Executiva | Estratégia, prioridades, governança, pareceres, coordenação e checkpoint | Não substitui validação especializada nem autorização do proprietário |
