@@ -52,6 +52,7 @@ test('atalhos diretos, fontes recolhíveis e navegação sequencial no leitor', 
   await page.getByRole('button', { name: 'Síntese', exact: true }).click();
   await footer.getByRole('button', { name: /Unidade anterior/ }).click();
   await expect(page.locator('[id="CE-GEO-02--inicio"]')).toBeFocused();
+  await page.getByRole('button', { name: 'Início', exact: true }).click();
   await page.getByRole('button', { name: 'Questões FCC', exact: true }).click();
   const dialog = page.getByRole('dialog', { name: 'Personalizar sessão de estudo' });
   await expect(dialog.getByRole('heading', { name: cartography.titulo })).toBeVisible();
