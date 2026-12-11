@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from 'react';
-import { experimentKey } from './experiment';
+import { editionKey } from './experiment';
 import { useStudy } from './study';
 
 export const profileNames = { standard: 'Padrão', dark: 'Escuro', comfort: 'Conforto' } as const;
@@ -20,11 +20,18 @@ export const behavior = {
 };
 export type VisualKey = keyof typeof standard;
 export type BehaviorKey = keyof typeof behavior;
-const storageKey = experimentKey('preferences');
+const storageKey = editionKey('preferences', 'soaprender.visual.v1');
 const media = typeof window !== 'undefined' ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 let memory = '{}';
 function read() {
-  try { return localStorage.getItem(storageKey) ?? memory; } catch { return memory; }
+  try {
+    const saved = localStorage.getItem(storageKey);
+    if (saved !== null || memory !== '{}') return saved ?? memory;
+    const legacySize = localStorage.getItem(editionKey('soaprender.layout.reader-size'));
+    if (legacySize === 'large') return '{"size":"22"}';
+    if (legacySize === 'compact') return '{"size":"17"}';
+    return memory;
+  } catch { return memory; }
 }
 function decode(raw: string): Record<string, string> {
   try {

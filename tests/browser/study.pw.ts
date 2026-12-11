@@ -29,8 +29,8 @@ test('duas abas preservam o histórico v1 e serializam tentativas e preferência
   test.setTimeout(60_000);
   const legacy: UserProgress = { version: 1, appearance: 'light', intensity: 'focus', streakFreezes: 0, attempts: [{ itemId: 'CE-GEO-01-Q001', at: 1000, rating: 'good', wasRecovery: false }] };
   await context.addInitScript(progress => {
-    if (!localStorage.getItem('de-v1.4:soaprender.progress.v1')) {
-      localStorage.setItem('de-v1.4:soaprender.progress.v1', JSON.stringify(progress));
+    if (!localStorage.getItem('soaprender.progress.v1')) {
+      localStorage.setItem('soaprender.progress.v1', JSON.stringify(progress));
     }
   }, legacy);
 

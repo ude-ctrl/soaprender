@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { z } from 'zod';
 import { catalog } from '../content/catalog';
-import { experimentKey } from './experiment';
+import { editionKey } from './experiment';
 
-const key = experimentKey('view');
+const key = editionKey('view', 'soaprender.view.v1');
 const viewSchema = z.object({
   page: z.enum(['home', 'map', 'unit', 'review', 'performance', 'exam', 'settings']),
   unitId: z.string(), discipline: z.string(), immersive: z.boolean(), scrollY: z.number().nonnegative(),

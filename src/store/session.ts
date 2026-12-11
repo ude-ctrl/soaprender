@@ -1,4 +1,4 @@
-import { experimentKey } from './experiment';
+import { editionKey } from './experiment';
 import { useRef, useState } from 'react';
 import { z } from 'zod';
 import { catalog, type Item } from '../content/catalog';
@@ -32,7 +32,7 @@ const sessionSchema = z.object({
 export type PracticeSession = z.infer<typeof sessionSchema>;
 export type Draft = z.infer<typeof draftSchema>;
 export const emptyDraft: Draft = { answer: null, excluded: [], confidence: 'think' };
-const storageKey = experimentKey('soaprender.practice.v1');
+const storageKey = editionKey('soaprender.practice.v1');
 const checkpointsSchema = z.object({
   active: z.string().optional(),
   saved: z.record(z.string(), sessionSchema),

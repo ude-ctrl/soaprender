@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, CalendarClock, ChartNoAxesCombined, BookOpen, ChevronRight, FileText, Flame, House, Layers3, ListChecks, Map, Moon, PanelLeftClose, PanelLeftOpen, Settings2, Sun, Zap } from 'lucide-react';
 import { catalog, type Item } from './content/catalog';
 import { mastery, reviewIndex, reviewQueue, stats } from './engine/progress';
+import { experimental } from './store/experiment';
 import { useStudy } from './store/study';
 import { useSessionCheckpoints, type Page } from './store/session';
 import { Contours } from './components/EditorialArt';
@@ -191,7 +192,7 @@ export default function App() {
         </div>
       </header>
       <main id="main-content" tabIndex={-1} className={reading ? 'site-main reader-main' : session ? 'site-main practice-main' : 'site-main'}>
-        <p className="environment-note">Edição experimental <span>· DE v1.4</span></p>
+        {experimental && <p className="environment-note">Edição experimental <span>· DE v1.4</span></p>}
         {immersive && <FocusNavigation onTheory={resumeTheory}
           onSelect={openNavigation} />}
         {session && <p className="search-session-note muted">Saia da sessão para buscar conteúdo.</p>}

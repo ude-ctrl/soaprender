@@ -1,4 +1,4 @@
-import { experimentKey } from './experiment';
+import { editionKey } from './experiment';
 import { create } from 'zustand';
 import { initialProgress, resetUnit, type StudyAttempt, type UserProgress } from '../engine/progress';
 import { IndexedProgressRepository, LocalStorageAdapter, type ProgressRepository } from '../engine/storage';
@@ -53,11 +53,11 @@ export function createStudyStore(repository: ProgressRepository, notify: () => v
 }
 
 const channel = typeof window !== 'undefined' && typeof BroadcastChannel !== 'undefined'
-  ? new BroadcastChannel(experimentKey('soaprender-progress')) : undefined;
+  ? new BroadcastChannel(editionKey('soaprender-progress')) : undefined;
 const repository = typeof window !== 'undefined' ? new IndexedProgressRepository(window.indexedDB, new LocalStorageAdapter({
-  getItem: key => window.localStorage.getItem(experimentKey(key)),
-  setItem: (key, value) => window.localStorage.setItem(experimentKey(key), value),
-}), experimentKey('soaprender-progress')) : undefined;
+  getItem: key => window.localStorage.getItem(editionKey(key)),
+  setItem: (key, value) => window.localStorage.setItem(editionKey(key), value),
+}), editionKey('soaprender-progress')) : undefined;
 
 export const useStudy = createStudyStore(repository!, () => channel?.postMessage('changed'));
 if (typeof window !== 'undefined') {

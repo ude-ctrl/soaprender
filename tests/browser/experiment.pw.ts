@@ -83,7 +83,8 @@ test('experimento ignora progresso, layout e sessão da origem estável', async 
     sessionStorage.setItem('soaprender.practice.v1','sentinela');
     localStorage.setItem('soaprender.layout.navigation','true');
   });
-  await page.goto('/');
+  await page.goto('http://127.0.0.1:4178/');
+  await expect(page.locator('.environment-note')).toBeVisible();
   await expect(page.locator('html')).toHaveAttribute('data-profile','standard');
   await expect(button(page, 'Recolher menu lateral')).toBeVisible();
   await button(page,'Flashcards').click();
@@ -91,4 +92,19 @@ test('experimento ignora progresso, layout e sessão da origem estável', async 
   await page.getByRole('button',{name:/^Bom em /}).click();
   expect(await page.evaluate(() => sessionStorage.getItem('soaprender.practice.v1'))).toBe('sentinela');
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('soaprender.progress.v1')!).attempts)).toEqual([]);
+});
+
+test('edição de produção conserva o tamanho legado e aceita uma nova escolha', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('soaprender.layout.reader-size', 'large');
+    localStorage.setItem('de-v1.4:preferences', '{"size":"16"}');
+  });
+  await page.goto('/');
+  await expect(page.locator('.environment-note')).toHaveCount(0);
+  await expect(page.locator('html')).toHaveAttribute('data-size', '22');
+  await button(page, 'Ajustes').click();
+  await button(page, 'Padrão').click();
+  await page.reload();
+  await expect(page.locator('html')).toHaveAttribute('data-size', '18');
+  expect(await page.evaluate(() => localStorage.getItem('soaprender.layout.reader-size'))).toBe('large');
 });

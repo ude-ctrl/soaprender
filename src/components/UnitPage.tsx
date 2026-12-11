@@ -8,7 +8,7 @@ import type { Unit } from '../content/schema';
 import { useStudy } from '../store/study';
 import { Editorial, Prose, Summary, Theory } from './Content';
 import { useImmersion, usePreference } from './LayoutControls';
-import { experimentKey } from '../store/experiment';
+import { editionKey } from '../store/experiment';
 import { Confirm } from './Settings';
 import { FontSizeShortcut } from './VisualControls';
 
@@ -17,7 +17,7 @@ export function UnitPage({ unit, score, onBack, onPractice, immersive, onImmersi
   immersive: boolean; onImmersion: (active: boolean) => void;
   intent?: { unitId: string; sectionId?: string; nonce: number } | null;
 }) {
-  const tabKey = experimentKey('reader-tab.' + unit.topico_id);
+  const tabKey = editionKey('reader-tab.' + unit.topico_id, 'soaprender.reader-tab.' + unit.topico_id);
   const [tab, setTab] = useState<'theory' | 'summary'>(() => {
     try { return sessionStorage.getItem(tabKey) === 'summary' ? 'summary' : 'theory'; }
     catch { return 'theory'; }
