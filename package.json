@@ -13,7 +13,10 @@
     "build": "vite build",
     "build:experiment": "vite build --mode experiment --outDir dist-experiment",
     "preview": "vite preview",
-    "test:browser": "playwright test"
+    "test:browser": "playwright test",
+    "build:pedagogy": "vite build --config vite.pedagogy.config.ts",
+    "preview:pedagogy": "vite preview --config vite.pedagogy.config.ts",
+    "test:pedagogy": "playwright test --config playwright.pedagogy.config.ts"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^5.3.0",

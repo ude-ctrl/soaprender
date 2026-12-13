@@ -87,3 +87,7 @@ A auditoria científica do acervo segue pendente. Sincronização entre disposit
 ## Missão 007 — avaliação experimental DE v1.4
 
 O PR #25 integrou as correções CA v0.2 à base publicada `e280bb8`. A homologação científica permanece com o CA. O refinamento DE v1.4 está em avaliação na branch experimental. O relatório reúne o build navegável, os testes, as evidências visuais e o ensaio de restauração. [Abrir entrega da Missão 007](experimento-de-v1.4/README.md)
+
+## EE-PEDAGOGIA — EI-EE-PED-001 v0.2 (branch experimental)
+
+Implementação experimental aprovada pela Direção, isolada de Geografia e sem autorização de merge/deploy. [Checkpoint técnico e execução local](ei-ee-ped-001/README.md). Acervo CA L08: 40 unidades, 880 itens. Homologação funcional e verificações de compatibilidade/acessibilidade remanescentes não equivalem a publicação.
