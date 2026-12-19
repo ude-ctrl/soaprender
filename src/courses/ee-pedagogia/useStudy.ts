@@ -1,7 +1,7 @@
 import {useEffect,useState,useRef} from 'react';
 import {z} from 'zod';
 import {historyRepo, namespace, defaultPrefs, prefsSchema, readLocal, type Attempt, type Prefs, type Session, sessionSchema,newDraft} from './state';
-import type {Item,Kind} from './catalog';
+import {curriculum,type Item,type Kind} from './catalog';
 const sessionsSchema=z.record(z.string(),sessionSchema);
 export function useStudy(){
  const [attempts,setAttempts]=useState<Attempt[]>([]),[ready,setReady]=useState(false),[error,setError]=useState('');
@@ -23,7 +23,7 @@ export function useStudy(){
  }
  function preferences(p:Prefs){try{localStorage.setItem(namespace+'prefs',JSON.stringify(p));setPrefs(p);setError('')}catch{setError('Preferências não foram salvas.');}}
  function save(key:string,s:Session|undefined){setSessions(old=>{const next={...old};if(s)next[key]=s;else delete next[key];try{sessionStorage.setItem(namespace+'sessions',JSON.stringify(next))}catch{setError('Rascunho não foi salvo.')}return next})}
- function start(key:string,items:Item[],kind:Kind,recovery=false){if(!items.length)return; if(!sessions[key])save(key,{kind,ids:items.map(i=>i.id),index:0,recovery,draft:newDraft(items[0].id)});}
+ function start(key:string,items:Item[],kind:Kind,recovery=false){items=items.filter(i=>curriculum.items.has(i.id));if(!items.length)return; if(!sessions[key])save(key,{kind,ids:items.map(i=>i.id),index:0,recovery,draft:newDraft(items[0].id)});}
  function markRead(id:string){setLast(id);try{localStorage.setItem(namespace+'last',JSON.stringify(id))}catch{setError('Posição não salva.')}}
  return {attempts,ready,error,prefs,preferences,sessions,save,start,last,markRead,change,record:(a:Attempt)=>change(current=>current.some(x=>x.submissionId===a.submissionId)?current:[...current,a])};
 }

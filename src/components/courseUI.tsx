@@ -1,10 +1,10 @@
 import { createContext, useContext, type ComponentType } from 'react';
-import { catalog } from '../content/catalog';
+import { catalog as original, curriculum as catalog } from '../content/catalog';
 import { getStudyIndex } from '../content/studyIndex';
 import { editionKey } from '../store/experiment';
 import { Cartography, Contours } from './EditorialArt';
 
-type CourseCatalog = Pick<typeof catalog, 'disciplines' | 'items' | 'units'> & {
+type CourseCatalog = { archive?:ReadonlyMap<string,{kind:string; unit:{topico_id:string}}> } & Pick<typeof catalog, 'disciplines' | 'items' | 'units'> & {
   bundle: Pick<typeof catalog.bundle, 'unidades' | 'resumo_cobertura'>;
 };
 export type CourseUI = {
@@ -19,6 +19,6 @@ export type CourseUI = {
   reset?: (unitId: string) => Promise<boolean>;
   vfCount?: (unitId: string) => number;
 };
-const geographical: CourseUI = {catalog, name:'Professor de Geografia', Art:Cartography, RailArt:Contours, index:getStudyIndex, key:editionKey};
+const geographical: CourseUI = {catalog:import.meta.env.VITE_PEDAGOGY ? catalog : {...catalog, archive:original.items}, name:'Professor de Geografia', Art:Cartography, RailArt:Contours, index:getStudyIndex, key:editionKey};
 export const CourseUIContext = createContext<CourseUI>(geographical);
 export const useCourseUI = () => useContext(CourseUIContext);

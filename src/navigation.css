@@ -37,3 +37,8 @@ dialog.practice-selector { position: fixed; inset: 0; margin: auto; width: min(4
 .unit-continuation-nav { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 9px; }
 .unit-continuation-nav button { background: transparent; border: 0; }
 .unit-continuation-nav .unit-next { justify-content: flex-end; text-align: right; }
+
+.guidance-mobile { display:none }
+@media (max-width: 639px) {
+  .guidance-mobile { display:block; min-height:44px; color:var(--accent); text-decoration:underline }
+}

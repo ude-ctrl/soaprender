@@ -14,7 +14,8 @@
     "build:experiment": "vite build --mode experiment --outDir dist-experiment",
     "preview": "vite preview",
     "test:browser": "playwright test",
-    "build:pedagogy": "vite build --config vite.pedagogy.config.ts",
+    "build:pedagogy": "npm run build:homologation",
+    "build:homologation": "npm run build:experiment && vite build --config vite.pedagogy.config.ts && node scripts/assemble-preview.mjs",
     "preview:pedagogy": "vite preview --config vite.pedagogy.config.ts",
     "test:pedagogy": "playwright test --config playwright.pedagogy.config.ts"
   },

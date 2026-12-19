@@ -9,17 +9,17 @@ type Catalog = ReturnType<typeof useCourseUI>['catalog'];
 const orderedDisciplines = (catalog: Catalog) => [...catalog.disciplines].sort((a, b) => b.weight - a.weight);
 
 function coverage(catalog: Catalog, reviews: Reviews) {
-  return new Set([...reviews.keys()].map(id => catalog.items.get(id)?.unit.topico_id));
+  return new Set([...reviews.keys()].map(id => (catalog.archive??catalog.items).get(id)?.unit.topico_id));
 }
 
 function performance(catalog: Catalog, reviews: Reviews, attempts: readonly StudyAttempt[]) {
   const latest = new Map<string, StudyAttempt>();
   for (const attempt of attempts) {
-    if (catalog.items.get(attempt.itemId)?.kind !== 'question') continue;
+    if ((catalog.archive??catalog.items).get(attempt.itemId)?.kind !== 'question') continue;
     if ((latest.get(attempt.itemId)?.at ?? -1) <= attempt.at) latest.set(attempt.itemId, attempt);
   }
   const correct = [...latest.values()].filter(attempt => attempt.rating !== 'again').length;
-  const evidence = [...latest.keys()].reduce((sum, id) => sum + (reviews.get(id)?.evidence ?? 0), 0);
+  const evidence = [...latest.keys()].filter(id=>catalog.items.has(id)).reduce((sum, id) => sum + (reviews.get(id)?.evidence ?? 0), 0);
   return { answered: latest.size, correct, accuracy: latest.size >= 5 ? Math.round(100 * correct / latest.size) : null,
     domain: Math.round(100 * evidence / catalog.bundle.resumo_cobertura.total_questoes) };
 }
@@ -174,7 +174,7 @@ export function PerformancePage({ reviews, attempts, onDiscipline }: {
 }) {
   const {catalog} = useCourseUI();
   const priority = orderedDisciplines(catalog);
-  const questionCount = catalog.bundle.resumo_cobertura.total_questoes;
+  const questionCount = [...(catalog.archive??catalog.items).values()].filter(i=>i.kind==='question').length;
   const scores = performance(catalog, reviews, attempts);
   return <div className="standard-page">
     <header className="page-heading"><h1>Desempenho</h1>
@@ -185,7 +185,7 @@ export function PerformancePage({ reviews, attempts, onDiscipline }: {
       <div><dt>Domínio estimado</dt><dd>{scores.domain}%</dd></div>
       <div><dt>Acurácia</dt><dd>{scores.accuracy === null ? 'Amostra insuficiente' : `${scores.accuracy}%`}</dd></div>
     </dl>
-    <p className="muted metric-note">Acurácia usa a última resposta de cada questão, a partir de cinco questões distintas. O domínio considera as evidências de todas as questões da trilha.</p>
+    <p className="muted metric-note">Acurácia usa a última resposta de cada questão, a partir de cinco questões distintas. O histórico inclui itens de orientação. O domínio curricular considera apenas as {catalog.bundle.resumo_cobertura.total_questoes} questões elegíveis para prática.</p>
     <h2>Evidências por disciplina</h2>
     <ul className="performance-list">{priority.map(discipline => {
       const questions = discipline.unidades.flatMap(topic => catalog.units.get(topic.id)?.questoes ?? []);

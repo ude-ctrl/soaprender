@@ -1,0 +1,846 @@
+[
+  {
+    "ref": "COR-001",
+    "unit": "CG-POR-04",
+    "id": "CG-POR-04",
+    "kind": "unidade",
+    "changes": [
+      [
+        "teoria_md",
+        "# 1. Classes e funções sintáticas\n\nClasse gramatical descreve a natureza da palavra; função sintática descreve o papel no enunciado. Em \"A professora atenta revisou os mapas\", professora é substantivo e núcleo do sujeito; atenta é adjetivo e adjunto adnominal. Em \"A professora ficou atenta\", atenta funciona como predicativo do sujeito. A classe permanece, a função muda.\n\nSujeito é termo com o qual o verbo normalmente estabelece concordância; pode estar expresso, elíptico ou indeterminado. Oração sem sujeito ocorre, por exemplo, com haver existencial. Predicado contém o que se declara; o verbo pode exigir complementos ou ligar sujeito a predicativo. Objeto direto não exige preposição em sua construção típica; indireto é regido por preposição. Complemento nominal completa nome, adjetivo ou advérbio; adjunto adnominal caracteriza, delimita ou determina substantivo.\n\n# 2. Pronomes e referenciação\n\nPronomes pessoais retos exercem frequentemente função de sujeito; oblíquos desempenham diversas funções. O, a, os, as substituem objetos diretos; lhe, lhes frequentemente representam complementos indiretos pessoais, como em \"Entreguei-lhe a ficha\". Há usos possessivos de lhe e regências que não admitem essa substituição; examine o verbo e o contexto.\n\nApós r, s ou z, as formas o/a sofrem adaptação com supressão da consoante: analisar + o = analisá-lo; fiz + a = fi-la. Após terminação nasal, usam-se no/na: puseram-nos (os mapas). Me, te, nos e vos podem exercer função direta ou indireta conforme o verbo.\n\nPronome relativo retoma antecedente e desempenha função na subordinada: \"O mapa que li\" (objeto direto de li). Conjunção integrante introduz oração substantiva sem retomar antecedente: \"Sei que leu\". Cujo expressa relação possessiva, concorda com o termo seguinte e não admite artigo após si: \"a autora cujos livros li\". Onde é relativo de lugar; aonde pressupõe regência com a. Onde corresponde a em que em referência locativa; aonde corresponde a a que quando a construção exige a preposição a. Compare a cidade onde moro, a cidade aonde vou e a cidade de onde vim.\n\n# 3. Colocação pronominal na escrita formal\n\nPróclise antecede o verbo: \"Não me avisaram\"; \"Quando me avisaram, saí\". Negação, relativos, certas conjunções e outros elementos favorecem ou exigem próclise na norma escrita. Com advérbio sem pausa: \"Sempre se dedicou\". Ênclise sucede o verbo: \"Avisaram-me\"; \"Entregue-me a ficha\". Mesóclise ocorre em certos futuros sem atrator: \"Entregar-lhe-ei\". Com sujeito expresso, a colocação pode variar: \"Ele me informou\" é corrente e aceita na escrita brasileira.\n\nA tradição normativa evita iniciar período formal com pronome átono. Isso não torna a construção coloquial \"Me disseram\" inexistente ou sem gramática. Em locuções, há possibilidades de colocação que dependem de atratores, forma verbal e norma adotada: \"Não lhe posso dizer\"; \"Não posso dizer-lhe\". Não se usa ênclise direta ao particípio.\n\n# 4. Flexão nominal\n\nSubstantivos e adjetivos podem flexionar gênero e número. Alguns substantivos têm gênero gramatical fixo; outros distinguem gênero por artigo (o/a estudante). Adjetivos concordam conforme a construção. Em compostos, observe classe dos componentes e relação semântica: guarda-chuvas, sextas-feiras, couves-flores, pés-de-moleque, vice-diretores. Há plurais admitidos em mais de uma forma; não use uma regra única para qualquer composto.\n\nGrau pode ser expresso morfologicamente (belíssimo) ou por construções sintáticas (muito belo). Diminutivos podem expressar afeto, tamanho ou ironia. Em \"um probleminha\", o efeito depende do contexto.\n\n# 5. Flexão verbal e formas irregulares\n\nVerbos flexionam pessoa, número, tempo e modo. Formas nominais: infinitivo, gerúndio e particípio. O infinitivo pode ser pessoal em construções como \"Para os alunos estudarem\"; a escolha entre flexão e não flexão depende da estrutura e da clareza do sujeito.\n\n| Família | Exemplo |\n|---|---|\n| ter | mantive, mantiveram, mantêm |\n| vir | interveio, intervierem, intervêm |\n| ver | viu, previu, se vir, se previr |\n| pôr | pôs, propôs, se puser, se propuser |\n\n\"Se ele vir o mapa\" é futuro do subjuntivo de ver. \"Se ele vier à escola\" é de vir. \"Se ele revir os dados\" é futuro do subjuntivo de rever. Não confunda infinitivo com futuro do subjuntivo irregular.\n\n# 6. Análise aplicada\n\nEm \"As planilhas que me enviaram foram revisadas\", planilhas é núcleo do sujeito da principal; que retoma planilhas e funciona como objeto direto de enviaram; me é complemento indireto; foram revisadas é construção passiva. Para analisar, separe as orações e localize verbos, sujeito, complementos e referentes.\n\nRecuperação: diferencie classe e função; substitua objetos por pronomes; explique cuja concordância; compare próclise, ênclise e mesóclise; flexione intervir, prever e propor.",
+        "# 1. Classes e funções sintáticas\n\nClasse gramatical descreve a natureza da palavra; função sintática descreve o papel no enunciado. Em \"A professora atenta revisou os mapas\", professora é substantivo e núcleo do sujeito; atenta é adjetivo e adjunto adnominal. Em \"A professora ficou atenta\", atenta funciona como predicativo do sujeito. A classe permanece, a função muda.\n\nSujeito é termo com o qual o verbo normalmente estabelece concordância; pode estar expresso, elíptico ou indeterminado. Oração sem sujeito ocorre, por exemplo, com haver existencial. Predicado contém o que se declara; o verbo pode exigir complementos ou ligar sujeito a predicativo. Objeto direto não exige preposição em sua construção típica; indireto é regido por preposição. Complemento nominal completa nome, adjetivo ou advérbio; adjunto adnominal caracteriza, delimita ou determina substantivo.\n\n# 2. Pronomes e referenciação\n\nPronomes pessoais retos exercem frequentemente função de sujeito; oblíquos desempenham diversas funções. O, a, os, as substituem objetos diretos; lhe, lhes frequentemente representam complementos indiretos pessoais, como em \"Entreguei-lhe a ficha\". Há usos possessivos de lhe e regências que não admitem essa substituição; examine o verbo e o contexto.\n\nApós r, s ou z, as formas o/a sofrem adaptação com supressão da consoante: analisar + o = analisá-lo; fiz + a = fi-la. Após terminação nasal, usam-se no/na: puseram-nos (os mapas). Me, te, nos e vos podem exercer função direta ou indireta conforme o verbo.\n\nPronome relativo retoma antecedente e desempenha função na subordinada: \"O mapa que li\" (objeto direto de li). Conjunção integrante introduz oração substantiva sem retomar antecedente: \"Sei que leu\". Cujo expressa relação possessiva, concorda com o termo seguinte e não admite artigo após si: \"a autora cujos livros li\". Onde é relativo de lugar; aonde pressupõe regência com a. Onde corresponde a em que em referência locativa; aonde corresponde a a que quando a construção exige a preposição a. Compare a cidade onde moro, a cidade aonde vou e a cidade de onde vim.\n\n# 3. Colocação pronominal na escrita formal\n\nPróclise antecede o verbo: \"Não me avisaram\"; \"Quando me avisaram, saí\". Negação, relativos, certas conjunções e outros elementos favorecem ou exigem próclise na norma escrita. Com advérbio sem pausa: \"Sempre se dedicou\". Ênclise sucede o verbo: \"Avisaram-me\"; \"Entregue-me a ficha\". Mesóclise ocorre em certos futuros sem atrator: \"Entregar-lhe-ei\". Com sujeito expresso, a colocação pode variar: \"Ele me informou\" é corrente e aceita na escrita brasileira.\n\nA tradição normativa evita iniciar período formal com pronome átono. Isso não torna a construção coloquial \"Me disseram\" inexistente ou sem gramática. Em locuções, há possibilidades de colocação que dependem de atratores, forma verbal e norma adotada: \"Não lhe posso dizer\"; \"Não posso dizer-lhe\". Não se usa ênclise direta ao particípio.\n\n# 4. Flexão nominal\n\nSubstantivos e adjetivos podem flexionar gênero e número. Alguns substantivos têm gênero gramatical fixo; outros distinguem gênero por artigo (o/a estudante). Adjetivos concordam conforme a construção. Em compostos e locuções substantivas, observe a classe dos componentes e a relação semântica: guarda-chuvas, sextas-feiras, couves-flores, pés de moleque, vice-diretores. Pé de moleque (doce), na ortografia brasileira, escreve-se sem hífen; no plural, pés de moleque. Há compostos com mais de um plural admitido, por exemplo couves-flores e couves-flor; não aplique uma regra única a todos os casos.\n\nGrau pode ser expresso morfologicamente (belíssimo) ou por construções sintáticas (muito belo). Diminutivos podem expressar afeto, tamanho ou ironia. Em \"um probleminha\", o efeito depende do contexto.\n\n# 5. Flexão verbal e formas irregulares\n\nVerbos flexionam pessoa, número, tempo e modo. Formas nominais: infinitivo, gerúndio e particípio. O infinitivo pode ser pessoal em construções como \"Para os alunos estudarem\"; a escolha entre flexão e não flexão depende da estrutura e da clareza do sujeito.\n\n| Família | Exemplo |\n|---|---|\n| ter | mantive, mantiveram, mantêm |\n| vir | interveio, intervierem, intervêm |\n| ver | viu, previu, se vir, se previr |\n| pôr | pôs, propôs, se puser, se propuser |\n\n\"Se ele vir o mapa\" é futuro do subjuntivo de ver. \"Se ele vier à escola\" é de vir. \"Se ele revir os dados\" é futuro do subjuntivo de rever. Não confunda infinitivo com futuro do subjuntivo irregular.\n\n# 6. Análise aplicada\n\nEm \"As planilhas que me enviaram foram revisadas\", planilhas é núcleo do sujeito da principal; que retoma planilhas e funciona como objeto direto de enviaram; me é complemento indireto; foram revisadas é construção passiva. Para analisar, separe as orações e localize verbos, sujeito, complementos e referentes.\n\nRecuperação: diferencie classe e função; substitua objetos por pronomes; explique cuja concordância; compare próclise, ênclise e mesóclise; flexione intervir, prever e propor."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-002",
+    "unit": "CG-POR-04",
+    "id": "CG-POR-04-Q004",
+    "kind": "questoes",
+    "changes": [
+      [
+        "enunciado",
+        "Assinale a alternativa em que o plural dos substantivos compostos está INTEIRAMENTE correto.",
+        "Assinale a alternativa em que o plural dos substantivos compostos ou das locuções substantivas está INTEIRAMENTE correto na ortografia brasileira (pé de moleque no sentido de doce)."
+      ],
+      [
+        "alternativas.B",
+        "guardas-chuvas, couve-flores, pé-de-moleques.",
+        "guardas-chuvas, couve-flores, pé de moleques."
+      ],
+      [
+        "alternativas.E",
+        "guarda-chuvas, couves-flores, pés-de-moleque.",
+        "guarda-chuvas, couves-flores, pés de moleque."
+      ],
+      [
+        "justificativa_gabarito",
+        "'Guarda' (verbo) + substantivo → só o 2º varia ('guarda-chuvas'); substantivo + substantivo → ambos variam ('couves-flores'); ligados por preposição → só o 1º varia ('pés-de-moleque').",
+        "E. Guarda-chuva tem primeiro componente verbal invariável: guarda-chuvas. Couves-flores é um plural admitido de couve-flor (também se registra couves-flor). Na locução pé de moleque, no sentido de doce, escreve-se sem hífen e flexiona-se pé: pés de moleque. Não se deve generalizar a flexão de dois substantivos para todos os compostos."
+      ],
+      [
+        "analise_distratores.B",
+        "Erros nos três.",
+        "Guardas-chuvas, couve-flores e pé de moleques não correspondem às formas adequadas neste contexto: guarda-chuvas, couves-flores (também couves-flor) e pés de moleque."
+      ],
+      [
+        "analise_distratores.D",
+        "'Guarda-roupas' (verbo não varia); 'amores-perfeitos'.",
+        "O plural de guarda-roupa é guarda-roupas, pois o primeiro elemento verbal não varia. Esse erro já invalida D."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-003",
+    "unit": "CG-POR-04",
+    "id": "CG-POR-04-FC005",
+    "kind": "flashcards",
+    "changes": [
+      [
+        "frente",
+        "Qual o plural de 'guarda-chuva', 'beija-flor' e 'pé-de-moleque'?",
+        "Qual o plural de 'guarda-chuva', 'beija-flor' e 'pé de moleque' (doce)?"
+      ],
+      [
+        "verso",
+        "'Guarda-chuvas', 'beija-flores' (verbo é invariável) e 'pés-de-moleque' (com preposição, só o 1º varia).",
+        "Guarda-chuvas e beija-flores (primeiro elemento verbal invariável); pés de moleque (locução com preposição, sem hífen na ortografia brasileira, flexiona-se pé)."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-007",
+    "unit": "CG-POR-04",
+    "id": "CG-POR-04-EXP-Q006",
+    "kind": "questoes",
+    "changes": [
+      [
+        "alternativas.D",
+        "pés-de-moleques.",
+        "pé de moleques."
+      ],
+      [
+        "analise_distratores.D",
+        "Pés-de-moleque.",
+        "No sentido de doce, escreve-se pé de moleque, sem hífen. O plural é pés de moleque."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-008",
+    "unit": "CG-GHM-06",
+    "id": "CG-GHM-06-Q005",
+    "kind": "questoes",
+    "changes": [
+      [
+        "enunciado",
+        "Qual importante centro urbano do leste maranhense foi tomado pelas forças rebeldes durante a Balaiada (1839) e posteriormente retomado pelo comando imperial de Luís Alves de Lima e Silva?",
+        "Qual importante centro urbano e comercial do leste maranhense foi ocupado pelos rebeldes da Balaiada em 1839?"
+      ],
+      [
+        "justificativa_gabarito",
+        "Caxias foi importante centro urbano e comercial ocupado pelos rebeldes em 1839; a atuação de Luís Alves de Lima e Silva na repressão relaciona-se ao título de Barão de Caxias, concedido posteriormente.",
+        "Caxias foi um importante centro urbano e comercial ocupado pelos rebeldes em 1839. Distinga a recuperação local da cidade da atuação de Luís Alves de Lima e Silva no comando da repressão ao movimento. A associação entre Caxias e a Balaiada não depende de atribuir a retomada da cidade diretamente a ele."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-010",
+    "unit": "CE-GEO-07",
+    "id": "CE-GEO-07",
+    "kind": "unidade",
+    "changes": [
+      [
+        "teoria_md",
+        "# 1. Espaço agrário e relações de produção\n\nO pão que chega à mesa conecta terras cultivadas, trabalhadores, máquinas, moinhos, crédito, transporte e comércio. A Geografia Agrária estuda como a terra é apropriada, como se organiza o trabalho, como se produz e para quem se destina a produção. Espaço rural é mais amplo que agricultura: inclui moradia, serviços, conservação, turismo e diversas atividades.\n\nA agricultura desenvolveu-se em diferentes regiões e épocas, com domesticação de plantas e animais e transformação de paisagens. Sistemas coloniais de produção para exportação articularam terras, trabalho compulsório, comércio e poder. A industrialização ampliou mercados de insumos e alimentos, sem eliminar as formas anteriores de produção. Não existe uma sequência obrigatória de agricultura tradicional para moderna.\n\nEstrutura fundiária descreve distribuição e organização da posse e propriedade da terra. Relações de produção dizem respeito à organização do trabalho, controle dos meios de produção, apropriação do produto e distribuição da renda. Uma mesma cultura pode envolver agricultores familiares, arrendatários, cooperativas, assalariados e empresas. Arrendamento é cessão de uso da terra mediante remuneração; parceria envolve repartição de resultados e riscos nas condições contratuais. Trabalho familiar e comercialização podem coexistir.\n\nPergunte sempre: quem controla a terra, como produz, quem trabalha, onde vende e quais relações territoriais resultam?\n\n# 2. Intensidade, rendimento e sistemas agrícolas\n\nIntensivo e extensivo são conceitos relativos ao uso dos fatores de produção por área, não rótulos automáticos pelo tamanho da fazenda. Uma horticultura pequena com muito trabalho por hectare pode ser intensiva em trabalho; uma lavoura mecanizada pode ser intensiva em capital, mas com pouco trabalho por hectare. O rendimento depende do sistema, da cultura e das condições locais.\n\n| Indicador | Significado |\n|---|---|\n| Produção | Quantidade total obtida |\n| Produtividade da terra | Produção dividida pela área de referência |\n| Produtividade do trabalho | Produção por unidade de trabalho |\n| Intensidade | Quantidade de insumos, trabalho ou capital por área, conforme o critério |\n\nUma área de 20 hectares produz 80 toneladas: rendimento de 4 t/ha. Outra de 100 hectares produz 300 toneladas: 3 t/ha. A segunda produz mais, mas rende menos por hectare. Para avaliar eficiência econômica ou ambiental, seriam necessários custos, preços, água, energia e outros dados.\n\nIntensificação não garante sustentabilidade: pode reduzir a necessidade de área por unidade produzida, mas também estimular expansão quando os lucros e a demanda aumentam. Extensivo não significa necessariamente atrasado; pastoreio adaptado a condições áridas, por exemplo, pode exigir baixa lotação para evitar degradação.\n\n# 3. Sistemas tradicionais e especialização regional\n\n| Sistema ou expressão | Características frequentes | Cuidado |\n|---|---|---|\n| Cultivo itinerante/coivara | Cultivo por período limitado, seguido de pousio | Tempo de recuperação depende do contexto ecológico |\n| Jardinagem asiática | Pequenas parcelas, uso intensivo de trabalho e, em muitos casos, irrigação | Não se reduz a terraços nem ocorre em toda Ásia |\n| Plantation histórica | Grande propriedade, especialização para exportação, coerção laboral em contextos coloniais | Não equivale a toda agricultura comercial moderna |\n| Pastoreio móvel | Deslocamento de rebanhos segundo disponibilidade de água e pastagens | Pode ser adaptado à sazonalidade |\n| Belts | Especialização agrícola regional | Limites e culturas mudam com mercados e técnica |\n\nCoivara é uma prática de manejo envolvendo corte e queima em determinados sistemas agrícolas. O pousio pode permitir recomposição da vegetação e fertilidade, dependendo da duração e intensidade de uso. Não confunda manejo tradicional com qualquer desmatamento por fogo.\n\nA agricultura de jardinagem, expressão didática, ilustra formas de uso intensivo de pequenas áreas, frequentemente com arroz irrigado em partes da Ásia. A monocultura de exportação colonial ligou economias a mercados externos, com exploração de trabalhadores e concentração fundiária. Hoje há sistemas de monocultura em escalas variadas, com relações de trabalho diferentes das coloniais.\n\nA especialização resulta de condições naturais, infraestrutura, técnica, história e preços. A disponibilidade de solo e clima favoráveis não determina por si só a localização de uma cultura.\n\n# 4. Revolução Verde e modernização desigual\n\nA Revolução Verde difundiu variedades melhoradas de alto rendimento, especialmente de trigo e arroz, associadas a fertilizantes, irrigação, proteção de plantas, pesquisa, crédito e assistência técnica. A mecanização acompanhou processos de modernização agrícola, com intensidade variável. O núcleo histórico da Revolução Verde não deve ser confundido com transgenia contemporânea: melhoramento convencional e híbridos existiam antes dos organismos geneticamente modificados.\n\nVariedades responsivas a insumos podem aumentar rendimentos quando água, nutrientes e manejo são adequados. Esse ganho não é automático em qualquer ambiente. A difusão depende de acesso à terra, financiamento, extensão rural, mercados e infraestrutura. A produção pode crescer sem resolver a fome, que depende também de acesso, renda e distribuição.\n\nOs efeitos sociais são heterogêneos. Em estruturas fundiárias concentradas, crédito e máquinas podem favorecer produtores com mais recursos e modificar empregos, estimulando deslocamentos populacionais. No Brasil, modernização conservadora é uma interpretação da expansão das forças produtivas sem redistribuição equivalente da terra. Não significa que todo agricultor familiar tenha sido excluído.\n\nRiscos ambientais incluem erosão, contaminação, salinização quando irrigação e drenagem são inadequadas, perda de diversidade e pressão sobre habitats. Boas práticas, controle de insumos e políticas ambientais podem alterar os resultados. Relacione com a pedologia e o balanço hídrico de CE-GEO-10.\n\n# 5. Complexos agroindustriais e poder nas cadeias\n\n![Cadeia agroindustrial: insumos, produção, processamento e distribuição; crédito, informação e logística conectam as etapas.](./media/geografia-humana/agroindustria.svg)\n\nA montante da produção estão fornecedores de máquinas, sementes, fertilizantes, pesquisa, serviços e crédito. Dentro da unidade produtiva ocorrem cultivo e criação. A jusante localizam-se armazenamento, beneficiamento, processamento, comercialização e distribuição. Complexos agroindustriais articulam essas atividades; agronegócio é uma expressão ampla para o conjunto de negócios vinculados à agropecuária.\n\nCommodity é mercadoria relativamente padronizada, negociada em mercados amplos. Nem todo produto agrícola é commodity; uma cooperativa familiar também pode participar desse mercado. O poder econômico pode concentrar-se em empresas de insumos, processadoras, tradings, bancos ou redes de varejo, dependendo da cadeia. Contratos e padrões de qualidade podem oferecer mercado e financiamento, mas também criar dependências.\n\nExemplo: uma cooperativa produz leite, vende a uma indústria e utiliza crédito bancário. A atividade é familiar na organização da unidade e integrada à agroindústria no mercado. Portanto, agricultura familiar e agronegócio não são necessariamente categorias mutuamente exclusivas.\n\nNo Maranhão, a produção de grãos e as redes portuárias permitem estudar conexões entre áreas produtoras, cidades de serviços, armazéns, ferrovias e mercados. A presença de uma cadeia exportadora não demonstra, isoladamente, distribuição ampla da renda.\n\n# 6. Agricultura mundial, comércio e políticas públicas\n\nNos países industrializados, é comum a coexistência de pesquisa agrícola, mecanização, cooperativas, crédito, seguros e políticas de apoio. A Política Agrícola Comum europeia e instrumentos da política agrícola dos Estados Unidos ilustram o papel do Estado. Apoios variam por produto, período e instrumento; nem toda política pública possui os mesmos efeitos sobre o comércio.\n\nSubsídios podem reduzir custos, estabilizar renda ou incentivar produção e, em certos desenhos, alterar preços e condições de concorrência. Medidas sanitárias e fitossanitárias podem proteger a saúde humana, animal e vegetal; não são automaticamente protecionismo ilegítimo. É necessário examinar sua justificativa e aplicação. A OMC oferece regras e arenas de negociação sobre agricultura.\n\nEconomias do Sul Global não formam um conjunto agrícola uniforme. Convivem agricultura de autoconsumo, produção familiar comercial, empresas agroexportadoras, cadeias de alto conteúdo técnico e diferentes formas de trabalho. Economias centrais também abrigam pequenos produtores e desigualdades rurais.\n\nCompare a capacidade de produzir, de financiar riscos e de capturar valor em mercados. Produtividade elevada não é sinônimo de soberania tecnológica: sementes, fertilizantes, máquinas, preços, redes de distribuição e propriedade intelectual influenciam relações de dependência.\n\n# 7. Terra, agricultura familiar e fronteiras\n\nNo recorte geral do art. 3 da Lei 11.326/2006, agricultor familiar ou empreendedor familiar rural pratica atividades no meio rural e atende simultaneamente a critérios: área não superior a quatro módulos fiscais, uso predominantemente de mão de obra familiar, percentual mínimo da renda familiar originado de atividades econômicas do estabelecimento ou empreendimento conforme definição do Poder Executivo e direção familiar. Há regras e hipóteses específicas, inclusive para formas coletivas de propriedade e determinados grupos previstos em lei. Módulo fiscal é definido por município e não equivale a um número fixo de hectares no país. Organização familiar não é sinônimo de autoconsumo.\n\nFronteira agrícola refere-se à expansão e reorganização territorial de atividades agropecuárias, mercados de terra e infraestrutura. Não significa ocupar um espaço vazio. Territórios indígenas, comunidades quilombolas, extrativistas, assentamentos e áreas protegidas possuem relações territoriais próprias. A expansão pode gerar produção e renda, mas também disputas fundiárias e ambientais.\n\nMATOPIBA é uma denominação regional associada a partes de Maranhão, Tocantins, Piauí e Bahia. O território inclui diferentes paisagens, sistemas produtivos e agentes sociais. Evite confundir a sigla com toda a área dos quatro estados ou com um bioma único.\n\nA reforma agrária, regularização fundiária e políticas de crédito são instrumentos distintos: redistribuição e transformação do acesso à terra; definição da situação jurídica; e financiamento, respectivamente. A questão fundiária brasileira será aprofundada em CE-GEO-13, incluindo fontes e recortes nacionais.\n\n# 8. Segurança alimentar, ambiente e leitura integrada\n\nSegurança alimentar envolve quatro dimensões clássicas: disponibilidade de alimentos, acesso físico e econômico, utilização adequada (incluindo qualidade nutricional, saúde e condições sanitárias) e estabilidade dessas dimensões ao longo do tempo. A FAO/HLPE também discute agência e sustentabilidade como dimensões adicionais; não confundir a proposta ampliada com a formulação clássica. Soberania alimentar enfatiza a capacidade de decidir sobre sistemas e políticas alimentares. Exportação elevada pode coexistir com insegurança alimentar.\n\nAgroecologia reúne abordagens ecológicas e sociais da produção. Plantio direto, rotação de culturas, recuperação de pastagens, integração lavoura-pecuária-floresta e manejo de água podem contribuir para conservação quando adequadamente planejados. Nenhuma técnica garante benefício em todos os contextos.\n\nEm uma questão sobre expansão de soja, separe produção, produtividade, valor de produção e área. Se a produção passa de 100 para 150 toneladas e a área de 20 para 30 hectares, o rendimento continua 5 t/ha. Se o preço aumenta, o valor da produção pode crescer sem aumento físico. Identifique sempre unidade, período, fonte e denominador.\n\nRecuperação ativa: explique como modernização pode elevar rendimento sem alterar concentração da terra; depois mostre como essa atividade reorganiza uma cidade regional, a logística e os fluxos mundiais. Conecte CE-GEO-08 e CE-GEO-09.",
+        "# 1. Espaço agrário e relações de produção\n\nO pão que chega à mesa conecta terras cultivadas, trabalhadores, máquinas, moinhos, crédito, transporte e comércio. A Geografia Agrária estuda como a terra é apropriada, como se organiza o trabalho, como se produz e para quem se destina a produção. Espaço rural é mais amplo que agricultura: inclui moradia, serviços, conservação, turismo e diversas atividades.\n\nA agricultura desenvolveu-se em diferentes regiões e épocas, com domesticação de plantas e animais e transformação de paisagens. Sistemas coloniais de produção para exportação articularam terras, trabalho compulsório, comércio e poder. A industrialização ampliou mercados de insumos e alimentos, sem eliminar as formas anteriores de produção. Não existe uma sequência obrigatória de agricultura tradicional para moderna.\n\nEstrutura fundiária descreve distribuição e organização da posse e propriedade da terra. Relações de produção dizem respeito à organização do trabalho, controle dos meios de produção, apropriação do produto e distribuição da renda. Uma mesma cultura pode envolver agricultores familiares, arrendatários, cooperativas, assalariados e empresas. Arrendamento é cessão de uso da terra mediante remuneração; parceria envolve repartição de resultados e riscos nas condições contratuais. Trabalho familiar e comercialização podem coexistir.\n\nPergunte sempre: quem controla a terra, como produz, quem trabalha, onde vende e quais relações territoriais resultam?\n\n# 2. Intensidade, rendimento e sistemas agrícolas\n\nIntensivo e extensivo são conceitos relativos ao uso dos fatores de produção por área, não rótulos automáticos pelo tamanho da fazenda. Uma horticultura pequena com muito trabalho por hectare pode ser intensiva em trabalho; uma lavoura mecanizada pode ser intensiva em capital, mas com pouco trabalho por hectare. O rendimento depende do sistema, da cultura e das condições locais.\n\n| Indicador | Significado |\n|---|---|\n| Produção | Quantidade total obtida |\n| Produtividade da terra | Produção dividida pela área de referência |\n| Produtividade do trabalho | Produção por unidade de trabalho |\n| Intensidade | Quantidade de insumos, trabalho ou capital por área, conforme o critério |\n\nUma área de 20 hectares produz 80 toneladas: rendimento de 4 t/ha. Outra de 100 hectares produz 300 toneladas: 3 t/ha. A segunda produz mais, mas rende menos por hectare. Para avaliar eficiência econômica ou ambiental, seriam necessários custos, preços, água, energia e outros dados.\n\nIntensificação não garante sustentabilidade: pode reduzir a necessidade de área por unidade produzida, mas também estimular expansão quando os lucros e a demanda aumentam. Extensivo não significa necessariamente atrasado; pastoreio adaptado a condições áridas, por exemplo, pode exigir baixa lotação para evitar degradação.\n\n# 3. Sistemas tradicionais e especialização regional\n\n| Sistema ou expressão | Características frequentes | Cuidado |\n|---|---|---|\n| Cultivo itinerante/coivara | Cultivo por período limitado, seguido de pousio | Tempo de recuperação depende do contexto ecológico |\n| Jardinagem asiática | Pequenas parcelas, uso intensivo de trabalho e, em muitos casos, irrigação | Não se reduz a terraços nem ocorre em toda Ásia |\n| Plantation histórica | Grande propriedade, especialização para exportação, coerção laboral em contextos coloniais | Não equivale a toda agricultura comercial moderna |\n| Pastoreio móvel | Deslocamento de rebanhos segundo disponibilidade de água e pastagens | Pode ser adaptado à sazonalidade |\n| Belts | Especialização agrícola regional | Limites e culturas mudam com mercados e técnica |\n\nCoivara é uma prática de manejo envolvendo corte e queima em determinados sistemas agrícolas. O pousio pode permitir recomposição da vegetação e fertilidade, dependendo da duração e intensidade de uso. Não confunda manejo tradicional com qualquer desmatamento por fogo.\n\nA agricultura de jardinagem, expressão didática, ilustra formas de uso intensivo de pequenas áreas, frequentemente com arroz irrigado em partes da Ásia. A monocultura de exportação colonial ligou economias a mercados externos, com exploração de trabalhadores e concentração fundiária. Hoje há sistemas de monocultura em escalas variadas, com relações de trabalho diferentes das coloniais.\n\nA especialização resulta de condições naturais, infraestrutura, técnica, história e preços. A disponibilidade de solo e clima favoráveis não determina por si só a localização de uma cultura.\n\n# 4. Revolução Verde e modernização desigual\n\nA Revolução Verde difundiu variedades melhoradas de alto rendimento, especialmente de trigo e arroz, associadas a fertilizantes, irrigação, proteção de plantas, pesquisa, crédito e assistência técnica. A mecanização acompanhou processos de modernização agrícola, com intensidade variável. O núcleo histórico da Revolução Verde não deve ser confundido com transgenia contemporânea: melhoramento convencional e híbridos existiam antes dos organismos geneticamente modificados.\n\nVariedades responsivas a insumos podem aumentar rendimentos quando água, nutrientes e manejo são adequados. Esse ganho não é automático em qualquer ambiente. A difusão depende de acesso à terra, financiamento, extensão rural, mercados e infraestrutura. A produção pode crescer sem resolver a fome, que depende também de acesso, renda e distribuição.\n\nOs efeitos sociais são heterogêneos. Em estruturas fundiárias concentradas, crédito e máquinas podem favorecer produtores com mais recursos e modificar empregos, estimulando deslocamentos populacionais. No Brasil, modernização conservadora é uma interpretação da expansão das forças produtivas sem redistribuição equivalente da terra. Não significa que todo agricultor familiar tenha sido excluído.\n\nRiscos ambientais incluem erosão, contaminação, salinização quando irrigação e drenagem são inadequadas, perda de diversidade e pressão sobre habitats. Boas práticas, controle de insumos e políticas ambientais podem alterar os resultados. Relacione com a pedologia e o balanço hídrico de CE-GEO-10.\n\n# 5. Complexos agroindustriais e poder nas cadeias\n\n![Cadeia agroindustrial: insumos, produção, processamento e distribuição; crédito, informação e logística conectam as etapas.](./media/geografia-humana/agroindustria.svg)\n\nA montante da produção estão fornecedores de máquinas, sementes, fertilizantes, pesquisa, serviços e crédito. Dentro da unidade produtiva ocorrem cultivo e criação. A jusante localizam-se armazenamento, beneficiamento, processamento, comercialização e distribuição. Complexos agroindustriais articulam essas atividades; agronegócio é uma expressão ampla para o conjunto de negócios vinculados à agropecuária.\n\nCommodity é mercadoria relativamente padronizada, negociada em mercados amplos. Nem todo produto agrícola é commodity; uma cooperativa familiar também pode participar desse mercado. O poder econômico pode concentrar-se em empresas de insumos, processadoras, tradings, bancos ou redes de varejo, dependendo da cadeia. Contratos e padrões de qualidade podem oferecer mercado e financiamento, mas também criar dependências.\n\nExemplo: uma cooperativa produz leite, vende a uma indústria e utiliza crédito bancário. A atividade é familiar na organização da unidade e integrada à agroindústria no mercado. Portanto, agricultura familiar e agronegócio não são necessariamente categorias mutuamente exclusivas.\n\nNo Maranhão, a produção de grãos e as redes portuárias permitem estudar conexões entre áreas produtoras, cidades de serviços, armazéns, ferrovias e mercados. A presença de uma cadeia exportadora não demonstra, isoladamente, distribuição ampla da renda.\n\n# 6. Agricultura mundial, comércio e políticas públicas\n\nNos países industrializados, é comum a coexistência de pesquisa agrícola, mecanização, cooperativas, crédito, seguros e políticas de apoio. A Política Agrícola Comum europeia e instrumentos da política agrícola dos Estados Unidos ilustram o papel do Estado. Apoios variam por produto, período e instrumento; nem toda política pública possui os mesmos efeitos sobre o comércio.\n\nSubsídios podem reduzir custos, estabilizar renda ou incentivar produção e, em certos desenhos, alterar preços e condições de concorrência. Medidas sanitárias e fitossanitárias podem proteger a saúde humana, animal e vegetal; não são automaticamente protecionismo ilegítimo. É necessário examinar sua justificativa e aplicação. A OMC oferece regras e arenas de negociação sobre agricultura.\n\nEconomias do Sul Global não formam um conjunto agrícola uniforme. Convivem agricultura de autoconsumo, produção familiar comercial, empresas agroexportadoras, cadeias de alto conteúdo técnico e diferentes formas de trabalho. Economias centrais também abrigam pequenos produtores e desigualdades rurais.\n\nCompare a capacidade de produzir, de financiar riscos e de capturar valor em mercados. Produtividade elevada não é sinônimo de soberania tecnológica: sementes, fertilizantes, máquinas, preços, redes de distribuição e propriedade intelectual influenciam relações de dependência.\n\n# 7. Terra, agricultura familiar e fronteiras\n\nNo recorte geral do art. 3 da Lei 11.326/2006, agricultor familiar ou empreendedor familiar rural pratica atividades no meio rural e atende simultaneamente a critérios: área não superior a quatro módulos fiscais, uso predominantemente de mão de obra familiar, percentual mínimo da renda familiar originado de atividades econômicas do estabelecimento ou empreendimento conforme definição do Poder Executivo e direção familiar. Há regras e hipóteses específicas, inclusive para formas coletivas de propriedade e determinados grupos previstos em lei. Módulo fiscal é definido por município e não equivale a um número fixo de hectares no país. Organização familiar não é sinônimo de autoconsumo.\n\nFronteira agrícola refere-se à expansão e reorganização territorial de atividades agropecuárias, mercados de terra e infraestrutura. Não significa ocupar um espaço vazio. Territórios indígenas, comunidades quilombolas, extrativistas, assentamentos e áreas protegidas possuem relações territoriais próprias. A expansão pode gerar produção e renda, mas também disputas fundiárias e ambientais.\n\nMATOPIBA é uma denominação regional. Na delimitação de referência associada à Portaria MAPA nº 244/2015 e apresentada pela Embrapa e pelo IBGE, abrange todo o Tocantins e partes do Maranhão, Piauí e Bahia. O recorte inclui diferentes paisagens, sistemas produtivos e agentes sociais. Não corresponde à soma integral das quatro unidades federativas nem a um bioma único. Eventuais redefinições devem ser identificadas pelo ato e pela edição cartográfica correspondentes.\n\nA reforma agrária, regularização fundiária e políticas de crédito são instrumentos distintos: redistribuição e transformação do acesso à terra; definição da situação jurídica; e financiamento, respectivamente. A questão fundiária brasileira será aprofundada em CE-GEO-13, incluindo fontes e recortes nacionais.\n\n# 8. Segurança alimentar, ambiente e leitura integrada\n\nSegurança alimentar envolve quatro dimensões clássicas: disponibilidade de alimentos, acesso físico e econômico, utilização adequada (incluindo qualidade nutricional, saúde e condições sanitárias) e estabilidade dessas dimensões ao longo do tempo. A FAO/HLPE também discute agência e sustentabilidade como dimensões adicionais; não confundir a proposta ampliada com a formulação clássica. Soberania alimentar enfatiza a capacidade de decidir sobre sistemas e políticas alimentares. Exportação elevada pode coexistir com insegurança alimentar.\n\nAgroecologia reúne abordagens ecológicas e sociais da produção. Plantio direto, rotação de culturas, recuperação de pastagens, integração lavoura-pecuária-floresta e manejo de água podem contribuir para conservação quando adequadamente planejados. Nenhuma técnica garante benefício em todos os contextos.\n\nEm uma questão sobre expansão de soja, separe produção, produtividade, valor de produção e área. Se a produção passa de 100 para 150 toneladas e a área de 20 para 30 hectares, o rendimento continua 5 t/ha. Se o preço aumenta, o valor da produção pode crescer sem aumento físico. Identifique sempre unidade, período, fonte e denominador.\n\nRecuperação ativa: explique como modernização pode elevar rendimento sem alterar concentração da terra; depois mostre como essa atividade reorganiza uma cidade regional, a logística e os fluxos mundiais. Conecte CE-GEO-08 e CE-GEO-09."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-011",
+    "unit": "CE-GEO-13",
+    "id": "CE-GEO-13",
+    "kind": "unidade",
+    "changes": [
+      [
+        "teoria_md",
+        "# 1. Distribuição da população brasileira e fontes demográficas\n\nA população brasileira resulta de processos de longa duração: sociedades indígenas, colonização, escravidão e diáspora africana, migrações internacionais e internas, urbanização, expansão de fronteiras produtivas e mudanças familiares. A concentração de habitantes na faixa leste e em grandes áreas urbanas relaciona-se à história da ocupação, infraestrutura e oportunidades, sem implicar que o interior seja vazio.\n\nO Censo Demográfico 2022 registrou aproximadamente 203,1 milhões de pessoas no Brasil, segundo os resultados de situação urbana e rural do IBGE. Censo é levantamento com data de referência; estimativas anuais e projeções têm métodos e objetivos diferentes. Evite misturar números de anos ou revisões sem indicar a fonte. População absoluta conta pessoas; densidade divide população por área; distribuição descreve onde se localizam.\n\nUm município extenso com sede urbana densa pode ter baixa densidade média. Duas regiões com o mesmo número de habitantes podem ter redes de serviços e padrões de ocupação muito distintos. Mapas por município dependem dos limites da unidade usada, por isso não mostram todos os contrastes internos.\n\n# 2. Transição demográfica e envelhecimento\n\nDurante o século XX, a mortalidade caiu e a fecundidade permaneceu alta por parte do período, favorecendo rápido crescimento natural. Posteriormente, mudanças sociais, acesso a saúde, educação, contracepção, urbanização e transformações do trabalho e das famílias contribuíram para reduzir a fecundidade. As trajetórias diferem entre grupos e territórios.\n\nNos resultados preliminares da amostra do Censo 2022, divulgados em junho de 2025, a taxa de fecundidade total do Brasil foi estimada em 1,55 filho por mulher. Está abaixo da reposição aproximada de 2,1 filhos por mulher em populações de baixa mortalidade. Não significa que o total populacional já caiu: a estrutura etária acumulada, a mortalidade e o saldo migratório também influenciam o crescimento.\n\nA pirâmide etária tende a apresentar base mais estreita e maior participação de adultos e idosos. O envelhecimento tem implicações para saúde, previdência, mobilidade, acessibilidade e organização territorial de serviços. A redução relativa da população infantil altera demanda escolar, mas não elimina a necessidade de investimento; acesso desigual e mudanças locais precisam ser considerados. A razão de dependência demográfica é uma relação entre faixas etárias convencionais, não medida direta de emprego.\n\nExemplo hipotético: uma região possui 20 mil jovens, 60 mil pessoas de 15 a 64 anos e 20 mil idosos de 65 anos ou mais. A razão de dependência convencional é (20 + 20)/60 × 100, cerca de 66,7 dependentes etários por 100 pessoas na faixa intermediária. Nem todos os idosos são dependentes econômicos nem todos os adultos trabalham.\n\n# 3. Migrações e mobilidade territorial\n\nA industrialização e urbanização do século XX atraíram trabalhadores para centros como São Paulo e Rio de Janeiro, enquanto Brasília, frentes agropecuárias e projetos minerais criaram novos destinos. Êxodo rural designa mudança residencial do campo para a cidade; não é sinônimo de todo deslocamento para o Sudeste. Migrações também se dão entre cidades, estados e áreas rurais.\n\nDesde o final do século XX, fluxos se diversificaram, com migração de retorno, deslocamentos para cidades intermediárias e fronteiras produtivas. Retorno significa voltar ao lugar de origem segundo o recorte adotado. Não significa reversão completa dos fluxos históricos nem que todas as metrópoles passaram a perder habitantes. Migração pendular é mobilidade recorrente para trabalho ou estudo sem mudança habitual de residência.\n\nUma região pode ter elevado número de entradas e saídas simultaneamente. O saldo migratório indica diferença, não volume de circulação. Se entram 12 mil pessoas e saem 15 mil, o saldo é −3 mil; com crescimento natural de 5 mil, a população aumenta 2 mil, mantidos os limites e período. A análise das causas exige informação sobre trabalho, família, habitação, redes e políticas, evitando explicações únicas.\n\n# 4. Formação agrária, terra e relações sociais\n\nA estrutura fundiária brasileira tem raízes na apropriação colonial, nas sesmarias, no trabalho escravizado e na expansão de grandes propriedades. Povos indígenas, comunidades quilombolas, posseiros e agricultores familiares possuem trajetórias e formas de acesso à terra variadas. Terra não é apenas fator produtivo: também é território de moradia, cultura e reprodução social.\n\nA Lei de Terras de 1850 (Lei 601, art. 1º) restringiu a aquisição de terras devolutas à compra, com exceção legal na faixa de fronteira, e previu revalidação de sesmarias e legitimação de determinadas posses. Não tornou toda propriedade existente dependente de nova compra. Em contexto escravista, dificultou acesso de grupos pobres e contribuiu para concentração fundiária. Sua relação com a formação do mercado de trabalho é histórica, não consequência mecânica exclusiva da lei.\n\nO Estatuto da Terra (Lei 4.504/1964) definiu categorias para política agrária, entre elas propriedade familiar, módulo rural, minifúndio e latifúndio. Módulo rural relaciona-se às condições de exploração da propriedade; módulo fiscal é parâmetro municipal expresso em hectares, não valor nacional uniforme. Para classificar estabelecimentos ou imóveis em dados oficiais, verifique a definição e a legislação aplicáveis.\n\n# 5. Modernização agrícola, agricultura familiar e cadeias produtivas\n\nCrédito, pesquisa, mecanização, insumos, logística e integração à indústria ampliaram capacidade produtiva em diferentes áreas. A expansão do Cerrado e do MATOPIBA (partes do Maranhão, Tocantins, Piauí e Bahia) ilustra como técnica, mercado e política modificam usos da terra. A expansão não decorre apenas de condições naturais, e seus impactos sociais e ambientais variam.\n\nAgricultura familiar é categoria legal e estatística, definida por critérios de área, trabalho, renda e gestão familiar. Agronegócio é conceito de cadeia econômica que inclui insumos, produção, processamento, transporte e comercialização. Não são conjuntos necessariamente excludentes: uma unidade familiar pode fornecer para agroindústria e exportação. Nem todo estabelecimento não familiar é grande exportador.\n\n![Comparação das participações da agricultura familiar no Censo Agropecuário 2017: cerca de 77% dos estabelecimentos, 23% da área e 67% das pessoas ocupadas.](./media/geografia-brasil/agricultura-familiar.svg)\n\nNo Censo Agropecuário 2017, a agricultura familiar representava cerca de 77% dos estabelecimentos, 23% da área e 67% das pessoas ocupadas nos estabelecimentos; correspondia também a aproximadamente 23% do valor da produção. São percentuais de denominadores distintos, não frações de um único total. Pessoas ocupadas em estabelecimentos não equivalem a todos os empregos do agronegócio. Esses dados não demonstram que a agricultura familiar produza uma porcentagem única de todos os alimentos consumidos no Brasil.\n\nEm 2017, os estabelecimentos classificados como familiares representavam 76,8% do total de estabelecimentos agropecuários, ocupavam 23,0% da área total desses estabelecimentos e reuniam 67,0% das pessoas ocupadas no conjunto dos estabelecimentos agropecuários. Isso permite comparar participações, mas não identificar a produtividade, o rendimento ou a distribuição interna de terras de cada unidade sem dados adicionais.\n\nModernização pode aumentar produtividade física (produção por área) e reduzir demanda de trabalho em algumas atividades, sem implicar melhora universal de renda ou redução da concentração de terra. Compare produtividade, produção total, valor da produção, emprego e acesso à terra separadamente.\n\n# 6. Questão agrária, função social e conflitos\n\nA Constituição de 1988, arts. 184 e 186, prevê desapropriação pela União por interesse social para reforma agrária quando o imóvel rural não cumpre sua função social, observadas as condições legais e constitucionais. Os quatro requisitos do art. 186 devem ser atendidos simultaneamente: aproveitamento racional e adequado; uso adequado dos recursos naturais e preservação ambiental; observância das normas de trabalho; exploração que favoreça o bem-estar de proprietários e trabalhadores.\n\nO art. 185 prevê hipóteses de insuscetibilidade de desapropriação para reforma agrária, entre elas pequena e média propriedade quando o proprietário não possui outra e propriedade produtiva. A interpretação conjunta da produtividade e função social exige considerar a Constituição, legislação e jurisprudência pertinentes. Não reduza o regime jurídico a desapropriação automática nem à produtividade econômica isolada.\n\nReforma agrária envolve reorganização do acesso à terra e condições de produção e permanência; regularização fundiária diz respeito ao reconhecimento e ordenação de direitos e não é equivalente à reforma. Conflitos por terra podem envolver sobreposição de registros, grilagem, expulsões e disputas por recursos. A análise exige reconhecer direitos territoriais, trabalho e dimensões ambientais, evitando atribuir os conflitos a um único grupo ou causa.\n\n# 7. Urbanização, metropolização e transformações recentes\n\nO crescimento urbano brasileiro intensificou-se com industrialização, serviços, expansão de infraestrutura e migração campo–cidade. O Censo 2022 registrou 87,4% da população em áreas urbanas, conforme a classificação empregada pelo IBGE (divulgação em 2024). Urbanização é aumento da proporção urbana; crescimento urbano é aumento absoluto da população urbana. Uma cidade pode crescer sem que a proporção urbana nacional aumente no mesmo ritmo.\n\nConurbação é continuidade da mancha edificada entre núcleos; metropolização envolve redes funcionais de trabalho, gestão, consumo e serviços; região metropolitana é instituição legal estabelecida segundo as regras constitucionais. Não basta contiguidade física ou grande população para caracterizar toda influência metropolitana.\n\nCidades intermediárias podem ganhar atividades industriais, comércio especializado, universidades e serviços regionais, conectando áreas rurais e centros maiores. A desconcentração relativa de funções e crescimento populacional em determinados centros não significa desmetropolização generalizada: comando financeiro, inovação e serviços de alta complexidade continuam concentrados em muitos grandes centros. O ritmo varia por período e região.\n\nA segregação socioespacial manifesta-se na distribuição desigual de moradia, infraestrutura, risco ambiental e acesso a oportunidades. Periferia é categoria relacional, não sinônimo de pobreza; há condomínios de alta renda periféricos e áreas populares centrais. Mobilidade, habitação e saneamento devem ser analisados em conjunto.\n\n# 8. Rede urbana brasileira, REGIC e aplicações FCC\n\nA REGIC 2018 do IBGE (publicada em 2020) investiga hierarquia funcional e regiões de influência. Sua unidade de análise pode ser um arranjo populacional formado por municípios integrados, ou um município isolado. Fluxos de gestão e acesso a bens e serviços ajudam a determinar centralidade. Hierarquia não é simplesmente uma classificação por número de habitantes.\n\n| Nível principal | Característica geral |\n|---|---|\n| Metrópoles | Centros de comando com ampla influência |\n| Capitais Regionais | Polarizam redes de alcance regional |\n| Centros Sub-Regionais | Intermediação em áreas menores |\n| Centros de Zona | Centralidade de alcance mais restrito |\n| Centros Locais | Influência predominantemente local |\n\nNa REGIC 2018, São Paulo é a Grande Metrópole Nacional; Brasília e Rio de Janeiro são Metrópoles Nacionais. O Arranjo Populacional de São Luís é Capital Regional A e o de Imperatriz, Capital Regional C, nessa edição. Um centro pode influenciar localidades além de sua divisa estadual. A região de influência não se confunde com o território da prefeitura, uma região metropolitana legal ou a divisão estatística de 2017.\n\nExemplo: moradores de uma cidade pequena procuram um hospital especializado e ensino superior em Imperatriz, enquanto decisões administrativas e serviços de maior complexidade os conectam também a outros centros. Esses fluxos ilustram centralidade funcional, sem implicar dependência exclusiva de uma única cidade. Para interpretar a posição real, consulte a edição e metodologia da REGIC.\n\nRecupere sem consultar: explique por que fecundidade abaixo da reposição não indica queda imediata da população; diferencie agricultura familiar e agronegócio; identifique os quatro requisitos constitucionais da função social; distinga urbanização, conurbação e metropolização; interprete os cinco níveis da REGIC.",
+        "# 1. Distribuição da população brasileira e fontes demográficas\n\nA população brasileira resulta de processos de longa duração: sociedades indígenas, colonização, escravidão e diáspora africana, migrações internacionais e internas, urbanização, expansão de fronteiras produtivas e mudanças familiares. A concentração de habitantes na faixa leste e em grandes áreas urbanas relaciona-se à história da ocupação, infraestrutura e oportunidades, sem implicar que o interior seja vazio.\n\nO Censo Demográfico 2022 registrou aproximadamente 203,1 milhões de pessoas no Brasil, segundo os resultados de situação urbana e rural do IBGE. Censo é levantamento com data de referência; estimativas anuais e projeções têm métodos e objetivos diferentes. Evite misturar números de anos ou revisões sem indicar a fonte. População absoluta conta pessoas; densidade divide população por área; distribuição descreve onde se localizam.\n\nUm município extenso com sede urbana densa pode ter baixa densidade média. Duas regiões com o mesmo número de habitantes podem ter redes de serviços e padrões de ocupação muito distintos. Mapas por município dependem dos limites da unidade usada, por isso não mostram todos os contrastes internos.\n\n# 2. Transição demográfica e envelhecimento\n\nDurante o século XX, a mortalidade caiu e a fecundidade permaneceu alta por parte do período, favorecendo rápido crescimento natural. Posteriormente, mudanças sociais, acesso a saúde, educação, contracepção, urbanização e transformações do trabalho e das famílias contribuíram para reduzir a fecundidade. As trajetórias diferem entre grupos e territórios.\n\nNos resultados preliminares da amostra do Censo 2022, divulgados em junho de 2025, a taxa de fecundidade total do Brasil foi estimada em 1,55 filho por mulher. Está abaixo da reposição aproximada de 2,1 filhos por mulher em populações de baixa mortalidade. Não significa que o total populacional já caiu: a estrutura etária acumulada, a mortalidade e o saldo migratório também influenciam o crescimento.\n\nA pirâmide etária tende a apresentar base mais estreita e maior participação de adultos e idosos. O envelhecimento tem implicações para saúde, previdência, mobilidade, acessibilidade e organização territorial de serviços. A redução relativa da população infantil altera demanda escolar, mas não elimina a necessidade de investimento; acesso desigual e mudanças locais precisam ser considerados. A razão de dependência demográfica é uma relação entre faixas etárias convencionais, não medida direta de emprego.\n\nExemplo hipotético: uma região possui 20 mil jovens, 60 mil pessoas de 15 a 64 anos e 20 mil idosos de 65 anos ou mais. A razão de dependência convencional é (20 + 20)/60 × 100, cerca de 66,7 dependentes etários por 100 pessoas na faixa intermediária. Nem todos os idosos são dependentes econômicos nem todos os adultos trabalham.\n\n# 3. Migrações e mobilidade territorial\n\nA industrialização e urbanização do século XX atraíram trabalhadores para centros como São Paulo e Rio de Janeiro, enquanto Brasília, frentes agropecuárias e projetos minerais criaram novos destinos. Êxodo rural designa mudança residencial do campo para a cidade; não é sinônimo de todo deslocamento para o Sudeste. Migrações também se dão entre cidades, estados e áreas rurais.\n\nDesde o final do século XX, fluxos se diversificaram, com migração de retorno, deslocamentos para cidades intermediárias e fronteiras produtivas. Retorno significa voltar ao lugar de origem segundo o recorte adotado. Não significa reversão completa dos fluxos históricos nem que todas as metrópoles passaram a perder habitantes. Migração pendular é mobilidade recorrente para trabalho ou estudo sem mudança habitual de residência.\n\nUma região pode ter elevado número de entradas e saídas simultaneamente. O saldo migratório indica diferença, não volume de circulação. Se entram 12 mil pessoas e saem 15 mil, o saldo é −3 mil; com crescimento natural de 5 mil, a população aumenta 2 mil, mantidos os limites e período. A análise das causas exige informação sobre trabalho, família, habitação, redes e políticas, evitando explicações únicas.\n\n# 4. Formação agrária, terra e relações sociais\n\nA estrutura fundiária brasileira tem raízes na apropriação colonial, nas sesmarias, no trabalho escravizado e na expansão de grandes propriedades. Povos indígenas, comunidades quilombolas, posseiros e agricultores familiares possuem trajetórias e formas de acesso à terra variadas. Terra não é apenas fator produtivo: também é território de moradia, cultura e reprodução social.\n\nA Lei de Terras de 1850 (Lei 601, art. 1º) restringiu a aquisição de terras devolutas à compra, com exceção legal na faixa de fronteira, e previu revalidação de sesmarias e legitimação de determinadas posses. Não tornou toda propriedade existente dependente de nova compra. Em contexto escravista, dificultou acesso de grupos pobres e contribuiu para concentração fundiária. Sua relação com a formação do mercado de trabalho é histórica, não consequência mecânica exclusiva da lei.\n\nO Estatuto da Terra (Lei 4.504/1964) definiu categorias para política agrária, entre elas propriedade familiar, módulo rural, minifúndio e latifúndio. Módulo rural relaciona-se às condições de exploração da propriedade; módulo fiscal é parâmetro municipal expresso em hectares, não valor nacional uniforme. Para classificar estabelecimentos ou imóveis em dados oficiais, verifique a definição e a legislação aplicáveis.\n\n# 5. Modernização agrícola, agricultura familiar e cadeias produtivas\n\nCrédito, pesquisa, mecanização, insumos, logística e integração à indústria ampliaram capacidade produtiva em diferentes áreas. A expansão agrícola em áreas do Cerrado, incluindo o MATOPIBA (na delimitação de referência da Portaria MAPA nº 244/2015: todo o Tocantins e partes do Maranhão, Piauí e Bahia), ilustra como técnica, mercado e política modificam usos da terra. A expansão não decorre apenas de condições naturais, e seus impactos sociais e ambientais variam.\n\nAgricultura familiar é categoria legal e estatística, definida por critérios de área, trabalho, renda e gestão familiar. Agronegócio é conceito de cadeia econômica que inclui insumos, produção, processamento, transporte e comercialização. Não são conjuntos necessariamente excludentes: uma unidade familiar pode fornecer para agroindústria e exportação. Nem todo estabelecimento não familiar é grande exportador.\n\n![Comparação das participações da agricultura familiar no Censo Agropecuário 2017: cerca de 77% dos estabelecimentos, 23% da área e 67% das pessoas ocupadas.](./media/geografia-brasil/agricultura-familiar.svg)\n\nNo Censo Agropecuário 2017, a agricultura familiar representava cerca de 77% dos estabelecimentos, 23% da área e 67% das pessoas ocupadas nos estabelecimentos; correspondia também a aproximadamente 23% do valor da produção. São percentuais de denominadores distintos, não frações de um único total. Pessoas ocupadas em estabelecimentos não equivalem a todos os empregos do agronegócio. Esses dados não demonstram que a agricultura familiar produza uma porcentagem única de todos os alimentos consumidos no Brasil.\n\nEm 2017, os estabelecimentos classificados como familiares representavam 76,8% do total de estabelecimentos agropecuários, ocupavam 23,0% da área total desses estabelecimentos e reuniam 67,0% das pessoas ocupadas no conjunto dos estabelecimentos agropecuários. Isso permite comparar participações, mas não identificar a produtividade, o rendimento ou a distribuição interna de terras de cada unidade sem dados adicionais.\n\nModernização pode aumentar produtividade física (produção por área) e reduzir demanda de trabalho em algumas atividades, sem implicar melhora universal de renda ou redução da concentração de terra. Compare produtividade, produção total, valor da produção, emprego e acesso à terra separadamente.\n\n# 6. Questão agrária, função social e conflitos\n\nA Constituição de 1988, arts. 184 e 186, prevê desapropriação pela União por interesse social para reforma agrária quando o imóvel rural não cumpre sua função social, observadas as condições legais e constitucionais. Os quatro requisitos do art. 186 devem ser atendidos simultaneamente: aproveitamento racional e adequado; uso adequado dos recursos naturais e preservação ambiental; observância das normas de trabalho; exploração que favoreça o bem-estar de proprietários e trabalhadores.\n\nO art. 185 prevê hipóteses de insuscetibilidade de desapropriação para reforma agrária, entre elas pequena e média propriedade quando o proprietário não possui outra e propriedade produtiva. A interpretação conjunta da produtividade e função social exige considerar a Constituição, legislação e jurisprudência pertinentes. Não reduza o regime jurídico a desapropriação automática nem à produtividade econômica isolada.\n\nReforma agrária envolve reorganização do acesso à terra e condições de produção e permanência; regularização fundiária diz respeito ao reconhecimento e ordenação de direitos e não é equivalente à reforma. Conflitos por terra podem envolver sobreposição de registros, grilagem, expulsões e disputas por recursos. A análise exige reconhecer direitos territoriais, trabalho e dimensões ambientais, evitando atribuir os conflitos a um único grupo ou causa.\n\n# 7. Urbanização, metropolização e transformações recentes\n\nO crescimento urbano brasileiro intensificou-se com industrialização, serviços, expansão de infraestrutura e migração campo–cidade. O Censo 2022 registrou 87,4% da população em áreas urbanas, conforme a classificação empregada pelo IBGE (divulgação em 2024). Urbanização é aumento da proporção urbana; crescimento urbano é aumento absoluto da população urbana. Uma cidade pode crescer sem que a proporção urbana nacional aumente no mesmo ritmo.\n\nConurbação é continuidade da mancha edificada entre núcleos; metropolização envolve redes funcionais de trabalho, gestão, consumo e serviços; região metropolitana é instituição legal estabelecida segundo as regras constitucionais. Não basta contiguidade física ou grande população para caracterizar toda influência metropolitana.\n\nCidades intermediárias podem ganhar atividades industriais, comércio especializado, universidades e serviços regionais, conectando áreas rurais e centros maiores. A desconcentração relativa de funções e crescimento populacional em determinados centros não significa desmetropolização generalizada: comando financeiro, inovação e serviços de alta complexidade continuam concentrados em muitos grandes centros. O ritmo varia por período e região.\n\nA segregação socioespacial manifesta-se na distribuição desigual de moradia, infraestrutura, risco ambiental e acesso a oportunidades. Periferia é categoria relacional, não sinônimo de pobreza; há condomínios de alta renda periféricos e áreas populares centrais. Mobilidade, habitação e saneamento devem ser analisados em conjunto.\n\n# 8. Rede urbana brasileira, REGIC e aplicações FCC\n\nA REGIC 2018 do IBGE (publicada em 2020) investiga hierarquia funcional e regiões de influência. Sua unidade de análise pode ser um arranjo populacional formado por municípios integrados, ou um município isolado. Fluxos de gestão e acesso a bens e serviços ajudam a determinar centralidade. Hierarquia não é simplesmente uma classificação por número de habitantes.\n\n| Nível principal | Característica geral |\n|---|---|\n| Metrópoles | Centros de comando com ampla influência |\n| Capitais Regionais | Polarizam redes de alcance regional |\n| Centros Sub-Regionais | Intermediação em áreas menores |\n| Centros de Zona | Centralidade de alcance mais restrito |\n| Centros Locais | Influência predominantemente local |\n\nNa REGIC 2018, São Paulo é a Grande Metrópole Nacional; Brasília e Rio de Janeiro são Metrópoles Nacionais. O Arranjo Populacional de São Luís é Capital Regional A e o de Imperatriz, Capital Regional C, nessa edição. Um centro pode influenciar localidades além de sua divisa estadual. A região de influência não se confunde com o território da prefeitura, uma região metropolitana legal ou a divisão estatística de 2017.\n\nExemplo: moradores de uma cidade pequena procuram um hospital especializado e ensino superior em Imperatriz, enquanto decisões administrativas e serviços de maior complexidade os conectam também a outros centros. Esses fluxos ilustram centralidade funcional, sem implicar dependência exclusiva de uma única cidade. Para interpretar a posição real, consulte a edição e metodologia da REGIC.\n\nRecupere sem consultar: explique por que fecundidade abaixo da reposição não indica queda imediata da população; diferencie agricultura familiar e agronegócio; identifique os quatro requisitos constitucionais da função social; distinga urbanização, conurbação e metropolização; interprete os cinco níveis da REGIC."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-012",
+    "unit": "CG-GHM-02",
+    "id": "CG-GHM-02-Q004",
+    "kind": "questoes",
+    "changes": [
+      [
+        "justificativa_gabarito",
+        "As Reentrâncias Maranhenses (litoral ocidental) formam uma costa extremamente recortada por estuários/rias, com um dos maiores cinturões de manguezais do planeta e regime de macromarés.",
+        "As Reentrâncias Maranhenses, no litoral ocidental, formam uma costa recortada por estuários e canais, com extensa cobertura de manguezais e grandes amplitudes de maré (macromarés)."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-013",
+    "unit": "CG-GHM-04",
+    "id": "CG-GHM-04-FC003",
+    "kind": "flashcards",
+    "changes": [
+      [
+        "frente",
+        "Quais sítios Ramsar maranhenses são destacados pelo MMA?",
+        "Cite três exemplos de sítios Ramsar maranhenses destacados pelo MMA (lista não exaustiva)."
+      ],
+      [
+        "verso",
+        "APA das Reentrâncias Maranhenses, APA da Baixada Maranhense e Parque Estadual Marinho do Parcel de Manuel Luís.",
+        "APA das Reentrâncias Maranhenses, APA da Baixada Maranhense e Parque Estadual Marinho do Parcel de Manuel Luís. São exemplos, não o inventário completo."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-014",
+    "unit": "CG-GHM-04",
+    "id": "CG-GHM-04-Q003",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.B",
+        "Balsas é polo do agronegócio no sul.",
+        "Na primeira divulgação do Censo 2022, o percentual de cerca de 84,6% identificado no enunciado corresponde a Alcântara, não a Balsas. A atividade econômica não determina a proporção quilombola."
+      ],
+      [
+        "analise_distratores.D",
+        "Timon é polo urbano conurbado a Teresina.",
+        "A posição de Timon na rede urbana não demonstra a proporção solicitada. Na divulgação citada, o município identificado pelo percentual é Alcântara."
+      ],
+      [
+        "analise_distratores.E",
+        "Açailândia é polo siderúrgico/ferroviário.",
+        "O perfil industrial e ferroviário de Açailândia não é evidência da proporção quilombola. O dado de cerca de 84,6% na edição citada refere-se a Alcântara."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-016",
+    "unit": "CG-GHM-04",
+    "id": "CG-GHM-04-Q005",
+    "kind": "questoes",
+    "changes": [
+      [
+        "justificativa_gabarito",
+        "A Reserva Biológica do Gurupi é a principal UC federal de proteção integral na Amazônia maranhense (oeste/noroeste), cercada por forte pressão do Arco do Desmatamento e próxima a Terras Indígenas como Alto Turiaçu e Caru.",
+        "A Reserva Biológica do Gurupi é uma unidade de conservação federal de proteção integral na Amazônia maranhense (oeste/noroeste). Protege remanescentes florestais em região submetida a pressões de desmatamento, próxima a Terras Indígenas como Alto Turiaçu e Caru."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-017",
+    "unit": "CG-GHM-05",
+    "id": "CG-GHM-05-FC003",
+    "kind": "flashcards",
+    "changes": [
+      [
+        "frente",
+        "Por que Portugal criou o Estado do Maranhão (1621) separado do Estado do Brasil?",
+        "Quais fatores contribuíram para a criação do Estado do Maranhão, convencionalmente datada de 1621, separado administrativamente do Estado do Brasil?"
+      ],
+      [
+        "verso",
+        "Porque ventos e correntes dificultavam a comunicação marítima com Salvador, tornando mais direta a ligação com Lisboa e a defesa do norte.",
+        "Condições de navegação e circulação marítima no litoral setentrional favoreciam ligações com Lisboa e dificultavam a comunicação com Salvador. A criação também se relacionou à defesa e à administração colonial; não representou independência política. A data de 1621 é a referência convencional."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-018",
+    "unit": "CG-GHM-05",
+    "id": "CG-GHM-05-Q002",
+    "kind": "questoes",
+    "changes": [
+      [
+        "alternativas.B",
+        "o regime de ventos e correntes marítimas do litoral norte, que tornava mais fácil e rápida a comunicação de São Luís com Lisboa do que com Salvador.",
+        "as condições de navegação e circulação marítima no litoral setentrional, que favoreciam conexões com Lisboa e condicionavam a comunicação com Salvador."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-019",
+    "unit": "CG-GHM-05",
+    "id": "CG-GHM-05-Q004",
+    "kind": "questoes",
+    "changes": [
+      [
+        "enunciado",
+        "Na segunda metade do século XVIII, o Maranhão passou de uma economia periférica de baixa capitalização para um próspero polo agroexportador, transformando profundamente a paisagem de São Luís, Alcântara e do Vale do Itapecuru. Essa expansão econômica resultou diretamente",
+        "Na segunda metade do século XVIII, a expansão das atividades agroexportadoras alterou a economia e a paisagem de São Luís, Alcântara e do Vale do Itapecuru. Essa expansão econômica resultou, entre outros fatores,"
+      ],
+      [
+        "justificativa_gabarito",
+        "A expansão envolveu fatores internos e externos, incluindo a companhia, trabalho escravizado e mercados atlânticos.",
+        "A expansão envolveu fatores internos e externos, incluindo a companhia de comércio, trabalho escravizado e mercados atlânticos. O crescimento agregado das exportações não significa prosperidade distribuída de forma igual entre os grupos sociais."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-020",
+    "unit": "CG-GHM-06",
+    "id": "CG-GHM-06-FC003",
+    "kind": "flashcards",
+    "changes": [
+      [
+        "verso",
+        "Bem-te-vis = liberais (oposição provincial); Cabanos = conservadores (no poder via Lei dos Prefeitos de 1838).",
+        "Bem-te-vis: liberais, geralmente ligados à oposição provincial. Cabanos: conservadores, ligados ao governo provincial naquele contexto. A Lei dos Prefeitos de 1838 reorganizou autoridades locais e reforçou o poder do governo; não foi a causa única da chegada dos conservadores ao poder. Os grupos sociais da revolta não se reduziam a essas facções."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-021",
+    "unit": "CG-GHM-06",
+    "id": "CG-GHM-06-Q003",
+    "kind": "questoes",
+    "changes": [
+      [
+        "alternativas.D",
+        "a promulgação da Lei dos Prefeitos, que concentrou poderes policiais e de recrutamento militar forçado nas mãos dos conservadores.",
+        "a Lei provincial nº 79, de 26 de julho de 1838 (Lei dos Prefeitos), que criou prefeitos, subprefeitos e agentes policiais, reforçando a autoridade local do governo provincial."
+      ],
+      [
+        "justificativa_gabarito",
+        "A Lei dos Prefeitos (1838) permitiu aos conservadores nomear autoridades locais com poder de prisão e recrutamento militar forçado, atingindo adversários bem-te-vis e a população pobre.",
+        "A Lei dos Prefeitos de 1838 reorganizou autoridades locais e agravou conflitos políticos e sociais. Os Anais do Senado de 1839 identificam a Lei nº 79, de 26/07/1838, e os cargos criados. Distinga o conteúdo do ato da interpretação de seus efeitos políticos."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-022",
+    "unit": "CG-GHM-06",
+    "id": "CG-GHM-06-FC004",
+    "kind": "flashcards",
+    "changes": [
+      [
+        "frente",
+        "Como Duque de Caxias (Luís Alves de Lima e Silva) venceu a Balaiada?",
+        "Como a atuação de Luís Alves de Lima e Silva se relacionou ao desfecho da Balaiada?"
+      ],
+      [
+        "verso",
+        "Combinou anistia seletiva para dividir os rebeldes livres/bem-te-vis com repressão implacável contra os escravizados/quilombolas de Negro Cosme.",
+        "O governo imperial combinou repressão, anistias seletivas e rendições. O tratamento dos participantes foi desigual, e a derrota envolveu vários fatores políticos e sociais. Não identifique automaticamente todos os rebeldes livres com os bem-te-vis nem todos os escravizados com um único grupo."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-023",
+    "unit": "CG-GHM-06",
+    "id": "CG-GHM-06-Q004",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.B",
+        "Voto secreto e feminino só vieram no Código Eleitoral de 1932 (Era Vargas).",
+        "O Código Eleitoral de 1932 instituiu nacionalmente o voto secreto e reconheceu o voto feminino, com antecedentes locais. A implantação plena desde 1891, como afirma B, não caracteriza a Primeira República."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-025",
+    "unit": "CG-GHM-07",
+    "id": "CG-GHM-07-Q002",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.C",
+        "A EFC estimulou justamente a instalação das guseiras em Açailândia.",
+        "A implantação dos projetos logísticos esteve associada à integração industrial do eixo de Açailândia, não à eliminação imediata das atividades de ferro-gusa."
+      ],
+      [
+        "analise_distratores.E",
+        "Acelerou a urbanização e os fluxos migratórios.",
+        "A expansão dos projetos esteve associada a reorganização urbana e fluxos migratórios, não à substituição total da população urbana por extrativismo; não foi a única causa desses processos."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-027",
+    "unit": "CG-GHM-08",
+    "id": "CG-GHM-08-FC001",
+    "kind": "flashcards",
+    "changes": [
+      [
+        "verso",
+        "Centro Histórico de São Luís (Cultural, 1997), Bumba Meu Boi do MA (Imaterial, 2019) e Lençóis Maranhenses (Natural, 2024).",
+        "Centro Histórico de São Luís (Patrimônio Mundial cultural, 1997); Complexo Cultural do Bumba meu boi do Maranhão (Lista Representativa do Patrimônio Cultural Imaterial da Humanidade, 2019); Parque Nacional dos Lençóis Maranhenses (Patrimônio Mundial natural, 2024). São três exemplos, não inventário exaustivo."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-028",
+    "unit": "CG-GHM-08",
+    "id": "CG-GHM-08-Q004",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.A",
+        "Nenhum dos três possui título UNESCO de Patrimônio da Humanidade.",
+        "Os bens listados não correspondem aos três reconhecimentos e anos solicitados."
+      ],
+      [
+        "analise_distratores.B",
+        "Infraestruturas portuárias/ferroviárias e Chapada das Mesas não têm título UNESCO.",
+        "Os bens e anos listados não correspondem aos três exemplos de inscrições solicitados."
+      ],
+      [
+        "analise_distratores.D",
+        "Não são Patrimônio Mundial da UNESCO.",
+        "Em 1997 foi inscrito o conjunto do Centro Histórico de São Luís, não os três bens isolados que a alternativa associa às inscrições."
+      ],
+      [
+        "analise_distratores.E",
+        "Não são Patrimônio Mundial da UNESCO.",
+        "Os bens indicados não correspondem aos três reconhecimentos solicitados."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-029",
+    "unit": "CG-POR-01",
+    "id": "CG-POR-01-Q005",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.B",
+        "Equivalência lógica fiel.",
+        "A opção mantém o sentido de que a tecnologia, sem intencionalidade docente, não assegura o avanço. Essa paráfrase modal é compatível com o enunciado, mas não constitui equivalência lógica estrita."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-031",
+    "unit": "CG-POR-02",
+    "id": "CG-POR-02-Q002",
+    "kind": "questoes",
+    "changes": [
+      [
+        "alternativas.A",
+        "prosopopeia (atribuição de vida a ser inanimado).",
+        "prosopopeia (atribuição de características, ações ou sentimentos humanos a seres não humanos ou entidades abstratas)."
+      ],
+      [
+        "analise_distratores.A",
+        "Sem personificação.",
+        "O nome da autora substitui sua obra; não há atribuição de característica humana a ser não humano ou entidade abstrata."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-033",
+    "unit": "CG-POR-03",
+    "id": "CG-POR-03-Q004",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.A",
+        "Proparoxítona.",
+        "Ge-o-grá-fi-co: a sílaba tônica grá é a antepenúltima."
+      ],
+      [
+        "analise_distratores.B",
+        "Proparoxítona.",
+        "Pú-bli-co: a sílaba tônica pú é a antepenúltima."
+      ],
+      [
+        "analise_distratores.C",
+        "Proparoxítona.",
+        "Lâm-pa-da: a sílaba tônica lâm é a antepenúltima."
+      ],
+      [
+        "analise_distratores.D",
+        "Proparoxítona.",
+        "Grá-fi-co: a sílaba tônica grá é a antepenúltima."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-034",
+    "unit": "CG-POR-03",
+    "id": "CG-POR-03-Q005",
+    "kind": "questoes",
+    "changes": [
+      [
+        "enunciado",
+        "Qual das palavras abaixo exemplifica derivação PREFIXAL E SUFIXAL (e NÃO parassintética)?",
+        "Na análise morfológica escolar tradicional, considerando as acepções usuais das palavras, qual exemplifica derivação PREFIXAL E SUFIXAL (e NÃO parassintética)?"
+      ],
+      [
+        "analise_distratores.D",
+        "Parassintética.",
+        "Na acepção usual de pôr-se ou pôr alguém de joelhos, ajoelhar é tradicionalmente analisado como formação parassintética de joelho. O critério é o processo de formação na acepção considerada, não a inexistência absoluta de sequências em outros usos."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-036",
+    "unit": "CG-POR-04",
+    "id": "CG-POR-04-FC004",
+    "kind": "flashcards",
+    "changes": [
+      [
+        "verso",
+        "'VIR' = verbo VER (Se ele vir o mapa = enxergar); 'VIER' = verbo VIR (Se ele vier à aula = comparecer).",
+        "No futuro do subjuntivo: vir é forma do verbo ver (se ele vir o mapa = enxergar); vier é forma do verbo vir (se ele vier à aula = comparecer). O contexto distingue as formas."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-037",
+    "unit": "CG-POR-04",
+    "id": "CG-POR-04-Q003",
+    "kind": "questoes",
+    "changes": [
+      [
+        "justificativa_gabarito",
+        "Verbo terminado em R/S/Z cai a consoante e usa 'lo/la' ('analisá-lo'); verbo terminado em som nasal (-am/-ão/-õe) usa 'no/na' ('puseram-nos').",
+        "Os complementos são objetos diretos masculinos. Em analisar, suprime-se o r final e usa-se -lo: analisá-lo. Depois da forma verbal terminada em som nasal puseram, o pronome os adapta-se a -nos: puseram-nos."
+      ],
+      [
+        "analise_distratores.A",
+        "Troca lo/no.",
+        "Analisar termina em r; exige -lo, e lhe não retoma o objeto direto plural os mapas."
+      ],
+      [
+        "analise_distratores.B",
+        "Erros de regência e terminação nasal.",
+        "Lhe não retoma o objeto direto o edital; após a forma nasal puseram, os adapta-se a -nos."
+      ],
+      [
+        "analise_distratores.C",
+        "Erros de assimilação.",
+        "Após r, o adapta-se a -lo com supressão do r; após som nasal, os adapta-se a -nos."
+      ],
+      [
+        "analise_distratores.E",
+        "Não cortou o 'r' de analisar.",
+        "Suprime-se o r de analisar; puseram exige adaptação nasal -nos."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-038",
+    "unit": "CG-POR-05",
+    "id": "CG-POR-05-Q003",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.A",
+        "Descreveria futuro do subjuntivo/pretérito.",
+        "A oração não situa o início da palestra numa hipótese futura: começara indica fato anterior a cheguei, ambos no passado."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-040",
+    "unit": "CG-POR-06",
+    "id": "CG-POR-06-Q002",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.E",
+        "Não se emprega crase diante de reduzir.",
+        "Não há crase antes do infinitivo reduzir. Na acepção de acarretar, a regência direta é a tradicionalmente recomendada (implica reduzir); não basta retirar o acento e manter a preposição a."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-042",
+    "unit": "CG-POR-07",
+    "id": "CG-POR-07-Q002",
+    "kind": "questoes",
+    "changes": [
+      [
+        "alternativas.A",
+        "Os candidatos inscritos no concurso da SEDUC-MA, realizarão a prova em abril de 2027.",
+        "Os participantes inscritos na formação, realizarão a atividade na segunda-feira."
+      ],
+      [
+        "alternativas.C",
+        "A Fundação Carlos Chagas, banca organizadora do certame divulgou o cronograma oficial.",
+        "A coordenadora, responsável pela formação divulgou o novo horário."
+      ],
+      [
+        "alternativas.E",
+        "O edital exige, que o candidato alcance média igual ou superior a seis.",
+        "O regulamento exige, que a equipe entregue o relatório."
+      ],
+      [
+        "analise_distratores.A",
+        "Vírgula proibida separando o sujeito ('Os candidatos...') do verbo ('realizarão').",
+        "A vírgula separa indevidamente o sujeito Os participantes inscritos na formação do verbo realizarão."
+      ],
+      [
+        "analise_distratores.C",
+        "Faltou a segunda vírgula para fechar o aposto explicativo (', banca organizadora do certame,').",
+        "Como o aposto explicativo responsável pela formação foi iniciado por vírgula, falta a vírgula de fechamento."
+      ],
+      [
+        "analise_distratores.E",
+        "Vírgula proibida entre o verbo ('exige') e seu objeto direto oracional ('que o candidato...').",
+        "A vírgula separa indevidamente o verbo exige de sua oração subordinada substantiva objetiva direta."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-044",
+    "unit": "CG-RLM-01",
+    "id": "CG-RLM-01-FC006",
+    "kind": "flashcards",
+    "changes": [
+      [
+        "frente",
+        "Como usar uma grade de relações arbitrárias?",
+        "Em uma grade de relações um a um, após confirmar um par, quais possibilidades podem ser excluídas?"
+      ],
+      [
+        "verso",
+        "Marque certezas e exclusões. Elimine linhas/colunas apenas se a relação for um a um. Teste todas as soluções compatíveis; não confunda possível com necessário.",
+        "Conserve a célula do par confirmado e exclua apenas as outras possibilidades da mesma linha e coluna. Isso vale quando a relação é um a um. Teste as soluções compatíveis e não confunda possibilidade com necessidade."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-046",
+    "unit": "CG-RLM-02",
+    "id": "CG-RLM-02-FC004",
+    "kind": "flashcards",
+    "changes": [
+      [
+        "frente",
+        "Qual a trinca pitagórica mais famosa em deslocamentos Norte/Leste?",
+        "Qual tripla pitagórica relaciona dois deslocamentos perpendiculares e a distância em linha reta?"
+      ],
+      [
+        "verso",
+        "3–4–5 e seus múltiplos (6–8–10, 9–12–15).",
+        "3–4–5 e seus múltiplos (6–8–10, 9–12–15). Os dois menores valores são catetos; o maior é a hipotenusa, isto é, a distância em linha reta. O percurso pelos catetos é a soma deles."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-047",
+    "unit": "CG-RLM-02",
+    "id": "CG-RLM-02-Q003",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.C",
+        "Estimativa incorreta.",
+        "12 km não satisfaz Pitágoras para catetos de 6 km e 8 km: √(36+64)=10 km."
+      ],
+      [
+        "analise_distratores.E",
+        "Multiplicou 6×8.",
+        "Multiplicar 6 km por 8 km dá 48 km², uma área, não uma distância."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-049",
+    "unit": "CG-RLM-03",
+    "id": "CG-RLM-03-Q002",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.C",
+        "12 é divisor comum, mas não o máximo; levaria a 10 pastas, não 12.",
+        "Se fossem 12 pastas de mesmo tamanho, cada uma teria 120/12=10 itens, número que não divide 48 nem 72. Usar 12 itens por pasta, em vez disso, daria 10 pastas, mas não o máximo de itens por pasta."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-051",
+    "unit": "CG-RLM-03",
+    "id": "CG-RLM-03-Q004",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.E",
+        "Erro de potenciação/ordem.",
+        "24 pode resultar de multiplicar os dois subresultados, 2×12. A expressão exige somá-los: 2+12=14."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-053",
+    "unit": "CG-RLM-04",
+    "id": "CG-RLM-04-Q003",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.C",
+        "Cálculo incorreto.",
+        "R$ 10.000,00 não corresponde à metade de R$ 24.000,00. A fração da escola é 5/(2+3+5)=5/10."
+      ],
+      [
+        "analise_distratores.D",
+        "Cálculo incorreto.",
+        "R$ 15.000,00 também não corresponde à metade do total; a cota unitária é R$ 2.400,00 e cinco cotas são R$ 12.000,00."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-055",
+    "unit": "CG-RLM-05",
+    "id": "CG-RLM-05-Q005",
+    "kind": "questoes",
+    "changes": [
+      [
+        "enunciado",
+        "Duas turmas têm os seguintes resultados em um índice hipotético de desempenho sem limite de 10: A = {7,7,7,7}; B = {1,7,7,13}. Ambas têm média 7. Quanto à dispersão, é correto afirmar que",
+        "Duas turmas têm os seguintes resultados em um índice hipotético de desempenho sem limite de 10, registrados como listas de quatro observações: A = (7, 7, 7, 7); B = (1, 7, 7, 13). Ambas têm média 7. Quanto à dispersão, é correto afirmar que"
+      ],
+      [
+        "analise_distratores.A",
+        "Turma B é mais heterogênea.",
+        "No índice observado, a turma A tem dispersão zero e a B tem dispersão positiva. Isso não permite inferir homogeneidade ou heterogeneidade em outros aspectos das turmas."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-057",
+    "unit": "CG-RLM-05",
+    "id": "CG-RLM-05-Q001",
+    "kind": "questoes",
+    "changes": [
+      [
+        "justificativa_gabarito",
+        "Média = (9+4+7+4+6)/5 = 30/5 = 6,0. Ordenando: {4, 4, 6, 7, 9} → Mediana (termo central) = 6,0. Moda (mais frequente) = 4,0.",
+        "Média = (9+4+7+4+6)/5 = 30/5 = 6,0. Rol ordenado: (4, 4, 6, 7, 9) → mediana (termo central) = 6,0. Moda (valor mais frequente) = 4,0."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-059",
+    "unit": "CG-INF-02",
+    "id": "CG-INF-02-Q004",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.D",
+        "Retorna o texto especificado.",
+        "O teste lógico A1>=6 é falso; a função SE devolve o texto do terceiro argumento, não um valor lógico."
+      ],
+      [
+        "analise_distratores.E",
+        "Sintaxe está correta.",
+        "Na sintaxe e com a entrada numérica indicadas, a função retorna o texto especificado para o ramo falso; não há erro a sinalizar."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-061",
+    "unit": "CG-INF-03",
+    "id": "CG-INF-03-Q002",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.A",
+        "Sintaxe inválida.",
+        "Os símbolos @ e # nessa consulta não estabelecem os filtros de domínio e formato em PDF solicitados."
+      ],
+      [
+        "analise_distratores.D",
+        "Busca executáveis.",
+        "filetype:exe não seleciona PDF, e site:all não delimita o domínio ma.gov.br. A consulta não cumpre as restrições pedidas."
+      ],
+      [
+        "analise_distratores.E",
+        "Sintaxe inadequada.",
+        "A consulta não combina site:ma.gov.br com filetype:pdf; não atende aos dois filtros."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-063",
+    "unit": "CG-INF-03",
+    "id": "CG-INF-03-Q004",
+    "kind": "questoes",
+    "changes": [
+      [
+        "justificativa_gabarito",
+        "Ctrl + Shift + T reabre a última aba fechada.",
+        "Ctrl + Shift + T é o atalho para restaurar aba fechada no contexto desktop indicado, quando o histórico está disponível. No Firefox, a restauração pode abranger aba ou janela fechada conforme a sequência e a sessão; não é garantia de recuperação de qualquer aba em todas as condições."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-066",
+    "unit": "CG-INF-05",
+    "id": "CG-INF-05-Q004",
+    "kind": "questoes",
+    "changes": [
+      [
+        "justificativa_gabarito",
+        "Interoperabilidade de sistemas e promoção de dados abertos são diretrizes da Lei 14.129, art. 3º, XIV. Integração pode evitar exigências repetidas, observados segurança, finalidade e restrições legais.",
+        "Interoperabilidade de sistemas e promoção de dados abertos são diretrizes da Lei nº 14.129/2021, art. 3º, XIV. A integração pode evitar exigências repetidas, observados segurança, finalidade e restrições legais. A aplicação a Estados, Distrito Federal e Municípios observa a adoção por atos próprios prevista no art. 2º; não se presume adesão local a partir deste exemplo."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-068",
+    "unit": "RED-FCC-01",
+    "id": "RED-FCC-01-Q001",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.B",
+        "Impacta diretamente o bloco de Tema (Recorte e Progressão), não apenas Morfossintaxe.",
+        "Na versão histórica do edital (17/11/2026), repertório predominante sem função argumentativa e conclusão desarticulada podem prejudicar os critérios de recorte e progressão. Não se trata de efeito limitado à morfossintaxe nem de perda fixa de pontos."
+      ],
+      [
+        "alternativas.C",
+        "tende a ser expressamente prejudicada pela banca tanto no Recorte Temático quanto na Progressão Textual.",
+        "pode prejudicar a avaliação de recorte temático e de progressão textual, pois repertório e conclusão precisam cumprir função no argumento."
+      ],
+      [
+        "enunciado",
+        "De acordo com os critérios oficiais de avaliação da Prova Discursiva – Redação estabelecidos no Edital SEAD/MA nº 01/2026 (Banca FCC), a abordagem de um candidato que estrutura sua redação predominantemente em torno de citações de autores consagrados e produtos culturais, encerrando-a com uma proposta de solução desarticulada dos argumentos desenvolvidos,",
+        "De acordo com os critérios oficiais de avaliação da Prova Discursiva – Redação estabelecidos na versão histórica do Edital SEAD/MA nº 01/2026 de 17/11/2026 (Banca FCC), a abordagem de um candidato que estrutura sua redação predominantemente em torno de citações de autores consagrados e produtos culturais, encerrando-a com uma proposta de solução desarticulada dos argumentos desenvolvidos,"
+      ]
+    ]
+  },
+  {
+    "ref": "COR-071",
+    "unit": "RED-FCC-02",
+    "id": "RED-FCC-02-Q002",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.D",
+        "A regra veda reprodução de textos da prova para preencher desenvolvimento.",
+        "Na versão histórica do edital de 17/11/2026, item 10.7, a reprodução total ou parcial de textos ou questões apresentados na prova prejudica todos os critérios; o dispositivo não estabelece exceção automática pelo uso de aspas nem restringe a regra à finalidade de preencher o desenvolvimento."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-073",
+    "unit": "RED-FCC-03",
+    "id": "RED-FCC-03-Q002",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.A",
+        "Regra do ENEM, não da FCC.",
+        "O capítulo 10 da versão histórica do edital (17/11/2026) exige conclusão relacionada aos argumentos, não a fórmula de cinco elementos de intervenção estatal. Não confunda esse critério com a matriz do ENEM, em que a proposta de intervenção não precisa ser exclusivamente estatal."
+      ]
+    ]
+  },
+  {
+    "ref": "COR-074",
+    "unit": "RED-FCC-03",
+    "id": "RED-FCC-03-Q003",
+    "kind": "questoes",
+    "changes": [
+      [
+        "enunciado",
+        "Um erro que compromete severamente a nota em Progressão Textual (3,00 pontos) é a chamada 'circularidade argumentativa'. Esse defeito ocorre quando o candidato",
+        "A circularidade argumentativa pode comprometer a progressão textual quando impede o avanço das ideias. Esse defeito ocorre quando o candidato"
+      ]
+    ]
+  },
+  {
+    "ref": "COR-076",
+    "unit": "RED-FCC-04",
+    "id": "RED-FCC-04-Q002",
+    "kind": "questoes",
+    "changes": [
+      [
+        "enunciado",
+        "No período 'Embora a conectividade digital amplie o acesso à informação, a ausência de leitura crítica fragiliza o debate público', o conectivo destacado estabelece relação lógico-semântica de",
+        "No período 'Embora a conectividade digital amplie o acesso à informação, a ausência de leitura crítica fragiliza o debate público', o conectivo 'embora' estabelece relação lógico-semântica de"
+      ]
+    ]
+  },
+  {
+    "ref": "COR-078",
+    "unit": "CE-GEO-14",
+    "id": "CE-GEO-14-EXP-Q008",
+    "kind": "questoes",
+    "changes": [
+      [
+        "analise_distratores.A",
+        "As regras variam.",
+        "As unidades de proteção integral admitem, em regra, apenas o uso indireto de recursos naturais, ressalvadas as hipóteses legais. As categorias de uso sustentável compatibilizam conservação e uso regulado; não se proíbem indistintamente todas as atividades."
+      ],
+      [
+        "analise_distratores.C",
+        "APAs possuem normas.",
+        "As APAs integram o grupo de uso sustentável, possuem objetivos de proteção ambiental e podem estabelecer normas e restrições ao uso, inclusive em propriedades privadas."
+      ]
+    ]
+  }
+]

@@ -1,9 +1,10 @@
+import { currentRevision as revisionFor, renderRevision as historicalItem } from '../engine/ca003Presentation';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowRight, BookOpen, CalendarClock, ChartNoAxesCombined, Check, CheckCircle2, CircleAlert, Clock3, Eye, Layers3, Undo2, X, Zap } from 'lucide-react';
-import { catalog, type Item } from '../content/catalog';
+import { curriculum as catalog, type Item } from '../content/catalog';
 import { letters, type Letter } from '../content/schema';
-import { displayLetter, historicalItem, labelForFeedback, presentationOrder, revisionFor } from '../engine/presentation';
+import { displayLetter, labelForFeedback, presentationOrder } from '../engine/presentation';
 import { day, ratings, schedule, type Rating, type Review, type StudyAttempt } from '../engine/progress';
 import { useVisual } from '../store/visual';
 import { studySound } from './studySound';
@@ -29,7 +30,7 @@ export function Practice({ session, attempts, reviews, onEdit, onExit, immersive
   const submissionId = `${session.id}:${index}`;
   const recorded = attempts.filter(attempt => attempt.submissionId?.startsWith(`${session.id}:`));
   const result = recorded.find(attempt => attempt.submissionId === submissionId);
-  const invalidated = itemIds.slice(0, index).some((_, position) =>
+  const invalidated = itemIds.slice(0, index).some((id, position) => catalog.items.has(id) &&
     !recorded.some(attempt => attempt.submissionId === `${session.id}:${position}`));
   useEffect(() => {
     if (invalidated) onEdit(current => ({ ...current, id: crypto.randomUUID(), index: 0, draft: emptyDraft }));
@@ -42,10 +43,16 @@ export function Practice({ session, attempts, reviews, onEdit, onExit, immersive
   }
 
   if (invalidated) return null;
+  // Keep legacy ordinals stable: presentation order and submission IDs use them.
+  if (!item && index < itemIds.length) return <section className="panel prose">
+    <h2>Item transferido para orientação</h2>
+    <p>Consulte Edital → Orientação ao candidato. O histórico permanece disponível.</p>
+    <button className="primary" onClick={()=>onEdit(s=>({...s,index:s.index+1,draft:emptyDraft}))}>Continuar sessão</button>
+  </section>;
   if (!item) return <section className="panel session-end">
     <CheckCircle2 size={30} />
     <h2>Sessão concluída</h2>
-    <p>{itemIds.length} itens praticados · {correct} respostas corretas ou recuperadas.</p>
+    <p>{recorded.length} itens praticados · {correct} respostas corretas ou recuperadas.</p>
     <button className="primary" onClick={onExit}>Voltar</button>
   </section>;
 
@@ -63,7 +70,7 @@ export function Practice({ session, attempts, reviews, onEdit, onExit, immersive
   const historical = Boolean(result && revision && result.editorialRevision !== revision);
   const shown = historical ? historicalItem(item, result?.editorialRevision) : item;
   return <div className="practice-shell" ref={area}>
-    <Prompt key={submissionId} item={shown} historical={historical} presentationVersion={result ? result.presentationVersion : session.presentationVersion} ordinal={index + 1} total={itemIds.length} immersionControl={button}
+    <Prompt key={submissionId} item={shown} historical={historical} presentationVersion={result ? result.presentationVersion : session.presentationVersion} ordinal={itemIds.slice(0,index+1).filter(id=>catalog.items.has(id)).length} total={itemIds.filter(id=>catalog.items.has(id)).length} immersionControl={button}
       previousReview={reviews.get(item.id)} arena={arena} combo={combo} recovery={session.recovery}
       draft={session.draft} submissionId={submissionId} result={result}
       onDraft={patch => onEdit(current => ({ ...current, draft: { ...current.draft, ...patch, editorialRevision: revision } }))}

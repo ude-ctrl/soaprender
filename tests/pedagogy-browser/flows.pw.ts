@@ -16,7 +16,7 @@ async function download(p:Page){await p.goto(route+'settings');const pending=p.w
 test('portal, shared chrome, question/card/VF, draft confirmation and independent indicators',async({page})=>{
  const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(base);await expect(page.getByRole('heading',{name:'Escolha seu curso'})).toBeVisible();
- await expect(page.getByRole('link',{name:/Acessar Geografia/})).toHaveAttribute('href','https://ude-ctrl.github.io/soaprender/');
+ await expect(page.getByRole('link',{name:/Acessar Geografia/})).toHaveAttribute('href','./geografia/index.html');
  await page.getByRole('link',{name:/Acessar EE-Pedagogia/}).click();
  await expect(page.getByRole('heading',{name:'Seu plano de estudos'})).toBeVisible();await expect(page.locator('.discipline-list li')).toHaveCount(6);
  await start(page,'question',first.topico_id);const firstChoice=page.locator('label.option').first();await firstChoice.click();await page.reload();await expect(page.locator('.option input:checked')).toHaveCount(1);

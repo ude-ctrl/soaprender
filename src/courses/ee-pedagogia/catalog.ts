@@ -1,3 +1,5 @@
+import changes from '../../content/ca003-PED.json';
+import { administrative, revise, practiceView } from '../../content/ca003';
 import { z } from 'zod';
 import raw from './bundle.json';
 import { unitSchema, disciplineSchema, authorialQuestionSchema, type Flashcard } from '../../content/schema';
@@ -34,8 +36,17 @@ export function createCatalog(input: unknown) {
   return {bundle,units,items,disciplines,counts};
 }
 export const catalog=createCatalog(raw);
+
+// Keep the pre-CA edition available for old attempts and v1 backup validation.
+export const revised = createCatalog(revise(raw,changes));
+export const reviewedIds = new Set(changes.filter(r=>r.kind!=='unidade').map(r=>r.id));
+export const excluded = administrative('PED');
+const active = practiceView(revised.bundle,excluded);
+active.resumo_cobertura.total_questoes = active.unidades.reduce((n,u)=>n+u.questoes.length,0);
+active.resumo_cobertura.total_flashcards = active.unidades.reduce((n,u)=>n+u.flashcards.length,0);
+export const curriculum = createCatalog(active);
 export const course={id:'ee-pedagogia',release:catalog.bundle.release_ca,name:'EE-Pedagogia',capabilities:['question','card','vf'] as const};
 export const labels:Record<Kind,string>={question:'Questões',card:'Flashcards',vf:'Verdadeiro ou falso'};
-export const list=(u:Unit,k:Kind)=>[...catalog.items.values()].filter(i=>i.unit.topico_id===u.topico_id&&i.kind===k);
+export const list=(u:Unit,k:Kind)=>[...curriculum.items.values()].filter(i=>i.unit.topico_id===u.topico_id&&i.kind===k);
 export const assets=import.meta.glob('./media/**/*.svg',{eager:true,query:'?url',import:'default'}) as Record<string,string>;
 export function mediaUrl(url:string){const key='./'+url.replace(/^\.\//,'');return assets[key]}

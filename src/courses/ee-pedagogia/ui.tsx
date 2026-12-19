@@ -4,7 +4,7 @@ import type { Unit as UIUnit } from '../../content/schema';
 import type { CourseUI } from '../../components/courseUI';
 import { buildIndex } from '../../content/sections';
 import { profiles, standard, behavior, type Profile, type VisualKey, type BehaviorKey } from '../../store/visual';
-import { catalog, mediaUrl } from './catalog';
+import { catalog as original, curriculum as catalog, mediaUrl } from './catalog';
 import { namespace, defaultPrefs, type Prefs } from './state';
 
 // Presentation-only projection. Never saved into the catalog/backup:
@@ -20,7 +20,7 @@ for(const u of units.values()){
 // Retain the curricular blocks, without claiming the historical weights are current.
 const blocks = catalog.bundle.edital.blocos;
 const disciplines = blocks.flatMap(b => b.disciplinas.map(d => ({...d, block:String(b.nome),weight:0})));
-const viewCatalog = {units, items, disciplines, bundle:{unidades:[...units.values()],resumo_cobertura:catalog.bundle.resumo_cobertura}};
+const viewCatalog = {archive:original.items,units, items, disciplines, bundle:{unidades:[...units.values()],resumo_cobertura:catalog.bundle.resumo_cobertura}};
 let index:ReturnType<typeof buildIndex> | undefined;
 
 export function PedagogyArt({className='mission-art'}:{className?:string}){

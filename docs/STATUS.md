@@ -95,3 +95,6 @@ Implementação experimental aprovada pela Direção, isolada de Geografia e sem
 ## EI-EE-PED-001 — padronização experimental (19/12/2026)
 
 Geografia estável como referência de interface; Pedagogia compartilha componentes, preserva acervo/cores/dados e V/F independente. [Checkpoint e reversão](ei-ee-ped-001/Padronizacao_2026-12-19.md). Homologação do proprietário pendente; nenhuma integração autorizada.
+
+## CA-003 v1.0 · 19/12/2026 · somente experiment/ei-ee-ped-001
+[Implementação e reversão](ca003/README.md): 78 correções / 140 campos + 22 realocações prospectivas. 51 propostas condicionadas fora. Preview privado inclui os dois cursos; aprovação visual anterior mantida. Aguarda aceite de conteúdo e homologação do proprietário. Sem integração em main.

@@ -9,14 +9,19 @@ import { studySound } from '../../components/studySound';
 import { reviewIndex } from '../../core/learning';
 import type { StudyAttempt } from '../../engine/progress';
 import type { Letter } from '../../content/schema';
-import { catalog } from './catalog';
+import { catalog as original, curriculum as catalog, reviewedIds } from './catalog';
+import { caRevision } from '../../content/ca003';
 import { newDraft, type Session, type Attempt } from './state';
 import type { Study } from './useStudy';
 
 export function InstitutionalPractice({session,skey,study,onExit,immersive,onImmersion}:{
  session:Session;skey:string;study:Study;onExit:()=>void;immersive:boolean;onImmersion:(v:boolean)=>void;
 }){
- const item=catalog.items.get(session.ids[session.index])!;
+ const id=session.ids[session.index];
+ const item=catalog.items.get(id);
+ const revision=reviewedIds.has(id)?caRevision:undefined;
+ const total=session.ids.filter(i=>catalog.items.has(i)).length;
+ const ordinal=session.ids.slice(0,session.index+1).filter(i=>catalog.items.has(i)).length;
  const {catalog:ui}=useCourseUI();
  const {area,button}=useImmersion(immersive,onImmersion);
  const d=session.draft;
@@ -25,21 +30,34 @@ export function InstitutionalPractice({session,skey,study,onExit,immersive,onImm
  const revealTime=useRef({id:d.submissionId,at:Date.now()});
  if(revealTime.current.id!==d.submissionId)revealTime.current={id:d.submissionId,at:Date.now()};
  const reviews=reviewIndex(study.attempts.filter(a=>a.kind!=='vf'));
- const save=(delta:Partial<typeof d>)=>study.save(skey,{...session,draft:{...d,...delta}});
+ const save=(delta:Partial<typeof d>)=>study.save(skey,{...session,draft:{...d,...delta,editorialRevision:revision}});
  function next(){
-  if(!confirmed)return;
+  if(item&&!confirmed)return;
   if(session.index+1<session.ids.length){study.save(skey,{...session,index:session.index+1,draft:newDraft(session.ids[session.index+1])});window.scrollTo(0,0)}
   else{setComplete(true);onImmersion(false);window.scrollTo(0,0)}
  }
- if(complete){return <section className="panel session-end"><CheckCircle2 size={30}/><h2>Sessão concluída</h2><p>{session.ids.length} itens praticados.</p><button className="primary" onClick={()=>{study.save(skey,undefined);onExit()}}>Voltar</button></section>}
- if(item.kind==='vf')return <div className="practice-shell" ref={area}><VFPrompt key={d.submissionId} item={item} draft={d} result={confirmed?.kind==='vf'?confirmed:undefined} ready={study.ready} ordinal={session.index+1} total={session.ids.length} immersionControl={button} save={save} record={choice=>study.record({itemId:item.id,submissionId:d.submissionId,at:Date.now(),wasRecovery:session.recovery,kind:'vf',choice})} next={next}/></div>;
- const display=ui.items.get(item.id)!;
+ if(complete){return <section className="panel session-end"><CheckCircle2 size={30}/><h2>Sessão concluída</h2><p>{total} itens praticados.</p><button className="primary" onClick={()=>{study.save(skey,undefined);onExit()}}>Voltar</button></section>}
+ if(!item)return <section className="panel prose"><h2>Item transferido para orientação</h2>
+ <p>Consulte Edital → Orientação ao candidato. O histórico permanece disponível.</p>
+ <button className="primary" onClick={next}>Continuar sessão</button></section>;
+ if(item.kind==='vf')return <div className="practice-shell" ref={area}><VFPrompt key={d.submissionId} item={item} draft={d} result={confirmed?.kind==='vf'?confirmed:undefined} ready={study.ready} ordinal={ordinal} total={total} immersionControl={button} save={save} record={choice=>study.record({itemId:item.id,submissionId:d.submissionId,at:Date.now(),wasRecovery:session.recovery,kind:'vf',choice})} next={next}/></div>;
+ const current=ui.items.get(item.id)!;
+ const previous=original.items.get(item.id)!;
+ const historical=Boolean(confirmed&&revision&&confirmed.editorialRevision!==revision);
+ const display=historical?{...current,data:previous.data} as typeof current:current;
+ if(study.ready&&!confirmed&&revision&&d.editorialRevision!==revision&&(d.choice!==null||d.revealed||d.excluded.length))
+   return <section className="panel prose"><h2>Este item foi revisado</h2>
+    <p>Seu rascunho anterior foi preservado. Confira-o antes de iniciar a versão corrigida.</p>
+    {typeof d.choice==='string'&&previous.kind==='question'&&<p>Escolha original {d.choice}: {previous.data.alternativas[d.choice]}</p>}
+    {d.excluded.length>0&&<p>Alternativas eliminadas: {d.excluded.join(', ')}</p>}
+    {d.revealed&&<p>A resposta do cartão anterior já havia sido revelada.</p>}
+    <button className="primary" onClick={()=>save(newDraft(id))}>Iniciar versão revisada</button></section>;
  const result=confirmed && confirmed.kind!=='vf'? confirmed:undefined;
- return <div className="practice-shell" ref={area}><Prompt key={d.submissionId} item={display} historical={false} ordinal={session.index+1} total={session.ids.length} arena={false} combo={0} recovery={session.recovery} previousReview={reviews.get(item.id)} immersionControl={button}
+ return <div className="practice-shell" ref={area}><Prompt key={d.submissionId} item={display} historical={historical} ordinal={ordinal} total={total} arena={false} combo={0} recovery={session.recovery} previousReview={reviews.get(item.id)} immersionControl={button}
  draft={{answer:typeof d.choice==='string'?d.choice:null,excluded:d.excluded.filter((l):l is Letter=>['A','B','C','D','E'].includes(l)),confidence:d.confidence,revealedAt:d.revealed?revealTime.current.at:undefined}}
  submissionId={d.submissionId} result={result} disabled={!study.ready}
  recordOverride={async(a:StudyAttempt)=>{
-   const base={itemId:item.id,submissionId:d.submissionId,at:a.at,wasRecovery:session.recovery};
+   const base={editorialRevision:revision,itemId:item.id,submissionId:d.submissionId,at:a.at,wasRecovery:session.recovery} as const;
    if(item.kind==='card'&&d.revealed)return study.record({...base,kind:'card',rating:a.rating});
    if(item.kind==='question'&&a.choice)return study.record({...base,kind:'question',choice:a.choice,rating:a.choice===item.data.gabarito?'good':'again',confidence:a.confidence});
    return false;

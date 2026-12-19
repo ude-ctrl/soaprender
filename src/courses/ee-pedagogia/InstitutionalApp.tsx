@@ -1,3 +1,4 @@
+import { Guidance } from '../../components/Guidance';
 import {useEffect,useLayoutEffect,useMemo,useRef,useState} from 'react';
 import {ArrowLeft,BookOpen,CalendarClock,ChartNoAxesCombined,ChevronRight,FileText,Flame,House,Layers3,ListChecks,Map,Moon,PanelLeftClose,PanelLeftOpen,Settings2,Sun,Zap,ArrowRight} from 'lucide-react';
 import {CourseUIContext,useCourseUI} from '../../components/courseUI';
@@ -15,7 +16,7 @@ import {PracticeSelector} from '../../components/PracticeSelector';
 import {mastery,reviewIndex,reviewQueue,stats} from '../../core/learning';
 import type {Item as UIItem} from '../../content/catalog';
 import type {Unit as UIUnit} from '../../content/schema';
-import {catalog,list,type Kind,type Item} from './catalog';
+import {curriculum as catalog,list,type Kind,type Item} from './catalog';
 import {namespace} from './state';
 import {useStudy,type Study} from './useStudy';
 import {courseUI,usePedVisual} from './ui';
@@ -142,8 +143,8 @@ function CourseLayout({hash,study}:{hash:string;study:Study}){
      path==='trail'?<StudyMap reviews={reviews} disciplineId={discipline} onDiscipline={chooseDiscipline} onUnit={openUnit}/>:
      path==='review'?<div className="standard-page"><ReviewPage immersive={immersive} onImmersion={setImmersive} due={due} reviews={reviews} onPractice={recoverGroup} extra={<VFErrors study={study} recover={recover} onSelect={()=>openNav('vf')}/>}/></div>:
      path==='progress'?<><PerformancePage reviews={reviews} attempts={learning} onDiscipline={chooseDiscipline}/><PedPerformance study={study}/></>:
-     path==='settings'?<div className="standard-page"><PedSettings study={study} onCourses={()=>openNav('courses')}/></div>:
-     path==='exam'?<div className="standard-page"><header className="page-heading"><h1>Edital e estratégia</h1></header><PedExamGuide/></div>:
+     path==='settings'?<div className="standard-page"><PedSettings study={study} onCourses={()=>openNav('courses')}/><button className="guidance-mobile" onClick={()=>go('exam')}>Edital e orientação ao candidato</button></div>:
+     path==='exam'?<div className="standard-page"><header className="page-heading"><h1>Edital e estratégia</h1></header><Guidance course="PED" attempts={learning}/><PedExamGuide/></div>:
      invalid?<section className="standard-page"><h1>Endereço inválido</h1><button onClick={()=>go('')}>Voltar ao início</button></section>:
      <><StudyHome reviews={reviews} due={due} attempts={learning} lastUnit={study.last} onUnit={openUnit} onDiscipline={chooseDiscipline} onPractice={openNav} onReview={()=>go('review')} onMap={()=>go('trail')} onPerformance={()=>go('progress')} onVF={()=>openNav('vf')}/></>}
   </main>

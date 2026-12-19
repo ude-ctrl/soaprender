@@ -1,0 +1,49 @@
+{
+  "bases": {
+    "GEO": {
+      "blob": "18bf7e66fb11a7fa6bcc7c2e1038174d35cf78ed",
+      "sha_git": "46f9627e8a8788c035b7c049d03254450ad3eb576b6158d5b0f32e2292c069a5",
+      "sha_CA": "6ba80ed18ce053870e4c6b775d77be6edae050e4ef5d85c8b81cc934dad86e81",
+      "diferenca": "CA = Git + LF; objetos integrais iguais",
+      "sha_json_compacto": "4970f1e9531e4b888ed9b3b06a4698722a9ebc17cd31b8aa930d16351cb22420"
+    },
+    "PED": {
+      "blob": "bc52a82822193a20c653a6b05d9a0230077301f5",
+      "sha_git": "0fdb01f6624c5355b175826c29ce8059163cd671ad87d5801b12459818ccbd5c",
+      "sha_CA": "412cdac8a99eabeabcb605486e61d59ae34d2b22e6e493f92d75c7f803d2c0d7",
+      "diferenca": "CA = Git + LF; objetos integrais iguais",
+      "sha_json_compacto": "c298f9ba3404b997805adcbb2200188cddd609a16919792ce99679eac78eac6e"
+    }
+  },
+  "ledger_F00": 2535,
+  "stages": [
+    {
+      "grupo": "SCI-01",
+      "alvos": 7,
+      "campos": 20,
+      "sha_objetos": "d99edd46fda32a7e4f7bac701179df3be7f4935efea0a82cc91e8895d0019d05"
+    },
+    {
+      "grupo": "SCI-02",
+      "alvos": 2,
+      "campos": 4,
+      "sha_objetos": "4c41b1e6eecdc3361040f1e36b4a2df4477a3fbe4477cfc982dd228830d6d04f"
+    },
+    {
+      "grupo": "SCI-03",
+      "alvos": 2,
+      "campos": 2,
+      "sha_objetos": "00513a92abc48c024c02cc2d14d4474968ea3c238bce109a257c223ef692d835"
+    },
+    {
+      "grupo": "P2",
+      "alvos": 67,
+      "campos": 114,
+      "sha_objetos": "64a2ddb60be671b8c4e2dba1f1bd56fd73d398277985fa6b55541f6a58ef2e51"
+    }
+  ],
+  "isoladas": 78,
+  "campos": 140,
+  "administrativos": 22,
+  "condicionais_excluidas": 51
+}

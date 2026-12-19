@@ -17,7 +17,7 @@ export function ReviewPage({ due, reviews, onPractice, immersive, onImmersion, e
   const [tab, setTab] = useState<'due' | 'errors'>('due');
   const errors = [...catalog.items.values()].filter(item => reviews.get(item.id)?.error);
   const items = tab === 'due' ? due : errors;
-  const future = [...reviews.values()].map(review => review.due).filter(dueAt => dueAt > Date.now()).sort((a, b) => a - b)[0];
+  const future = [...reviews].filter(([id])=>catalog.items.has(id)).map(([,review]) => review.due).filter(dueAt => dueAt > Date.now()).sort((a, b) => a - b)[0];
 
   return <div ref={area} className="review-page"><div className="immerse-control">{button}</div>
     <header className="page-heading"><h1>Revisões</h1>
