@@ -98,3 +98,6 @@ Geografia estável como referência de interface; Pedagogia compartilha componen
 
 ## CA-003 v1.0 · 19/12/2026 · somente experiment/ei-ee-ped-001
 [Implementação e reversão](ca003/README.md): 78 correções / 140 campos + 22 realocações prospectivas. 51 propostas condicionadas fora. Preview privado inclui os dois cursos; aprovação visual anterior mantida. Aguarda aceite de conteúdo e homologação do proprietário. Sem integração em main.
+
+## Candidato GitHub Pages · 19/12/2026 · EI
+Preparação sobre 263a93f9d7b81b51e2eaf4d35633b8ba9ebf22c9. Geografia na raiz original, portal em cursos/ e EE-Pedagogia em ee-pedagogia/. O build integrado é dist/; dist-pedagogy/ continua exclusivo da homologação, com ordem de entrada e origem diferentes. npm run test:pages verifica o artefato integrado. Neste candidato, publicação exige workflow manual com SHA da main autorizado. Não executar merge ou publicação sem autorização expressa do proprietário. Base de reversão: 4ad3ffc31d645e9fc85c89888e78c8a7c57505d9.

@@ -13,10 +13,17 @@ import './portal.css';
 import '../courses/ee-pedagogia/palette.css';
 import {Portal} from './Portal';
 import {InstitutionalApp,prefix} from '../courses/ee-pedagogia/InstitutionalApp';
+const pages=import.meta.env.MODE==='pages';
+const isPed=pages&&document.body.dataset.entry==='ee-pedagogia';
+function routeHash(){
+ if(isPed&&!location.hash.startsWith(prefix))return prefix;
+ return location.hash||'#/';
+}
 function App(){
- const [hash,setHash]=useState(location.hash||'#/');
- useEffect(()=>{const change=()=>setHash(location.hash||'#/');window.addEventListener('hashchange',change);return()=>window.removeEventListener('hashchange',change)},[]);
+ const [hash,setHash]=useState(routeHash);
+ useEffect(()=>{const change=()=>setHash(routeHash());window.addEventListener('hashchange',change);return()=>window.removeEventListener('hashchange',change)},[]);
  useEffect(()=>{if(!hash.startsWith(prefix)){document.documentElement.dataset.appearance='light';document.documentElement.dataset.profile='standard';delete document.documentElement.dataset.course}},[hash]);
+ if(pages&&!isPed)return <Portal/>;
  return hash.startsWith(prefix)?<InstitutionalApp hash={hash}/>:hash==='#/'||hash==='#'?<Portal/>:<main className="standard-page"><h1>Endereço inválido</h1><a href="#/">Voltar aos cursos</a></main>
 }
 createRoot(document.getElementById('root')!).render(<App/>);

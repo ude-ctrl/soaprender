@@ -109,7 +109,7 @@ function CourseLayout({hash,study}:{hash:string;study:Study}){
   try{sessionStorage.setItem(namespace+'return:'+skey,'review')}catch{}
   study.start(skey,family,first.kind,true);go('recover/'+first.id);
  }
- function openNav(t:Nav){if(t==='question'||t==='card'||t==='vf')go('select/'+t);else if(t==='courses'){try{sessionStorage.removeItem(namespace+'immersive')}catch{};location.hash='#/'}else go(t==='home'?'':t==='map'?'trail':t==='performance'?'progress':t)}
+ function openNav(t:Nav){if(t==='question'||t==='card'||t==='vf')go('select/'+t);else if(t==='courses'){try{sessionStorage.removeItem(namespace+'immersive')}catch{};if(import.meta.env.MODE==='pages')location.assign('../cursos/');else location.hash='#/'}else go(t==='home'?'':t==='map'?'trail':t==='performance'?'progress':t)}
  function exitSession(){let back='review';try{back=sessionStorage.getItem(namespace+'return:'+key)??'review'}catch{};go(back)}
  function onFocus(target:'question'|'card'|'review'){if(target==='review')go('review');else open(target,suggested)}
  function practiceUnit(k:Kind){if(unit)open(k,unit)}

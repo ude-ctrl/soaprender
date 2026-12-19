@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { Download, RotateCcw, Upload } from 'lucide-react';
+import { experimental } from '../store/experiment';
+import { BookOpen, Download, RotateCcw, Upload } from 'lucide-react';
 import { type UserProgress } from '../engine/progress';
 import { PreferenceFields } from './VisualControls';
 import { Personalization } from './Personalization';
@@ -78,6 +79,9 @@ export function Settings() {
       {message && <p role="status">{message}</p>}
       <button className="danger" onClick={() => setReset(true)}><RotateCcw size={17} /> Reset geral</button>
     </section>
+    {!experimental && <section className="panel preferences"><h2>Cursos</h2>
+      <button onClick={()=>location.assign('./cursos/')}><BookOpen size={17}/> Voltar aos cursos</button>
+    </section>}
     {imported && <Confirm title="Importar progresso?" action="Substituir" onCancel={() => setImported(null)}
       onConfirm={async () => {
         if (!await replace(imported)) return false;

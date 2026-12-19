@@ -175,6 +175,9 @@ export default function App() {
           {target === 'review' && due.length > 0 && <span className="nav-count" aria-hidden="true">{due.length}</span>}
           <span className="nav-tip" aria-hidden="true">{label}</span>
         </button>)}
+        {!experimental && <button className="nav-courses" aria-label="Cursos" onClick={()=>location.assign('./cursos/')}>
+          <BookOpen size={19}/><span className="nav-label">Cursos</span><span className="nav-tip" aria-hidden="true">Cursos</span>
+        </button>}
       </nav>
       <Contours />
       <p className="sidebar-exam"><span>SEDUC–MA</span><small>Professor de Geografia</small></p>
