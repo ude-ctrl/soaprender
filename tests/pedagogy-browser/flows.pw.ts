@@ -28,7 +28,21 @@ test('portal, shared chrome, question/card/VF, draft confirmation and independen
 test('shared themes and reader controls across viewport, keyboard focus and search',async({page})=>{
  await page.goto(route+'unit/CG-RLM-01');await expect(page.locator('.reader-copy')).toBeVisible();await btn(page,'Sumário da unidade').focus();await page.keyboard.press('Enter');await expect(page.getByRole('dialog',{name:'Sumário da unidade'})).toBeVisible();await page.keyboard.press('Escape');await expect(btn(page,'Sumário da unidade')).toBeFocused();
  await btn(page,'Síntese').click();await expect(page.locator('.summary-body')).toBeVisible();await btn(page,'Teoria').click();
- await btn(page,'Foco Total').click();await expect(page.locator('.site-sidebar')).toBeHidden();await page.reload();await expect(page.locator('.site-sidebar')).toBeHidden();await page.keyboard.press('Escape');await expect(page.locator('.site-sidebar')).toBeVisible();
+ const sidebar=page.locator('.site-sidebar');
+ const exitFocus=btn(page,'Sair do Foco Total');
+ await btn(page,'Foco Total').click();
+ await expect(exitFocus).toHaveAttribute('aria-pressed','true');
+ await expect(sidebar).toBeHidden();
+ await page.reload();
+ // Hidden also matches a missing element. Wait for the restored reader before Escape.
+ await expect(page.locator('[id="CG-RLM-01--inicio"]')).toBeVisible();
+ await expect(exitFocus).toBeVisible();
+ await expect(exitFocus).toHaveAttribute('aria-pressed','true');
+ await expect(sidebar).toHaveCount(1);
+ await expect(sidebar).toBeHidden();
+ await exitFocus.press('Escape');
+ await expect(sidebar).toBeVisible();
+ await expect(btn(page,'Foco Total')).toHaveAttribute('aria-pressed','false');
  await btn(page,'Buscar unidade ou assunto').click();await page.getByRole('searchbox').fill('CG-RLM-01');await page.locator('.search-results li button').first().click();await expect(page.locator('[id="CG-RLM-01--inicio"]')).toBeFocused();
  for(const width of [320,375,768,1024,1440]){await page.setViewportSize({width,height:900});await page.goto(route+'settings');for(const theme of ['Padrão','Escuro','Conforto']){await btn(page,theme).click();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true)}}
  await page.reload();await expect(page.locator('html')).toHaveAttribute('data-profile','comfort');
@@ -49,8 +63,24 @@ test('manual recovery, scoped reset and original backup round trip',async({page}
 });
 test('14 figuras preservadas, leitura e prática em 375px',async({page})=>{
  await page.setViewportSize({width:375,height:812});let count=0;
- for(const u of raw.unidades.filter(u=>u.teoria_md.includes('.svg)'))){await page.goto(route+'unit/'+u.topico_id);await expect(page.locator('.reader-copy')).toBeVisible();
- for(const img of await page.locator('.reader-copy img').all()){await img.scrollIntoViewIfNeeded();await expect.poll(()=>img.evaluate((el:HTMLImageElement)=>el.naturalWidth)).toBeGreaterThan(0);count++}expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true)}
+ for(const u of raw.unidades.filter(u=>u.teoria_md.includes('.svg)'))){
+  await page.goto(route+'unit/'+u.topico_id);
+  // Hash navigation can complete while the preceding article is still on screen.
+  const reader=page.locator('.reader-copy').filter({has:page.locator('[id="'+u.topico_id+'--inicio"]')});
+  await expect(reader).toBeVisible();
+  const images=reader.locator('img');
+  const expected=u.teoria_md.split('.svg)').length-1;
+  await expect(images).toHaveCount(expected);
+  for(let i=0;i<expected;i++){
+   // Resolve the current image on each poll, including after a React render.
+   await expect.poll(()=>images.nth(i).evaluate((img:HTMLImageElement)=>{
+    img.scrollIntoView({block:'center',behavior:'instant'});
+    return img.isConnected && img.complete && img.naturalWidth>0 && img.naturalHeight>0;
+   })).toBe(true);
+   count++;
+  }
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
+ }
  expect(count).toBe(14);await start(page,'question',first.topico_id);await answer(page,'A');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
 });
 test('falha de armazenamento, caminho inválido, foco e recuperação da sessão',async({page})=>{
