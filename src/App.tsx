@@ -1,6 +1,7 @@
+import { Guidance } from './components/Guidance';
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, CalendarClock, ChartNoAxesCombined, BookOpen, ChevronRight, FileText, Flame, House, Layers3, ListChecks, Map, Moon, PanelLeftClose, PanelLeftOpen, Settings2, Sun, Zap } from 'lucide-react';
-import { catalog, type Item } from './content/catalog';
+import { curriculum as catalog, type Item } from './content/catalog';
 import { mastery, reviewIndex, reviewQueue, stats } from './engine/progress';
 import { experimental } from './store/experiment';
 import { useStudy } from './store/study';
@@ -174,6 +175,9 @@ export default function App() {
           {target === 'review' && due.length > 0 && <span className="nav-count" aria-hidden="true">{due.length}</span>}
           <span className="nav-tip" aria-hidden="true">{label}</span>
         </button>)}
+        {!experimental && <button className="nav-courses" aria-label="Cursos" onClick={()=>location.assign('./cursos/')}>
+          <BookOpen size={19}/><span className="nav-label">Cursos</span><span className="nav-tip" aria-hidden="true">Cursos</span>
+        </button>}
       </nav>
       <Contours />
       <p className="sidebar-exam"><span>SEDUC–MA</span><small>Professor de Geografia</small></p>
@@ -219,8 +223,8 @@ export default function App() {
           <button className="back session-exit" onClick={exitSession}><ArrowLeft size={17} /> Sair da sessão</button>
           <Practice session={session} attempts={progress.attempts} reviews={reviews} onEdit={change => checkpoints.edit(session, change)} onExit={exitSession}
             immersive={immersive} onImmersion={setImmersive} />
-        </> : page === 'settings' ? <div className="standard-page"><Settings /></div> :
-          page === 'exam' ? <div className="standard-page"><header className="page-heading"><h1>Edital e estratégia</h1></header><ExamGuide /></div> :
+        </> : page === 'settings' ? <div className="standard-page"><Settings /><button className="guidance-mobile" onClick={()=>go('exam')}>Edital e orientação ao candidato</button></div> :
+          page === 'exam' ? <div className="standard-page"><header className="page-heading"><h1>Edital e estratégia</h1></header><Guidance course="GEO" attempts={progress.attempts} /><ExamGuide /></div> :
           page === 'performance' ? <PerformancePage reviews={reviews} attempts={progress.attempts} onDiscipline={openDiscipline} /> :
           page === 'map' ? <StudyMap reviews={reviews} disciplineId={discipline} onDiscipline={openDiscipline} onUnit={openUnit} /> :
           page === 'home' ? <StudyHome reviews={reviews} due={due} attempts={progress.attempts} onUnit={openUnit}

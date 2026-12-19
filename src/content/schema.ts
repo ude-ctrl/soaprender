@@ -12,7 +12,7 @@ const media = {
   optionExplanations: strings.optional(),
 };
 
-const question = z.looseObject({
+const questionBase = z.looseObject({
   questao_id: text,
   origem: text,
   referencia_prova: text,
@@ -24,13 +24,16 @@ const question = z.looseObject({
   dificuldade: text,
   subtopico: text,
   ...media,
-}).superRefine((item, ctx) => {
+});
+function validateDistractors(item: Pick<z.infer<typeof questionBase>, "gabarito" | "analise_distratores">, ctx: z.RefinementCtx) {
   for (const key of letters) {
     if (key !== item.gabarito && !item.analise_distratores[key]) {
       ctx.addIssue({ code: 'custom', message: `Distrator ${key} sem análise` });
     }
   }
-});
+}
+export const questionSchema = questionBase.superRefine(validateDistractors);
+export const authorialQuestionSchema = questionBase.extend({referencia_prova: text.optional()}).superRefine(validateDistractors);
 
 const flashcard = z.looseObject({
   card_id: text, frente: text, verso: text, tipo: text, tags: strings, ...media,
@@ -40,7 +43,7 @@ const reference = z.looseObject({
   referencia_abnt: text, tipo: text, nivel_autoridade: z.number(), url: z.string().optional(),
 });
 
-const unit = z.looseObject({
+export const unitSchema = z.looseObject({
   topico_id: text,
   slug: text,
   disciplina_id: text,
@@ -57,11 +60,11 @@ const unit = z.looseObject({
     quadro_comparativo: z.array(z.record(text, z.union([text, z.number()]))),
     checklist_revisao: strings,
   }),
-  questoes: z.array(question).min(1),
+  questoes: z.array(questionSchema).min(1),
   flashcards: z.array(flashcard).min(1),
 });
 
-const discipline = z.looseObject({
+export const disciplineSchema = z.looseObject({
   disciplina_id: text,
   nome: text,
   unidades: z.array(z.looseObject({ id: text, slug: text, titulo: text, status: text, prioridade: text })),
@@ -79,7 +82,7 @@ export const bundleSchema = z.looseObject({
     identificacao: z.looseObject({ edital_numero: text, banca_organizadora: text, site_oficial: text }),
     blocos: z.array(z.looseObject({
       bloco_id: text, nome: text, questoes_bloco: z.number(), peso_bloco: z.number(),
-      disciplinas: z.array(discipline),
+      disciplinas: z.array(disciplineSchema),
     })),
   }),
   perfil_banca_fcc: z.looseObject({
@@ -89,10 +92,10 @@ export const bundleSchema = z.looseObject({
   matriz_pesos_estrategia: z.looseObject({
     matematica_objetiva: z.looseObject({ formula: text, conclusao_objetiva: text }),
   }),
-  unidades: z.array(unit).min(1),
+  unidades: z.array(unitSchema).min(1),
 });
 
-export type Unit = z.infer<typeof unit>;
-export type QuizQuestion = z.infer<typeof question>;
+export type Unit = z.infer<typeof unitSchema>;
+export type QuizQuestion = z.infer<typeof questionSchema>;
 export type Flashcard = z.infer<typeof flashcard>;
-export type Discipline = z.infer<typeof discipline>;
+export type Discipline = z.infer<typeof disciplineSchema>;

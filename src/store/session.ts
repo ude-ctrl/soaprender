@@ -1,7 +1,7 @@
 import { editionKey } from './experiment';
 import { useRef, useState } from 'react';
 import { z } from 'zod';
-import { catalog, type Item } from '../content/catalog';
+import { catalog, curriculum, type Item } from '../content/catalog';
 import { letters } from '../content/schema';
 
 const pageSchema = z.enum(['home', 'map', 'unit', 'review', 'performance', 'exam', 'settings']);
@@ -66,6 +66,7 @@ export function useSessionCheckpoints() {
 
   function start(items: Item[], recovery: boolean,
     context: Pick<PracticeSession, 'returnTo' | 'scrollY' | 'unitId' | 'discipline'>) {
+    items = items.filter(item=>curriculum.items.has(item.id));
     const first = items[0];
     if (!first) return;
     const itemIds = items.map(item => item.id);

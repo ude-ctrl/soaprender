@@ -1,3 +1,5 @@
+import changes from './ca003-GEO.json';
+import { administrative, revise, practiceView } from './ca003';
 import raw from '../../seduc-ma-bundle.json';
 import { bundleSchema, type Flashcard, type QuizQuestion, type Unit } from './schema';
 
@@ -55,3 +57,12 @@ export function createCatalog(input: unknown) {
 }
 
 export const catalog = createCatalog(raw);
+
+// Keep the pre-CA edition available for old attempts and v1 backup validation.
+export const revised = createCatalog(revise(raw,changes));
+export const reviewedIds = new Set(changes.filter(r=>r.kind!=='unidade').map(r=>r.id));
+export const excluded = administrative('GEO');
+const active = practiceView(revised.bundle,excluded);
+active.resumo_cobertura.total_questoes = active.unidades.reduce((n,u)=>n+u.questoes.length,0);
+active.resumo_cobertura.total_flashcards = active.unidades.reduce((n,u)=>n+u.flashcards.length,0);
+export const curriculum = createCatalog(active);

@@ -6,6 +6,8 @@ const bundle = JSON.parse(readFileSync(new URL('../../seduc-ma-bundle.json', imp
 const cartography = bundle.unidades.find(unit => unit.topico_id === 'CE-GEO-02')!;
 const redaction = bundle.unidades.find(unit => unit.topico_id === 'RED-FCC-02')!;
 
+const eligibleCards = redaction.flashcards.filter(c=>c.card_id!=='RED-FCC-02-FC001');
+
 test('seletor mostra a unidade, quantidade e permite escolher outra sem perder o contexto', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 760 });
   await page.goto('/');
@@ -17,13 +19,17 @@ test('seletor mostra a unidade, quantidade e permite escolher outra sem perder o
   await dialog.getByLabel('Disciplina', { exact: true }).selectOption(redaction.disciplina_id);
   await dialog.getByLabel('Unidade', { exact: true }).selectOption(redaction.topico_id);
   await expect(dialog.getByRole('heading', { name: redaction.titulo })).toBeVisible();
-  await expect(dialog.getByText(redaction.topico_id + ' · ' + redaction.flashcards.length + ' flashcards')).toBeVisible();
+  await expect(dialog.getByText(redaction.topico_id + ' · ' + eligibleCards.length + ' flashcards')).toBeVisible();
+  expect(redaction.flashcards).toHaveLength(20);
+  expect(eligibleCards).toHaveLength(19);
   const bounds = await dialog.boundingBox();
   expect(bounds!.x).toBeGreaterThanOrEqual(0);
   expect(bounds!.x + bounds!.width).toBeLessThanOrEqual(320);
   await dialog.getByRole('button', { name: 'Iniciar prática' }).click();
-  await expect(page.locator('.card-position')).toHaveText('1 / ' + redaction.flashcards.length);
+  await expect(page.locator('.card-position')).toHaveText('1 / ' + eligibleCards.length);
   await expect.poll(() => page.evaluate(() => JSON.parse(sessionStorage.getItem('soaprender.practice.v1')!).active)).toBe('card:' + redaction.topico_id);
+  const ids = await page.evaluate(()=>{const s=JSON.parse(sessionStorage.getItem('soaprender.practice.v1')!);return s.saved[s.active].itemIds});
+  expect(ids).toEqual(eligibleCards.map(c=>c.card_id));
   await page.getByRole('button', { name: 'Sair da sessão' }).click();
   await page.getByRole('button', { name: 'Questões FCC', exact: true }).click();
   await page.keyboard.press('Escape');

@@ -87,3 +87,17 @@ A auditoria científica do acervo segue pendente. Sincronização entre disposit
 ## Missão 007 — avaliação experimental DE v1.4
 
 O PR #25 integrou as correções CA v0.2 à base publicada `e280bb8`. A homologação científica permanece com o CA. O refinamento DE v1.4 está em avaliação na branch experimental. O relatório reúne o build navegável, os testes, as evidências visuais e o ensaio de restauração. [Abrir entrega da Missão 007](experimento-de-v1.4/README.md)
+
+## EE-PEDAGOGIA — EI-EE-PED-001 v0.2 (branch experimental)
+
+Implementação experimental aprovada pela Direção, isolada de Geografia e sem autorização de merge/deploy. [Checkpoint técnico e execução local](ei-ee-ped-001/README.md). Acervo CA L08: 40 unidades, 880 itens. Homologação funcional e verificações de compatibilidade/acessibilidade remanescentes não equivalem a publicação.
+
+## EI-EE-PED-001 — padronização experimental (19/12/2026)
+
+Geografia estável como referência de interface; Pedagogia compartilha componentes, preserva acervo/cores/dados e V/F independente. [Checkpoint e reversão](ei-ee-ped-001/Padronizacao_2026-12-19.md). Homologação do proprietário pendente; nenhuma integração autorizada.
+
+## CA-003 v1.0 · 19/12/2026 · somente experiment/ei-ee-ped-001
+[Implementação e reversão](ca003/README.md): 78 correções / 140 campos + 22 realocações prospectivas. 51 propostas condicionadas fora. Preview privado inclui os dois cursos; aprovação visual anterior mantida. Aguarda aceite de conteúdo e homologação do proprietário. Sem integração em main.
+
+## Candidato GitHub Pages · 19/12/2026 · EI
+Preparação sobre 263a93f9d7b81b51e2eaf4d35633b8ba9ebf22c9. Geografia na raiz original, portal em cursos/ e EE-Pedagogia em ee-pedagogia/. O build integrado é dist/; dist-pedagogy/ continua exclusivo da homologação, com ordem de entrada e origem diferentes. npm run test:pages verifica o artefato integrado. Neste candidato, publicação exige workflow manual com SHA da main autorizado. Não executar merge ou publicação sem autorização expressa do proprietário. Base de reversão: 4ad3ffc31d645e9fc85c89888e78c8a7c57505d9.

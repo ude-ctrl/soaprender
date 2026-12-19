@@ -1,0 +1,39 @@
+/* Institutional components and layout are inherited from Geografia.
+   Only color tokens and the approved Pedagogia illustration differ. */
+:root[data-course="ee-pedagogia"] {
+  --base:#f8f6f0; --surface:#fffdf8; --subtle:#e7efed; --line:#cbd3d0;
+  --text:#19303a; --muted:#52646a; --accent:#175569; --accent-wash:#e7efed;
+  --on-accent:#fff; --gold:#93662e; --ornament:#b28144; --warm:#fbefd8; --card:#faf6ee;
+  --rail:#173d50; --rail-text:#f7f5ed; --rail-muted:#c7dce3; --rail-line:#587b8c;
+  --rail-accent:#f2c36f; --control-line:#637f88; --accent-border:#4b7887;
+}
+:root[data-course="ee-pedagogia"][data-appearance="dark"] {
+  --base:#101f29; --surface:#172c37; --subtle:#203844; --line:#49636b;
+  --text:#eaf0ed; --muted:#b5c7cc; --accent:#91d1df; --accent-wash:#23434d;
+  --on-accent:#102b35; --gold:#e5bb83; --ornament:#e5bb83; --warm:#383027; --card:#172c37;
+  --rail:#173d50; --control-line:#83a4af; --accent-border:#91d1df;
+}
+:root[data-course="ee-pedagogia"][data-palette="comfort"][data-appearance="light"] {
+  --base:#eee9dc; --surface:#f8f3e7; --subtle:#e4e6d9; --line:#c6c3b5; --card:#f8f3e7;
+  --text:#293c40; --muted:#53615d; --accent:#235b67; --accent-wash:#e4e6d9;
+  --gold:#805927; --ornament:#a67942; --rail:#263f46; --control-line:#6c7e7f; --accent-border:#4c7883;
+}
+[data-course="ee-pedagogia"] .study-view .site-sidebar {
+  --subtle:#214759; --accent-wash:#28566c;
+}
+[data-course="ee-pedagogia"] .site-sidebar .contour-art {opacity:.55;}
+[data-course="ee-pedagogia"] .reader-copy img {max-width:100%;height:auto}
+[data-course="ee-pedagogia"] .nav-courses {margin-top:6px}
+[data-course="ee-pedagogia"] .reading-view .navigation .nav-vf {display:none}
+[data-course="ee-pedagogia"] .ped-vf-panel {margin-top:1rem}
+[data-course="ee-pedagogia"] .ped-courses-link {display:inline-flex;gap:6px;min-height:44px;align-items:center;font-weight:600}
+[data-course="ee-pedagogia"] .ped-history {overflow-wrap:anywhere}
+@media(max-width:639px){
+  [data-course="ee-pedagogia"] .navigation :is(.nav-vf,.nav-courses){display:none}
+  [data-course="ee-pedagogia"] .mobile-practice{flex-wrap:wrap}
+}
+
+[data-course="ee-pedagogia"] .ped-reset-scope {min-width:0;max-width:100%;flex:1 1 240px}
+[data-course="ee-pedagogia"] .ped-reset-scope select {display:block;width:100%;min-width:0;max-width:100%;}
+/* Keep the approved palette; ensure normal-size flashcard labels meet AA. */
+:root[data-course="ee-pedagogia"][data-profile="standard"] .card-discipline {color:#855a29}

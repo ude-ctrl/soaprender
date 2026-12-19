@@ -1,5 +1,5 @@
 import { PersonalizationDialog } from './PersonalizationDialog';
-import { editionKey } from '../store/experiment';
+import { useCourseUI } from './courseUI';
 import { Maximize, Minimize, type LucideIcon } from 'lucide-react';
 import { useEffect, useLayoutEffect, useRef, useSyncExternalStore, type ButtonHTMLAttributes, type Ref } from 'react';
 
@@ -16,6 +16,7 @@ function subscribe(listener: () => void) {
 }
 
 export function usePreference<T extends string | boolean>(key: string, fallback: T, values: readonly T[]) {
+  const {key: editionKey} = useCourseUI();
   const storageKey = editionKey(`soaprender.layout.${key}`);
   const value = useSyncExternalStore(subscribe, () => {
     let saved = fallbackValues.get(storageKey);

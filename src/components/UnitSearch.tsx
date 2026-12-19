@@ -1,7 +1,7 @@
 import { ArrowUpRight, Search, X } from 'lucide-react';
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { getStudyIndex } from '../content/studyIndex';
+import { useCourseUI } from './courseUI';
 import { localQuery, normalize, search, snippet } from '../content/sections';
 import { IconButton } from './LayoutControls';
 
@@ -15,7 +15,8 @@ export function UnitSearch({ onSelect, disabled }: { onSelect: (unitId: string, 
   const [query, setQuery] = useState('');
   const [limit, setLimit] = useState(20);
   const [opened, setOpened] = useState(false);
-  const index = useMemo(() => opened ? getStudyIndex() : undefined, [opened]);
+  const {index: getStudyIndex} = useCourseUI();
+  const index = useMemo(() => opened ? getStudyIndex() : undefined, [opened, getStudyIndex]);
   const matches = useMemo(() => index ? search(index, query) : [], [index, query]);
   const hasQuery = Boolean(normalize(query));
 

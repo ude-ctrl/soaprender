@@ -1,0 +1,21 @@
+.portal{--pbg:#f8f6f0;--pink:#193c37;--pmuted:#596964;--pline:#d7ded5;--pgold:#93662e;background:var(--pbg);color:var(--pink);min-height:100vh;font-family:"Source Sans 3 Variable",system-ui,sans-serif}
+.portal-header{max-width:1170px;margin:auto;padding:25px 34px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--pline)}
+.portal-brand{display:flex;align-items:center;gap:10px}.portal-brand svg{color:var(--pgold);width:33px;height:33px}.portal-brand strong{font:700 29px/1 "Source Serif 4 Variable",Georgia,serif;letter-spacing:-.055em}
+.portal-header .portal-edition{font-size:12px;color:var(--pmuted);text-align:right}
+.portal-main{max-width:1170px;padding:46px 34px 24px;margin:auto}.portal-intro{max-width:740px;margin:0 auto 32px;text-align:center}
+.portal-intro .eyebrow{color:var(--pgold)}.portal-intro h1{font:700 clamp(34px,4.5vw,54px)/1.1 "Source Serif 4 Variable",Georgia,serif;letter-spacing:-.045em;margin:0 auto 13px}.portal-intro p{color:var(--pmuted);font-size:16px}
+.course-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.course-card{--course-bg:#edf1e8;--course-ink:#193d35;--course-accent:#174d3c;--course-line:#b9c9b8;display:flex;flex-direction:column;overflow:hidden;background:var(--course-bg);color:var(--course-ink);border:1px solid var(--course-line);border-radius:12px;padding:22px 25px 23px;min-width:0}
+.course-card.ped{--course-bg:#e8eff1;--course-ink:#173d50;--course-accent:#175569;--course-line:#b5cbd0}
+.course-card .course-art{display:block;width:100%;height:130px;color:var(--course-accent);margin:0 0 15px}
+.course-card .course-label{font-size:11px;font-weight:750;letter-spacing:.12em;color:var(--course-accent);text-transform:uppercase;margin-bottom:7px}
+.course-card h2{font:700 clamp(30px,3.4vw,40px)/1.1 "Source Serif 4 Variable",Georgia,serif;letter-spacing:-.035em;margin:0 0 6px}
+.course-card .role{font-size:15px;margin:0 0 14px;min-height:45px}
+.course-card .course-action{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--course-accent);color:#fff;border:1px solid var(--course-accent);border-radius:7px;text-decoration:none;padding:10px 14px;min-height:45px;font:700 15px/1.4 system-ui,sans-serif;margin-top:auto}
+.course-card .course-action:hover{filter:brightness(.94);background:var(--course-accent)}
+.course-card .course-action:focus-visible{outline:3px solid var(--course-accent);outline-offset:4px}
+.course-card small{color:var(--course-ink);font-size:12px;display:block;margin-top:9px;line-height:1.35;min-height:31px}
+.portal-footer{margin:24px auto 0;border-top:1px solid var(--pline);padding:16px 0;font-size:12px;color:var(--pmuted);text-align:center}
+.portal a:focus-visible,.portal button:focus-visible{outline-color:#175569}
+@media(max-width:760px){.portal-header{padding:18px 16px 16px}.portal-brand strong{font-size:25px}.portal-brand svg{width:28px;height:28px}.portal-header .portal-edition{font-size:10px;max-width:100px}.portal-main{padding:26px 16px 18px}.portal-intro{margin-bottom:24px}.portal-intro p{font-size:14px}.course-grid{grid-template-columns:1fr;gap:13px}.course-card{padding:17px 18px 18px}.course-card .course-art{height:99px;margin-bottom:9px}.course-card .role{min-height:0;margin-bottom:12px}.course-card small{min-height:0}.portal-footer{margin-top:17px}.course-crumb strong{font-size:11px}.course-crumb small{font-size:10px}}
+.course-card small{min-height:0}.course-card .course-action{margin-top:auto}

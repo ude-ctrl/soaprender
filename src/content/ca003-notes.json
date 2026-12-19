@@ -1,0 +1,160 @@
+[
+  {
+    "titulo": "Conferência documental do concurso",
+    "texto": "Consulte o edital oficial, as retificações autenticadas e as comunicações da banca. Não presuma critérios de desempate, datas ou regras de habilitação a partir de versões antigas ou de material de treino.",
+    "natureza": "orientacao_geral",
+    "fonte": "CUR-C02-H06; C01 fontes da FCC",
+    "id": "ORI-EDITAL",
+    "ocorrencias_origem": [
+      {
+        "curso": "GEO",
+        "unidade": "CG-POR-01",
+        "id": "CG-POR-01-FC006"
+      },
+      {
+        "curso": "PED",
+        "unidade": "CG-POR-01",
+        "id": "CG-POR-01-FC006"
+      }
+    ]
+  },
+  {
+    "titulo": "Plataformas de reuniões virtuais",
+    "texto": "Microsoft Teams, Zoom e Google Meet são exemplos de serviços de reuniões virtuais. A lista é exemplificativa, não afirma que as três plataformas estejam previstas no edital vigente. Recursos podem variar por licença, edição e configuração.",
+    "natureza": "referencia_tecnica_consulta",
+    "fonte": "CA003-F00-04-C09-I02: TEAMS, ZOOM, MEET e C01",
+    "id": "ORI-PLATAFORMAS",
+    "ocorrencias_origem": [
+      {
+        "curso": "GEO",
+        "unidade": "CG-INF-02",
+        "id": "CG-INF-02-FC006"
+      }
+    ]
+  },
+  {
+    "titulo": "Pontuação e habilitação — versão histórica",
+    "texto": "Na versão de abertura de 17/11/2026, o capítulo 10 estabelecia nota máxima 10 e mínima de habilitação 6 (itens 10.13 e 10.13.1). Esses valores servem apenas como referência histórica até confirmação oficial.",
+    "natureza": "metadado_historico_condicionado",
+    "fonte": "Cap.10, 10.13 e 10.13.1; C01; F00-04 C11/C12",
+    "id": "ORI-REDACAO-NOTAS",
+    "ocorrencias_origem": [
+      {
+        "curso": "GEO",
+        "unidade": "RED-FCC-01",
+        "id": "RED-FCC-01-FC001"
+      },
+      {
+        "curso": "PED",
+        "unidade": "RED-FCC-01",
+        "id": "RED-FCC-01-FC001"
+      }
+    ],
+    "aviso": "Referência histórica: edital de abertura SEAD/MA nº 01/2026, versão de 17/11/2026; a suspensão foi comunicada em 14/12/2026. Não é confirmação das regras vigentes, datas, vagas, inscrições ou retomada. Consulte os atos oficiais e suas retificações autenticadas antes de usar para orientação de prova."
+  },
+  {
+    "titulo": "Critérios de tema — versão histórica",
+    "texto": "No capítulo 10 da versão de 17/11/2026, o bloco Tema totalizava 7 pontos: Recorte Temático (2), Interpretação Crítica dos Textos de Apoio (2) e Progressão Textual (3). Os dois primeiros somavam 4 pontos; Progressão Textual era o maior subcritério isolado. Use como orientação histórica, não como exercício de decorar pesos.",
+    "natureza": "metadado_historico_condicionado",
+    "fonte": "Cap.10, 10.4.1 a–c; C01; F00-04 C11/C12",
+    "id": "ORI-REDACAO-TEMA",
+    "ocorrencias_origem": [
+      {
+        "curso": "GEO",
+        "unidade": "RED-FCC-01",
+        "id": "RED-FCC-01-FC002"
+      },
+      {
+        "curso": "GEO",
+        "unidade": "RED-FCC-02",
+        "id": "RED-FCC-02-Q005"
+      },
+      {
+        "curso": "GEO",
+        "unidade": "RED-FCC-02",
+        "id": "RED-FCC-02-FC001"
+      },
+      {
+        "curso": "GEO",
+        "unidade": "RED-FCC-03",
+        "id": "RED-FCC-03-Q001"
+      },
+      {
+        "curso": "GEO",
+        "unidade": "RED-FCC-03",
+        "id": "RED-FCC-03-FC001"
+      },
+      {
+        "curso": "GEO",
+        "unidade": "RED-FCC-03",
+        "id": "RED-FCC-03-EXP-FC014"
+      },
+      {
+        "curso": "PED",
+        "unidade": "RED-FCC-01",
+        "id": "RED-FCC-01-FC002"
+      },
+      {
+        "curso": "PED",
+        "unidade": "RED-FCC-02",
+        "id": "RED-FCC-02-Q005"
+      },
+      {
+        "curso": "PED",
+        "unidade": "RED-FCC-02",
+        "id": "RED-FCC-02-FC001"
+      },
+      {
+        "curso": "PED",
+        "unidade": "RED-FCC-03",
+        "id": "RED-FCC-03-Q001"
+      },
+      {
+        "curso": "PED",
+        "unidade": "RED-FCC-03",
+        "id": "RED-FCC-03-FC001"
+      }
+    ],
+    "aviso": "Referência histórica: edital de abertura SEAD/MA nº 01/2026, versão de 17/11/2026; a suspensão foi comunicada em 14/12/2026. Não é confirmação das regras vigentes, datas, vagas, inscrições ou retomada. Consulte os atos oficiais e suas retificações autenticadas antes de usar para orientação de prova."
+  },
+  {
+    "titulo": "Critérios de norma-padrão — versão histórica",
+    "texto": "Na versão de 17/11/2026, o bloco Domínio da Norma-Padrão totalizava 3 pontos: Coesão Textual (1,60), Propriedade Vocabular (0,80) e Morfossintaxe (0,60). A coesão representava mais da metade desse bloco. Consulte a grade vigente antes da prova; pratique as habilidades, não apenas os valores.",
+    "natureza": "metadado_historico_condicionado",
+    "fonte": "Cap.10, 10.4.2/10.4.3 e grade; C01; F00-04 C11/C12",
+    "id": "ORI-REDACAO-NORMA",
+    "ocorrencias_origem": [
+      {
+        "curso": "GEO",
+        "unidade": "RED-FCC-01",
+        "id": "RED-FCC-01-Q002"
+      },
+      {
+        "curso": "GEO",
+        "unidade": "RED-FCC-01",
+        "id": "RED-FCC-01-FC003"
+      },
+      {
+        "curso": "GEO",
+        "unidade": "RED-FCC-04",
+        "id": "RED-FCC-04-FC001"
+      },
+      {
+        "curso": "PED",
+        "unidade": "RED-FCC-01",
+        "id": "RED-FCC-01-Q002"
+      },
+      {
+        "curso": "PED",
+        "unidade": "RED-FCC-01",
+        "id": "RED-FCC-01-FC003"
+      },
+      {
+        "curso": "PED",
+        "unidade": "RED-FCC-04",
+        "id": "RED-FCC-04-FC001"
+      }
+    ],
+    "aviso": "Referência histórica: edital de abertura SEAD/MA nº 01/2026, versão de 17/11/2026; a suspensão foi comunicada em 14/12/2026. Não é confirmação das regras vigentes, datas, vagas, inscrições ou retomada. Consulte os atos oficiais e suas retificações autenticadas antes de usar para orientação de prova."
+  }
+]

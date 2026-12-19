@@ -1,6 +1,6 @@
 import { useId, useState } from 'react';
 import { BookOpen, Layers3, ListChecks, Check } from 'lucide-react';
-import { catalog } from '../content/catalog';
+import { useCourseUI } from './courseUI';
 import { useVisual, profileNames, type Profile } from '../store/visual';
 import { PreferenceFields } from './VisualControls';
 
@@ -17,7 +17,9 @@ export function Personalization({ reading = false }: { reading?: boolean }) {
   const [sample, setSample] = useState<'reading' | 'question' | 'card'>('reading');
   const [picked, setPicked] = useState('');
   const [revealed, setRevealed] = useState(false);
+  const {catalog,pedagogy} = useCourseUI();
   const unit = catalog.bundle.unidades[0];
+  const palette = pedagogy ? {standard:['#173d50','#f8f6f0','#175569','#93662e'],dark:['#173d50','#101f29','#91d1df','#e5bb83'],comfort:['#263f46','#eee9dc','#235b67','#805927']} : swatches;
   const concept = unit.sintese_fcc.conceitos_nucleares[0];
   const question = unit.questoes[0];
   const card = unit.flashcards[0];
@@ -26,7 +28,7 @@ export function Personalization({ reading = false }: { reading?: boolean }) {
     {reading && <PreferenceFields group="reading" />}
     <fieldset className="profiles"><legend>Perfil visual</legend>
       {(Object.keys(profileNames) as Profile[]).map(id => <button key={id} aria-pressed={!custom && profile === id}
-        onClick={() => void select(id)}><span className="profile-palette" aria-hidden="true">{swatches[id].map(color =>
+        onClick={() => void select(id)}><span className="profile-palette" aria-hidden="true">{palette[id].map(color =>
           <i key={color} style={{background: color}}/>)}</span><span>{profileNames[id]}{!custom && profile === id && <Check size={15}/>}</span><small aria-hidden="true">{descriptions[id]}</small></button>)}
     </fieldset>
     <p className="profile-state" role="status">{custom ? 'Personalizado' : 'Perfil · ' + profileNames[profile]}</p>
