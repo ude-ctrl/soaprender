@@ -91,3 +91,7 @@ O PR #25 integrou as correções CA v0.2 à base publicada `e280bb8`. A homologa
 ## EE-PEDAGOGIA — EI-EE-PED-001 v0.2 (branch experimental)
 
 Implementação experimental aprovada pela Direção, isolada de Geografia e sem autorização de merge/deploy. [Checkpoint técnico e execução local](ei-ee-ped-001/README.md). Acervo CA L08: 40 unidades, 880 itens. Homologação funcional e verificações de compatibilidade/acessibilidade remanescentes não equivalem a publicação.
+
+## EI-EE-PED-001 — padronização experimental (19/12/2026)
+
+Geografia estável como referência de interface; Pedagogia compartilha componentes, preserva acervo/cores/dados e V/F independente. [Checkpoint e reversão](ei-ee-ped-001/Padronizacao_2026-12-19.md). Homologação do proprietário pendente; nenhuma integração autorizada.

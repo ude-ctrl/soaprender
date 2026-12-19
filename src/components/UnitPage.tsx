@@ -1,6 +1,6 @@
 import { ArrowLeft, ArrowUpRight, Eye, FileText, Layers3, ListChecks, RotateCcw, Target } from 'lucide-react';
 import { useLayoutEffect, useRef, useState, type ReactNode } from 'react';
-import { getStudyIndex } from '../content/studyIndex';
+import { useCourseUI } from './courseUI';
 import { unitStart } from '../content/sections';
 import { SectionMenu, jumpTo } from './SectionMenu';
 import type { Item } from '../content/catalog';
@@ -8,17 +8,19 @@ import type { Unit } from '../content/schema';
 import { useStudy } from '../store/study';
 import { Editorial, Prose, Summary, Theory } from './Content';
 import { useImmersion, usePreference } from './LayoutControls';
-import { editionKey } from '../store/experiment';
+
 import { Confirm } from './Settings';
 import { FontSizeShortcut } from './VisualControls';
 import { UnitContinuation } from './UnitContinuation';
 
-export function UnitPage({ unit, score, onBack, onPractice, onUnit, immersive, onImmersion, intent }: {
+export function UnitPage({ unit, score, onBack, onPractice, onUnit, immersive, onImmersion, intent, extra, vfAction }: {
+  extra?: ReactNode; vfAction?: ()=>void;
   unit: Unit; score: number; onBack: () => void; onPractice: (kind: Item['kind']) => void; onUnit: (id: string) => void;
   immersive: boolean; onImmersion: (active: boolean) => void;
   intent?: { unitId: string; sectionId?: string; nonce: number } | null;
 }) {
-  const tabKey = editionKey('reader-tab.' + unit.topico_id, 'soaprender.reader-tab.' + unit.topico_id);
+  const course = useCourseUI();
+  const tabKey = course.key('reader-tab.' + unit.topico_id, 'soaprender.reader-tab.' + unit.topico_id);
   const [tab, setTab] = useState<'theory' | 'summary'>(() => {
     try { return sessionStorage.getItem(tabKey) === 'summary' ? 'summary' : 'theory'; }
     catch { return 'theory'; }
@@ -30,11 +32,12 @@ export function UnitPage({ unit, score, onBack, onPractice, onUnit, immersive, o
   const [reset, setReset] = useState(false);
   const [right, setRight] = usePreference('reader-tools', false, [true, false]);
   const [compact, setCompact] = useState(() => window.matchMedia('(max-width: 1040px)').matches);
-  const resetProgress = useStudy(state => state.reset);
+  const geoReset = useStudy(state => state.reset);
+  const resetProgress = course.reset ?? geoReset;
   const { area, button } = useImmersion(immersive, onImmersion, true);
   const keyConcept = unit.sintese_fcc.conceitos_nucleares[0];
   const recall = unit.flashcards[0];
-  const sections = getStudyIndex().sections.get(unit.topico_id) ?? [];
+  const sections = course.index().sections.get(unit.topico_id) ?? [];
   const consumed = useRef<number | undefined>(undefined);
   const [notice, setNotice] = useState('');
   useLayoutEffect(() => {
@@ -65,6 +68,7 @@ export function UnitPage({ unit, score, onBack, onPractice, onUnit, immersive, o
     <div className="reader-links">
       <button onClick={() => onPractice('card')}><Layers3 size={17} /> Flashcards <ArrowUpRight size={14} /></button>
       <button onClick={() => onPractice('question')}><ListChecks size={17} /> Questões <ArrowUpRight size={14} /></button>
+      {vfAction && <button onClick={vfAction}><ListChecks size={17} /> V/F <ArrowUpRight size={14} /></button>}
     </div>
     <section className="reader-note"><h3><FileText size={19} /> Mapa da unidade</h3>
       <ul>{unit.edital_subtopicos.map(topic => <li key={topic}>{topic}</li>)}</ul>
@@ -111,6 +115,7 @@ export function UnitPage({ unit, score, onBack, onPractice, onUnit, immersive, o
         </header>
         {notice && <p role="status" className="muted">{notice}</p>}
         <div>{tab === 'theory' ? <Theory unit={unit} /> : <Summary unit={unit} />}</div>
+        {extra}
         <UnitContinuation unit={unit} onPractice={onPractice} onUnit={onUnit} onBack={onBack} />
       </article>
     </div>

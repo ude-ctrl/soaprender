@@ -10,7 +10,7 @@ import { studySound } from './studySound';
 import { useStudy } from '../store/study';
 import { emptyDraft, type Draft, type PracticeSession } from '../store/session';
 import { Editorial, Media, Prose } from './Content';
-import { Cartography } from './EditorialArt';
+import { useCourseUI } from './courseUI';
 import { IconButton, useImmersion } from './LayoutControls';
 
 const ratingLabels: Record<Rating, string> = { again: 'Errei', hard: 'Difícil', good: 'Bom', easy: 'Fácil' };
@@ -85,8 +85,9 @@ function intervalLabel(milliseconds: number) {
   return `em ${hours} h`;
 }
 
-function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, immersionControl,
-  draft, submissionId, result, onDraft, onNext, historical, presentationVersion }: {
+export function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, immersionControl,
+  draft, submissionId, result, onDraft, onNext, historical, presentationVersion, recordOverride, disabled = false }: {
+  recordOverride?: (attempt: StudyAttempt) => Promise<boolean>; disabled?: boolean;
   item: Item; ordinal: number; total: number; arena: boolean; combo: number; recovery: boolean;
   previousReview?: Review; immersionControl: ReactNode; historical: boolean; presentationVersion?: 1;
   draft: Draft; submissionId: string; result?: StudyAttempt; onDraft: (patch: Partial<Draft>) => void; onNext: () => void;
@@ -98,7 +99,9 @@ function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, 
   const [showReview, setShowReview] = useState(true);
   const [saving, setSaving] = useState(false);
   const [seconds, setSeconds] = useState(arenaSeconds);
-  const record = useStudy(state => state.record);
+  const geoRecord = useStudy(state => state.record);
+  const record = recordOverride ?? geoRecord;
+  const {catalog, Art, pedagogy} = useCourseUI();
   const { settings } = useVisual();
   const systemReduced = useReducedMotion();
   const reduced = systemReduced || settings.motion === 'reduce';
@@ -136,11 +139,11 @@ function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, 
   useEffect(() => { if (revealedAt !== undefined) revealed.current?.focus(); }, [revealedAt]);
 
   function attempt(rating: Rating, at: number): StudyAttempt {
-    return { submissionId, choice: isQuestion ? answer ?? undefined : undefined, itemId: item.id, rating, at, wasRecovery: recovery, confidence: isQuestion ? confidence : undefined, editorialRevision: revisionFor(item.id), presentationVersion };
+    return { submissionId, choice: isQuestion ? answer ?? undefined : undefined, itemId: item.id, rating, at, wasRecovery: recovery, confidence: isQuestion ? confidence : undefined, editorialRevision: pedagogy ? undefined : revisionFor(item.id), presentationVersion };
   }
 
   async function grade(rating: Rating) {
-    if (submitted.current || result) return;
+    if (submitted.current || result || disabled) return;
     submitted.current = true;
     setSaving(true);
     if (await record(attempt(rating, Date.now())) && settings.sound === 'on' && isQuestion) {
@@ -177,7 +180,7 @@ function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, 
     <div className={`practice-layout ${hasAside ? 'practice-has-aside' : ''} ${isQuestion ? 'question-layout' : 'flashcard-layout'}`}>
       <div className="practice-column">
       <section className={`practice ${isQuestion ? 'question-sheet' : 'flashcard-sheet'}`}>
-        {!isQuestion && <Cartography className="card-art" />}
+        {!isQuestion && <Art className="card-art" />}
         {timed && <div className="timer" aria-hidden="true">
           <motion.div initial={false} animate={{ scaleX: seconds / arenaSeconds }} transition={{ duration: reduced ? 0 : .2 }} />
         </div>}
@@ -223,7 +226,7 @@ function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, 
                 <option value="know">Sei</option><option value="think">Acho que sei</option><option value="guess">Chutei</option>
               </select>
             </label>
-            <button className="primary" disabled={!answer || saving} onClick={() => {
+            <button className="primary" disabled={!answer || saving || disabled} onClick={() => {
               if (answer) grade(answer === item.data.gabarito ? 'good' : 'again');
             }}>Confirmar resposta <ArrowRight size={16} /></button>
           </div>}
@@ -237,7 +240,7 @@ function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, 
               <div className="ratings">
                 {ratings.map(rating => {
                   const preview = schedule(previousReview, attempt(rating, revealedAt));
-                  return <button key={rating} disabled={saving} onClick={() => grade(rating)}>
+                  return <button key={rating} disabled={saving || disabled} onClick={() => grade(rating)}>
                     <strong>{ratingLabels[rating]}</strong><small>{intervalLabel(preview.due - revealedAt)}</small>
                   </button>;
                 })}
@@ -264,7 +267,7 @@ function Prompt({ item, ordinal, total, arena, combo, recovery, previousReview, 
           <details open={settings.distractors === 'open'}><summary>Análise dos distratores</summary>
           <dl>{order.filter(letter => letter !== item.data.gabarito).map(letter =>
             <div key={letter}><dt>Alternativa {labelForFeedback(order, letter)}</dt><dd>{item.data.analise_distratores[letter]}</dd></div>)}</dl></details>
-          <small>{item.data.referencia_prova}</small>
+          {item.data.referencia_prova && <small>{item.data.referencia_prova}</small>}
         </div>}
       </aside>}
       {item.kind === 'card' && <aside className="flashcard-aside" aria-label="Progresso e revisão dos flashcards">

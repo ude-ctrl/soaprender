@@ -1,4 +1,4 @@
-import { useSyncExternalStore } from 'react';
+import { createContext, useContext, useSyncExternalStore } from 'react';
 import { editionKey } from './experiment';
 import { useStudy } from './study';
 
@@ -20,10 +20,11 @@ export const behavior = {
 };
 export type VisualKey = keyof typeof standard;
 export type BehaviorKey = keyof typeof behavior;
-const storageKey = editionKey('preferences', 'soaprender.visual.v1');
+const storageKey = import.meta.env.VITE_PEDAGOGY ? 'soaprender:ee-pedagogia:v1:unused-geo-visual' : editionKey('preferences', 'soaprender.visual.v1');
 const media = typeof window !== 'undefined' ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 let memory = '{}';
 function read() {
+  if (import.meta.env.VITE_PEDAGOGY) return memory;
   try {
     const saved = localStorage.getItem(storageKey);
     if (saved !== null || memory !== '{}') return saved ?? memory;
@@ -54,7 +55,7 @@ function subscribe(listener: () => void) {
     media?.removeEventListener('change', listener);
   };
 }
-export function useVisual() {
+function useGeoVisual() {
   const saved = decode(useSyncExternalStore(subscribe, read));
   const systemDark = useSyncExternalStore(subscribe, () => media?.matches ?? false);
   const appearance = useStudy(state => state.progress.appearance);
@@ -78,4 +79,11 @@ export function useVisual() {
     write({ ...current, paper: next, theme: 'manual' });
   }
   return { profile, custom, settings, dark, auto: saved.theme === 'auto', select, change };
+}
+
+export const VisualContext = createContext<ReturnType<typeof useGeoVisual> | null>(null);
+export function useVisual() {
+  const override = useContext(VisualContext);
+  const legacy = useGeoVisual();
+  return override ?? legacy;
 }

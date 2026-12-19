@@ -1,5 +1,5 @@
 import { ChevronRight } from 'lucide-react';
-import { catalog } from '../content/catalog';
+import { useCourseUI } from './courseUI';
 import { mastery, type Review } from '../engine/progress';
 import { DisciplineList } from './StudyOverview';
 
@@ -7,6 +7,7 @@ export function StudyMap({ reviews, disciplineId, onDiscipline, onUnit }: {
   reviews: ReadonlyMap<string, Review>; disciplineId: string;
   onDiscipline: (id: string) => void; onUnit: (id: string) => void;
 }) {
+  const { catalog, vfCount } = useCourseUI();
   const { disciplines, units } = catalog;
   const discipline = disciplines.find(item => item.disciplina_id === disciplineId) ?? disciplines[0];
   return <>
@@ -25,6 +26,7 @@ export function StudyMap({ reviews, disciplineId, onDiscipline, onUnit }: {
               <button className="unit-link" onClick={() => onUnit(topic.id)}>
                 <span className="unit-label"><strong>{topic.titulo}</strong>
                   <small>{unit.questoes.length} questões · {unit.flashcards.length} flashcards
+                    {Boolean(vfCount?.(topic.id)) && ` · ${vfCount!(topic.id)} V/F`}
                     {topic.status === 'em_auditoria' && ' · Em auditoria'}</small>
                 </span>
                 <span className="unit-score"><b>{mastery(unit, reviews)}%</b><small>domínio</small></span>

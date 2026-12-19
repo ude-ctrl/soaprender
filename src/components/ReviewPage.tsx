@@ -1,15 +1,18 @@
 import { ArrowRight, BookX, CalendarClock } from 'lucide-react';
 import { useImmersion } from './LayoutControls';
 import { useState } from 'react';
-import { catalog, type Item } from '../content/catalog';
+import type { Item } from '../content/catalog';
+import { useCourseUI } from './courseUI';
 import type { Review } from '../engine/progress';
 
 const dateFormat = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'short', timeStyle: 'short' });
 
-export function ReviewPage({ due, reviews, onPractice, immersive, onImmersion }: {
+export function ReviewPage({ due, reviews, onPractice, immersive, onImmersion, extra }: {
+  extra?: React.ReactNode;
   immersive: boolean; onImmersion: (active: boolean) => void;
   due: Item[]; reviews: ReadonlyMap<string, Review>; onPractice: (items: Item[]) => void;
 }) {
+  const {catalog} = useCourseUI();
   const { area, button } = useImmersion(immersive, onImmersion);
   const [tab, setTab] = useState<'due' | 'errors'>('due');
   const errors = [...catalog.items.values()].filter(item => reviews.get(item.id)?.error);
@@ -38,5 +41,6 @@ export function ReviewPage({ due, reviews, onPractice, immersive, onImmersion }:
       <p>{tab === 'errors' ? 'Questões e flashcards com erro ficam aqui até serem recuperados.' :
         future ? `Próxima revisão em ${dateFormat.format(future)}.` : 'Pratique questões ou flashcards para agendar a primeira revisão.'}</p>
     </section>}
+    {extra}
   </div>;
 }

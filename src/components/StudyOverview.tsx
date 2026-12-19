@@ -1,18 +1,18 @@
 import { ArrowDownRight, ArrowRight, BookOpen, CalendarClock, ChartNoAxesCombined, Check, ChevronRight, CircleCheck, CircleX, Clock3, Compass, Layers3, ListChecks, MapPinned, Monitor, PenLine, Sigma, Target } from 'lucide-react';
-import { Cartography } from './EditorialArt';
-import { catalog, type Item } from '../content/catalog';
+import { useCourseUI } from './courseUI';
+import { type Item } from '../content/catalog';
 import { mastery, type Review, type StudyAttempt } from '../engine/progress';
 
 type Reviews = ReadonlyMap<string, Review>;
 const icons = [BookOpen, Sigma, MapPinned, Monitor, Compass, PenLine];
-const priority = [...catalog.disciplines].sort((a, b) => b.weight - a.weight);
-const questionCount = catalog.bundle.resumo_cobertura.total_questoes;
+type Catalog = ReturnType<typeof useCourseUI>['catalog'];
+const orderedDisciplines = (catalog: Catalog) => [...catalog.disciplines].sort((a, b) => b.weight - a.weight);
 
-function coverage(reviews: Reviews) {
+function coverage(catalog: Catalog, reviews: Reviews) {
   return new Set([...reviews.keys()].map(id => catalog.items.get(id)?.unit.topico_id));
 }
 
-function performance(reviews: Reviews, attempts: readonly StudyAttempt[]) {
+function performance(catalog: Catalog, reviews: Reviews, attempts: readonly StudyAttempt[]) {
   const latest = new Map<string, StudyAttempt>();
   for (const attempt of attempts) {
     if (catalog.items.get(attempt.itemId)?.kind !== 'question') continue;
@@ -21,16 +21,18 @@ function performance(reviews: Reviews, attempts: readonly StudyAttempt[]) {
   const correct = [...latest.values()].filter(attempt => attempt.rating !== 'again').length;
   const evidence = [...latest.keys()].reduce((sum, id) => sum + (reviews.get(id)?.evidence ?? 0), 0);
   return { answered: latest.size, correct, accuracy: latest.size >= 5 ? Math.round(100 * correct / latest.size) : null,
-    domain: Math.round(100 * evidence / questionCount) };
+    domain: Math.round(100 * evidence / catalog.bundle.resumo_cobertura.total_questoes) };
 }
 
 export function DisciplineList({ reviews, selected, onDiscipline }: {
   reviews: Reviews; selected?: string; onDiscipline: (id: string) => void;
 }) {
-  const visited = coverage(reviews);
+  const { catalog } = useCourseUI();
+  const priority = orderedDisciplines(catalog);
+  const visited = coverage(catalog, reviews);
   return <ul className="discipline-list">
     {priority.map(discipline => {
-      const Icon = icons[catalog.disciplines.indexOf(discipline)];
+      const Icon = icons[catalog.disciplines.indexOf(discipline)] ?? BookOpen;
       const count = discipline.unidades.filter(topic => visited.has(topic.id)).length;
       const total = discipline.unidades.length;
       return <li key={discipline.disciplina_id}><button onClick={() => onDiscipline(discipline.disciplina_id)}
@@ -44,13 +46,16 @@ export function DisciplineList({ reviews, selected, onDiscipline }: {
   </ul>;
 }
 
-export function StudyHome({ reviews, due, attempts, onUnit, onDiscipline, onReview, onPerformance, onMap, onPractice }: {
+export function StudyHome({ reviews, due, attempts, onUnit, onDiscipline, onReview, onPerformance, onMap, onPractice, lastUnit, onVF }: {
   reviews: Reviews; due: Item[]; attempts: readonly StudyAttempt[];
   onUnit: (id: string) => void; onDiscipline: (id: string) => void;
+  lastUnit?: string; onVF?: () => void;
   onReview: () => void; onPerformance: () => void; onMap: () => void; onPractice: (kind: Item['kind']) => void;
 }) {
+  const {catalog, name, Art, pedagogy} = useCourseUI();
+  const priority = orderedDisciplines(catalog);
   const recent = attempts.reduce<StudyAttempt | undefined>((last, item) => !last || item.at >= last.at ? item : last, undefined);
-  const previous = recent && catalog.items.get(recent.itemId)?.unit;
+  const previous = (lastUnit ? catalog.units.get(lastUnit) : undefined) ?? (recent && catalog.items.get(recent.itemId)?.unit);
   const ordered = priority.flatMap(discipline => discipline.unidades.map(topic => catalog.units.get(topic.id)!));
   const unfinished = previous && mastery(previous, reviews) < 100;
   const next = unfinished ? previous : ordered.find(unit => mastery(unit, reviews) < 100);
@@ -59,8 +64,8 @@ export function StudyHome({ reviews, due, attempts, onUnit, onDiscipline, onRevi
   const missionTitle = titleSeparator > 0 ? next?.titulo.slice(0, titleSeparator) : next?.titulo;
   const missionSubtitle = titleSeparator > 0 ? next?.titulo.slice(titleSeparator + 2) : undefined;
   const featuredDiscipline = priority.find(discipline => discipline.disciplina_id === featured?.disciplina_id);
-  const visited = coverage(reviews);
-  const scores = performance(reviews, attempts);
+  const visited = coverage(catalog, reviews);
+  const scores = performance(catalog, reviews, attempts);
   const trailIndex = featured ? ordered.indexOf(featured) : 0;
   const trailStart = Math.min(Math.max(0, trailIndex - 2), Math.max(0, ordered.length - 6));
   const dueUnits = [...new Map(due.map(item => [item.unit.topico_id, item.unit])).values()];
@@ -70,16 +75,17 @@ export function StudyHome({ reviews, due, attempts, onUnit, onDiscipline, onRevi
       <header className="home-heading">
         <p className="eyebrow">Sua central de estudos</p>
         <h1>Seu plano de estudos</h1>
-        <p>Professor de Geografia · SEDUC–MA / FCC</p>
+        <p>{name} · SEDUC–MA / FCC</p>
       </header>
+      {pedagogy && <p className="muted">Referência curricular histórica e provisória · material em auditoria. Sem confirmação de retomada do certame.</p>}
       <section className="mission">
-        <Cartography />
+        <Art />
         <div className="mission-copy">
           <p className="eyebrow"><Target size={23} />{due.length ? 'Revisão recomendada' : 'Próxima missão'}</p>
           <h2>{due.length ? 'Retome o que você estudou' : missionTitle ?? 'Mantenha o que aprendeu'}</h2>
           {!due.length && missionSubtitle && <p className="mission-subtitle">{missionSubtitle}</p>}
           <p>{due.length ? `${due.length} ${due.length === 1 ? 'item disponível' : 'itens disponíveis'} na sua agenda de revisão.` : next ?
-            `${featuredDiscipline?.nome} · ${unfinished ? 'Última unidade praticada' : 'Prioridade pelo peso do edital'}` :
+            `${featuredDiscipline?.nome} · ${unfinished ? 'Última unidade praticada' : pedagogy ? 'Sequência do acervo' : 'Prioridade pelo peso do edital'}` :
             'Todas as unidades têm evidência consolidada. Consulte sua agenda de revisão.'}</p>
           {featured && !due.length && <ul className="mission-facts">
             <li><Clock3 size={18} /> {featured.tempo_leitura_min} min</li>
@@ -97,6 +103,7 @@ export function StudyHome({ reviews, due, attempts, onUnit, onDiscipline, onRevi
       <div className="mobile-practice actions" aria-label="Atalhos de prática">
         <button onClick={() => onPractice('question')}><ListChecks size={17} /> Questões FCC</button>
         <button onClick={() => onPractice('card')}><Layers3 size={17} /> Flashcards</button>
+        {onVF && <button onClick={onVF}><ListChecks size={17} /> V/F</button>}
       </div>
       <section className="home-trail" aria-label="Sua trilha no edital">
         <div className="section-head"><h2>Sua trilha no edital</h2>
@@ -165,12 +172,15 @@ export function StudyHome({ reviews, due, attempts, onUnit, onDiscipline, onRevi
 export function PerformancePage({ reviews, attempts, onDiscipline }: {
   reviews: Reviews; attempts: readonly StudyAttempt[]; onDiscipline: (id: string) => void;
 }) {
-  const scores = performance(reviews, attempts);
+  const {catalog} = useCourseUI();
+  const priority = orderedDisciplines(catalog);
+  const questionCount = catalog.bundle.resumo_cobertura.total_questoes;
+  const scores = performance(catalog, reviews, attempts);
   return <div className="standard-page">
     <header className="page-heading"><h1>Desempenho</h1>
       <p className="muted">Acompanhe cobertura, acurácia e evidências de domínio.</p></header>
     <dl className="performance-metrics">
-      <div><dt>Unidades praticadas</dt><dd>{coverage(reviews).size} / {catalog.units.size}</dd></div>
+      <div><dt>Unidades praticadas</dt><dd>{coverage(catalog, reviews).size} / {catalog.units.size}</dd></div>
       <div><dt>Questões respondidas</dt><dd>{scores.answered} / {questionCount}</dd></div>
       <div><dt>Domínio estimado</dt><dd>{scores.domain}%</dd></div>
       <div><dt>Acurácia</dt><dd>{scores.accuracy === null ? 'Amostra insuficiente' : `${scores.accuracy}%`}</dd></div>

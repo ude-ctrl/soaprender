@@ -1,10 +1,12 @@
 import { ArrowLeft, ArrowRight, Layers3, ListChecks } from 'lucide-react';
-import { catalog, type Item } from '../content/catalog';
+import { type Item } from '../content/catalog';
+import { useCourseUI } from './courseUI';
 import type { Unit } from '../content/schema';
 
 export function UnitContinuation({ unit, onPractice, onUnit, onBack }: {
   unit: Unit; onPractice: (kind: Item['kind']) => void; onUnit: (id: string) => void; onBack: () => void;
 }) {
+  const { catalog } = useCourseUI();
   const topics = catalog.disciplines.find(discipline => discipline.disciplina_id === unit.disciplina_id)?.unidades ?? [];
   const index = topics.findIndex(topic => topic.id === unit.topico_id);
   const previous = index > 0 ? topics[index - 1] : undefined;

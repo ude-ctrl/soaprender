@@ -52,15 +52,16 @@ export function createStudyStore(repository: ProgressRepository, notify: () => v
   });
 }
 
-const channel = typeof window !== 'undefined' && typeof BroadcastChannel !== 'undefined'
+const geographyRuntime = typeof window !== 'undefined' && !import.meta.env.VITE_PEDAGOGY;
+const channel = geographyRuntime && typeof BroadcastChannel !== 'undefined'
   ? new BroadcastChannel(editionKey('soaprender-progress')) : undefined;
-const repository = typeof window !== 'undefined' ? new IndexedProgressRepository(window.indexedDB, new LocalStorageAdapter({
+const repository = geographyRuntime ? new IndexedProgressRepository(window.indexedDB, new LocalStorageAdapter({
   getItem: key => window.localStorage.getItem(editionKey(key)),
   setItem: (key, value) => window.localStorage.setItem(editionKey(key), value),
 }), editionKey('soaprender-progress')) : undefined;
 
 export const useStudy = createStudyStore(repository!, () => channel?.postMessage('changed'));
-if (typeof window !== 'undefined') {
+if (geographyRuntime) {
   const refresh = () => { void useStudy.getState().refresh(); };
   channel?.addEventListener('message', refresh);
   window.addEventListener('focus', refresh);

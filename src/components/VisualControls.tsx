@@ -1,6 +1,7 @@
 import { useLayoutEffect, useRef } from 'react';
 import { Minus, Plus } from 'lucide-react';
 import { useVisual, type BehaviorKey, type VisualKey } from '../store/visual';
+import { useCourseUI } from './courseUI';
 import { captureReadingPosition } from './readingPosition';
 
 type Field = [VisualKey | BehaviorKey, string, Record<string, string> | [number, number, number, string]];
@@ -54,6 +55,7 @@ export function FontSizeShortcut() {
 }
 
 export function PreferenceFields({ group = 'visual' }: { group?: 'visual' | 'reading' | 'other-visual' | 'behavior' }) {
+  const {pedagogy} = useCourseUI();
   const quick = ['size', 'leading'];
   const visible = group === 'behavior' ? behaviorFields : fields.filter(([key]) =>
     group === 'visual' || quick.includes(key) === (group === 'reading'));
@@ -68,7 +70,7 @@ export function PreferenceFields({ group = 'visual' }: { group?: 'visual' | 'rea
         <output>{settings[key]}{options[3]}</output><input type="range" aria-label={label} min={options[0]}
           max={options[1]} step={options[2]} value={settings[key]} onChange={e => change(key, e.target.value)}/>
       </> : <select value={settings[key]} onChange={e => change(key, e.target.value)}>
-        {Object.entries(options).map(([id, text]) => <option value={id} key={id}>{text}</option>)}</select>}
+        {Object.entries(pedagogy && key === 'palette' ? {classic:'Azul-petróleo',emerald:'Azul luminoso',comfort:'Tons suaves'} : options).map(([id, text]) => <option value={id} key={id}>{text}</option>)}</select>}
     </label>)}
   </div>;
 }

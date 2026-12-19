@@ -7,6 +7,7 @@ import { CircleAlert } from 'lucide-react';
 import { catalog } from '../content/catalog';
 import type { Unit } from '../content/schema';
 import { GisDiagram } from './GisDiagram';
+import { useCourseUI } from './courseUI';
 
 export function safeUrl(url?: string) {
   return url && /^https?:\/\//i.test(url) ? url : undefined;
@@ -26,7 +27,8 @@ export function Editorial({ status }: { status: string }) {
 }
 
 export function Media({ url, caption }: { url?: string; caption?: string }) {
-  const src = safeUrl(url);
+  const {media} = useCourseUI();
+  const src = url && (media?.(url) ?? safeUrl(url));
   return src ? <figure><img src={src} alt={caption ?? ''} loading="lazy" />
     {caption && <figcaption>{caption}</figcaption>}</figure> : null;
 }
@@ -54,8 +56,10 @@ const annotated = new Map([
 ]);
 
 export function Theory({ unit }: { unit: Unit }) {
+  const {pedagogy,media} = useCourseUI();
   const markdown = theoryMarkdown(unit.teoria_md);
-  return <section className="theory-body"><Prose plugins={[remarkSectionIds(unit.topico_id)]} components={annotated.get(unit.topico_id) ?? theoryHeadings}>
+  const headings: Components = pedagogy ? {...theoryHeadings, img: ({node: _node, src, ...props}) => <img {...props} src={src && (media?.(String(src)) ?? safeUrl(String(src)))} loading="lazy" />} : (annotated.get(unit.topico_id) ?? theoryHeadings);
+  return <section className="theory-body"><Prose plugins={[remarkSectionIds(unit.topico_id)]} components={headings}>
     {markdown}
   </Prose>
     <details className="unit-references"><summary>Fontes e referências ({unit.fontes_primarias.length})</summary>

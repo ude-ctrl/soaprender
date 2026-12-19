@@ -1,22 +1,25 @@
 import { ArrowRight, CalendarClock, ChevronDown, Layers3, ListChecks, X } from 'lucide-react';
 import { useLayoutEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { catalog, type Item } from '../content/catalog';
+import type { Item } from '../content/catalog';
+import { useCourseUI } from './courseUI';
 import type { Unit } from '../content/schema';
 
 export function PracticeSelector({ kind, suggested, suggestionLabel, dueCount, onDismiss, onStart, onReview }: {
-  kind: Item['kind']; suggested: Unit; suggestionLabel: string; dueCount: number;
+  kind: Item['kind'] | 'vf'; suggested: Unit; suggestionLabel: string; dueCount: number;
   onDismiss: () => void; onStart: (unit: Unit) => void; onReview: () => void;
 }) {
+  const { catalog, vfCount } = useCourseUI();
   const dialog = useRef<HTMLDialogElement>(null);
   const [choosing, setChoosing] = useState(false);
   const [disciplineId, setDisciplineId] = useState(suggested.disciplina_id);
   const [unitId, setUnitId] = useState(suggested.topico_id);
-  const discipline = catalog.disciplines.find(item => item.disciplina_id === disciplineId)!;
+  const eligible = kind === 'vf' ? catalog.disciplines.filter(d => d.unidades.some(u => vfCount?.(u.id))) : catalog.disciplines;
+  const discipline = eligible.find(item => item.disciplina_id === disciplineId) ?? eligible[0];
   const selected = catalog.units.get(unitId) ?? suggested;
-  const count = kind === 'question' ? selected.questoes.length : selected.flashcards.length;
-  const Icon = kind === 'question' ? ListChecks : Layers3;
-  const itemLabel = kind === 'question' ? 'questões' : 'flashcards';
+  const count = kind === 'vf' ? vfCount?.(selected.topico_id) ?? 0 : kind === 'question' ? selected.questoes.length : selected.flashcards.length;
+  const Icon = kind === 'card' ? Layers3 : ListChecks;
+  const itemLabel = kind === 'vf' ? 'V/F' : kind === 'question' ? 'questões' : 'flashcards';
   useLayoutEffect(() => {
     if (dialog.current && !dialog.current.open) dialog.current.showModal();
   }, []);
@@ -29,7 +32,7 @@ export function PracticeSelector({ kind, suggested, suggestionLabel, dueCount, o
   return createPortal(<dialog ref={dialog} className="panel practice-selector" aria-labelledby="practice-selector-title"
     onCancel={event => { event.preventDefault(); close(onDismiss); }}>
     <header className="practice-selector-head">
-      <div><p className="eyebrow"><Icon size={16} /> {kind === 'question' ? 'Questões FCC' : 'Flashcards'}</p>
+      <div><p className="eyebrow"><Icon size={16} /> {kind === 'vf' ? 'Verdadeiro ou falso' : kind === 'question' ? 'Questões FCC' : 'Flashcards'}</p>
         <h2 id="practice-selector-title">Personalizar sessão de estudo</h2></div>
       <button className="icon-button" aria-label="Fechar seleção de estudo" onClick={() => close(onDismiss)}><X size={19} /></button>
     </header>
@@ -46,13 +49,13 @@ export function PracticeSelector({ kind, suggested, suggestionLabel, dueCount, o
       onClick={() => setChoosing(!choosing)}>Selecionar outra unidade <ChevronDown size={18} aria-hidden="true" /></button>
     {choosing && <div id="practice-selection-fields" className="practice-selection-fields">
       <label>Disciplina<select aria-label="Disciplina" value={disciplineId} onChange={event => {
-        const next = catalog.disciplines.find(item => item.disciplina_id === event.target.value);
+        const next = eligible.find(item => item.disciplina_id === event.target.value);
         if (!next || !next.unidades.length) return;
         setDisciplineId(next.disciplina_id);
-        setUnitId(next.unidades[0].id);
-      }}>{catalog.disciplines.map(item => <option key={item.disciplina_id} value={item.disciplina_id}>{item.nome}</option>)}</select></label>
+        setUnitId((kind === 'vf' ? next.unidades.find(u => vfCount?.(u.id)) : next.unidades[0])!.id);
+      }}>{eligible.map(item => <option key={item.disciplina_id} value={item.disciplina_id}>{item.nome}</option>)}</select></label>
       <label>Unidade<select aria-label="Unidade" value={unitId} onChange={event => setUnitId(event.target.value)}>
-        {discipline.unidades.map(topic => <option key={topic.id} value={topic.id}>{topic.titulo}</option>)}
+        {discipline.unidades.filter(u => kind !== 'vf' || vfCount?.(u.id)).map(topic => <option key={topic.id} value={topic.id}>{topic.titulo}</option>)}
       </select></label>
     </div>}
     <button className="practice-selection-review" onClick={() => close(onReview)}>
