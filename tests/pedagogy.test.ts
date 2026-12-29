@@ -1,7 +1,7 @@
 import {describe,it,expect} from 'vitest';
 import raw from '../src/courses/ee-pedagogia/bundle.json';
-import {catalog,createCatalog,mediaUrl,list} from '../src/courses/ee-pedagogia/catalog';
-import {historySchema,makeBackup,parseBackup,namespace} from '../src/courses/ee-pedagogia/state';
+import {catalog,curriculum,createCatalog,mediaUrl,list} from '../src/courses/ee-pedagogia/catalog';
+import {historySchema,makeBackup,parseBackup,namespace,reconcileSessions,type Session,type Attempt,type Draft} from '../src/courses/ee-pedagogia/state';
 import {schedule,reviewIndex,stats} from '../src/core/learning';
 import {schedule as geoSchedule} from '../src/engine/progress';
 describe('EE-PED L08',()=>{
@@ -35,4 +35,20 @@ describe('EE-PED L08',()=>{
   const a={itemId:'x',rating:'good' as const,at:86400000,wasRecovery:false};
   expect(schedule).toBe(geoSchedule);expect(schedule(undefined,a)).toEqual(geoSchedule(undefined,a));expect(reviewIndex([a]).get('x')?.interval).toBe(1);expect(stats([a],new Date(a.at)).xp).toBe(10);
  });
+});
+
+it('reconcilia sessões com submissões exatas e mantém checkpoints legados compatíveis',()=>{
+ const items=[...curriculum.items.values()].filter(i=>i.kind==='question').slice(0,2);
+ const [first,second]=items;
+ if(first.kind!=='question')throw Error('questão esperada');
+ const answer:Attempt={submissionId:'done',itemId:first.id,kind:'question',choice:first.data.gabarito,rating:'good',at:100,wasRecovery:false};
+ const draft=(itemId:string):Draft=>({submissionId:'fresh',itemId,choice:null,revealed:false,excluded:[],confidence:'think'});
+ const s:Session={kind:'question',ids:[first.id,second.id],index:1,recovery:false,completed:{'0':'done'},draft:draft(second.id)};
+ const saved={session:s};
+ expect(reconcileSessions(saved,[answer],draft)).toBe(saved);
+ expect(reconcileSessions(saved,[{...answer,submissionId:'other'}],draft).session).toMatchObject({index:0,completed:{},draft:draft(first.id)});
+ expect(reconcileSessions(saved,[],draft).session.index).toBe(0);
+ const legacy={session:{...s,completed:undefined}};
+ expect(reconcileSessions(legacy,[answer],draft)).toBe(legacy);
+ expect(reconcileSessions(legacy,[],draft).session.index).toBe(0);
 });

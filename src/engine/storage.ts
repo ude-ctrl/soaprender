@@ -1,4 +1,4 @@
-import { initialProgress, progressSchema, type UserProgress } from './progress';
+import { initialProgress, progressSchema, storedProgressSchema, type UserProgress } from './progress';
 
 export interface StorageAdapter {
   read(): UserProgress;
@@ -16,7 +16,7 @@ export class LocalStorageAdapter implements StorageAdapter {
 
   read() {
     const value = this.storage.getItem(storageKey);
-    return value === null ? initialProgress : parseBackup(value);
+    return value === null ? initialProgress : storedProgressSchema.parse(JSON.parse(value));
   }
 
   write(progress: UserProgress) {
@@ -85,9 +85,9 @@ export class IndexedProgressRepository implements ProgressRepository {
       history.onsuccess = () => {
         try {
           const migrating = preferences.result === undefined && history.result === undefined;
-          const current = migrating ? (change?.kind === 'replace' ? initialProgress : this.legacy.read()) :
-            { version: 1 as const, ...preferences.result as Preferences, ...history.result as History };
-          result = change?.kind === 'replace' ? change.progress :
+          const current = change?.kind === 'replace' ? initialProgress : migrating ? this.legacy.read() :
+            storedProgressSchema.parse({ version: 1, ...preferences.result as Preferences, ...history.result as History });
+          result = change?.kind === 'replace' ? progressSchema.parse(change.progress) :
             change?.kind === 'preferences' ? { ...current, ...change.apply(preferencesOf(current)) } :
             change?.kind === 'history' ? { ...current, ...change.apply(historyOf(current)) } : current;
           if (migrating || change?.kind === 'preferences' || change?.kind === 'replace') {

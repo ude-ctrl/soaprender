@@ -55,9 +55,15 @@ try {
  assert.equal(await a.evaluate(()=>localStorage.getItem('soaprender.visual.v1')),oldGeoPref);
  console.log('PASS Geografia: mesma raiz, IndexedDB e v1',previous?'após atualização da versão anterior':'após recarga');
  await button(a,'Cursos').click();await a.waitForURL(url+'cursos/');await a.getByRole('heading',{name:'Escolha seu curso'}).waitFor();
+ const portalScripts=await a.evaluate(()=>performance.getEntriesByType('resource').filter(r=>r.name.endsWith('.js')).map(r=>({name:r.name,bytes:r.transferSize})));
+ assert.ok(!portalScripts.some(r=>/InstitutionalApp-.*\.js$/.test(r.name)),'Portal must defer the Pedagogia module');
+ console.log('Portal JS transfer (local, uncompressed):',portalScripts.reduce((n,r)=>n+r.bytes,0),'bytes');
  const [geo]=await Promise.all([ctx.waitForEvent('page'),a.getByRole('link',{name:'Acessar Geografia'}).click()]);
  await home(geo);assert.equal(geo.url(),url);await settings(geo);assert.deepEqual(await backup(geo),g);
  await a.getByRole('link',{name:'Acessar EE-Pedagogia'}).click();await home(a);assert.equal(a.url(),url+'ee-pedagogia/');
+ const pedScripts=await a.evaluate(()=>performance.getEntriesByType('resource').filter(r=>r.name.endsWith('.js')).map(r=>({name:r.name,bytes:r.transferSize})));
+ assert.ok(pedScripts.some(r=>/InstitutionalApp-.*\.js$/.test(r.name)),'Pedagogia module loads on demand');
+ console.log('Pedagogia JS transfer (local, uncompressed):',pedScripts.reduce((n,r)=>n+r.bytes,0),'bytes');
  await settings(a);assert.deepEqual((await backup(a)).attempts,[]);
  await restore(a,g,false);await restore(a,ped);await button(a,'Conforto').click();
  await a.reload();await settings(a);assert.deepEqual(await backup(a),ped);

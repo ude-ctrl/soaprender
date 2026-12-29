@@ -128,3 +128,21 @@ test('mobile tem atalhos de prática, títulos completos e revisões disponívei
   await button(page, 'Revisões').click();
   await expect(button(page, 'Disponíveis (0)')).toBeVisible();
 });
+
+test('backup adulterado é recusado sem substituir o histórico existente', async ({ page }) => {
+  await page.goto('/');
+  await button(page, 'Questões FCC').click();
+  await button(page, 'Iniciar prática').click();
+  await selectAnswer(page, 'A');
+  await button(page, 'Confirmar resposta').click();
+  await expect(feedback(page)).toBeVisible();
+  const saved = await backup(page);
+  expect(saved.attempts).toHaveLength(1);
+  await page.getByLabel('Importar progresso').setInputFiles({
+    name: 'duplicado.json', mimeType: 'application/json',
+    buffer: Buffer.from(JSON.stringify({...saved,attempts:[...saved.attempts,...saved.attempts]})),
+  });
+  await expect(page.getByText('Arquivo inválido ou incompatível com este catálogo.')).toBeVisible();
+  await expect(page.getByRole('dialog')).toHaveCount(0);
+  expect(await backup(page)).toEqual(saved);
+});

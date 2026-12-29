@@ -2,6 +2,14 @@
 
 **Entrada institucional:** [Direção Executiva — contexto e protocolo de continuidade](DIRECAO_EXECUTIVA.md). Consulte o estado remoto e os registros mais recentes antes de retomar missões históricas.
 
+## Checkpoint vigente · 19/12/2026 (confirmado em 28/12)
+
+- RC1 integrado pelo [PR #31](https://github.com/ude-ctrl/soaprender/pull/31), main `8aab76d40fde2b6f3b02bf6d287216baf6917d05`; [workflow manual de publicação](https://github.com/ude-ctrl/soaprender/actions/runs/50522463683) concluído com verify e deploy. Os registros históricos de experimentação abaixo não representam mais o estado publicado.
+- Geografia permanece na [raiz](https://ude-ctrl.github.io/soaprender/); [portal](https://ude-ctrl.github.io/soaprender/cursos/) e [EE-Pedagogia](https://ude-ctrl.github.io/soaprender/ee-pedagogia/) foram integrados. 45 + 40 unidades, 2.535 itens canônicos, 2.513 elegíveis (1.643 GEO e 870 PED). CA-003 integrada: 78 correções/140 campos, 22 realocações administrativas, 51 condicionadas fora; [evidências](ca003/README.md).
+- CA: **não reiniciar auditorias concluídas**. O [relatório integrado v0.1](auditoria/v0.1/RELATORIO_INTEGRADO_2026-12-01.md) registra triagem das 342 questões GEO/GHM, 49 com leitura integral documentada naquele checkpoint, 132 desdobramentos curriculares e 13 julgamentos dirigidos de cobertura. Esses números são históricos, não uma estimativa do saldo atual da CA-003. Os lotes CA v0.2 e CA-003 acrescentaram correções e testes de integridade; não equivalem a homologação integral nem invalidam o que já foi verificado. Consolidar por ID os registros posteriores antes de encaminhar lacunas reais (fonte primária do edital/retificações, evidências de transferência e referências específicas).
+- DE: preservar a direção visual homologada. EI: CI remoto de integração e publicação aprovado; continuar regressões, integridade e desempenho. PR #27 continua em rascunho; não incorporar seu anexo sem validação e autorização.
+- Publicação futura continua condicionada a autorização explícita e SHA aprovado.
+
 ## Geografia · encerramento do ciclo DE v1.4
 
 O proprietário homologou o DE v1.4 e autorizou sua publicação. O PR #26 foi integrado à `main`. O SOaprender Geografia entra em manutenção com a versão `stable-de-v1.4`. [Abrir a produção](https://ude-ctrl.github.io/soaprender/) · [Checkpoint e restauração](experimento-de-v1.4/README.md)

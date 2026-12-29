@@ -54,3 +54,24 @@ test('persiste e restaura backup, impede histórico inválido e limita reset à 
   expect(resetUnit(progress, unit.topico_id)).toEqual({ ...progress, attempts: [keep] });
   expect(() => parseBackup(JSON.stringify({ ...progress, attempts: [attempt('unknown', 'good')] }))).toThrow();
 });
+
+test('backup: rejeita duplicação e incoerência sem rejeitar histórico v1 sem alternativa', () => {
+  const q = catalog.items.get(question)!;
+  if(q.kind !== 'question') throw Error('questão esperada');
+  const correct = q.data.gabarito;
+  const wrong = (['A','B','C','D','E'] as const).find(letter => letter !== correct)!;
+  const confirmed = { ...attempt(question,'good'), submissionId: 'session:0', choice: correct };
+  const valid = { ...initialProgress, attempts: [attempt(question,'good'), confirmed, attempt(card,'easy')] };
+  expect(parseBackup(JSON.stringify(valid))).toEqual(valid);
+  for(const bad of [
+    [confirmed, confirmed],
+    [{...confirmed, submissionId:''}],
+    [{...confirmed, choice:wrong}],
+    [{...confirmed, rating:'again'}],
+    [{...confirmed, itemId:card}],
+  ]) expect(() => parseBackup(JSON.stringify({...initialProgress,attempts:bad}))).toThrow();
+  // Existing browser data is never silently rewritten or reclassified during migration.
+  const existing = {...initialProgress,attempts:[confirmed,confirmed]};
+  const adapter = new LocalStorageAdapter({getItem:()=>JSON.stringify(existing),setItem:()=>{throw Error('unexpected write')}});
+  expect(adapter.read()).toEqual(existing);
+});

@@ -25,16 +25,19 @@ export function InstitutionalPractice({session,skey,study,onExit,immersive,onImm
  const {catalog:ui}=useCourseUI();
  const {area,button}=useImmersion(immersive,onImmersion);
  const d=session.draft;
- const confirmed=study.attempts.find(a=>a.submissionId===d.submissionId);
- const [complete,setComplete]=useState(false);
+ const confirmed=study.attempts.find(a=>a.submissionId===d.submissionId&&a.itemId===id&&a.kind===session.kind);
+ const [completedSubmission,setCompletedSubmission]=useState<string>();
+ const complete=completedSubmission===d.submissionId&&(!!confirmed||!item);
  const revealTime=useRef({id:d.submissionId,at:Date.now()});
  if(revealTime.current.id!==d.submissionId)revealTime.current={id:d.submissionId,at:Date.now()};
  const reviews=reviewIndex(study.attempts.filter(a=>a.kind!=='vf'));
  const save=(delta:Partial<typeof d>)=>study.save(skey,{...session,draft:{...d,...delta,editorialRevision:revision}});
  function next(){
   if(item&&!confirmed)return;
-  if(session.index+1<session.ids.length){study.save(skey,{...session,index:session.index+1,draft:newDraft(session.ids[session.index+1])});window.scrollTo(0,0)}
-  else{setComplete(true);onImmersion(false);window.scrollTo(0,0)}
+  if(session.index+1<session.ids.length){
+   const completed=session.completed!==undefined&&confirmed?{...session.completed,[session.index]:confirmed.submissionId}:session.completed;
+   study.save(skey,{...session,completed,index:session.index+1,draft:newDraft(session.ids[session.index+1])});window.scrollTo(0,0)}
+  else{setCompletedSubmission(d.submissionId);onImmersion(false);window.scrollTo(0,0)}
  }
  if(complete){return <section className="panel session-end"><CheckCircle2 size={30}/><h2>Sessão concluída</h2><p>{total} itens praticados.</p><button className="primary" onClick={()=>{study.save(skey,undefined);onExit()}}>Voltar</button></section>}
  if(!item)return <section className="panel prose"><h2>Item transferido para orientação</h2>
