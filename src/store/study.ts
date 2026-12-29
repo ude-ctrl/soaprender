@@ -33,7 +33,7 @@ export function createStudyStore(repository: ProgressRepository, notify: () => v
       progress: initialProgress, error: '', ready: false,
       async refresh() {
         try {
-          set({ progress: await repository.read(), ready: true });
+          set({ progress: await repository.read(), ready: true, error: '' });
         } catch {
           set({ ready: true, error: 'Não foi possível ler o progresso local. Importe um backup válido para restaurá-lo.' });
         }

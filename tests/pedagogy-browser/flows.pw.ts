@@ -88,3 +88,40 @@ test('falha de armazenamento, caminho inválido, foco e recuperação da sessão
  await start(page,'question',first.topico_id);await expect(page.getByRole('alert')).toContainText('Não foi possível ler o histórico');await page.locator('label.option').first().click();await expect(btn(page,'Confirmar resposta')).toBeDisabled();
  await btn(page,'Foco Total').click();await expect(page.locator('.site-sidebar')).toBeHidden();await page.keyboard.press('Escape');await expect(page.locator('.site-sidebar')).toBeVisible();await page.goto(route+'invalida');await expect(page.getByRole('heading',{name:'Endereço inválido'})).toBeVisible();
 });
+
+test('reset em outra aba invalida checkpoint de prática',async({context,page})=>{
+ await start(page,'question',first.topico_id);
+ await answer(page,'A');
+ await btn(page,'Próximo item').click();
+ await expect(page.getByRole('heading',{name:/^Questão 2 de /})).toBeVisible();
+ const other=await context.newPage();
+ await other.goto(route+'settings');
+ await expect(btn(other,'Reset geral')).toBeEnabled();
+ await btn(other,'Reset geral').click();
+ await btn(other,'Zerar progresso').click();
+ await expect(other.getByText('Histórico apagado.')).toBeVisible();
+ await page.bringToFront();
+ await expect(page.getByRole('heading',{name:/^Questão 1 de /})).toBeVisible();
+ await expect(page.getByText(/Uma sessão foi reiniciada/)).toBeVisible();
+ await expect(page.locator('.option input:checked')).toHaveCount(0);
+ await page.reload();
+ await expect(page.getByRole('heading',{name:/^Questão 1 de /})).toBeVisible();
+});
+test('restauração de histórico diferente reinicia sessão suspensa mesmo com o mesmo item',async({page})=>{
+ await start(page,'question',first.topico_id);
+ await answer(page,'A');
+ await btn(page,'Próximo item').click();
+ await expect(page.getByRole('heading',{name:/^Questão 2 de /})).toBeVisible();
+ const file=await download(page);
+ const saved=JSON.parse(readFileSync(file,'utf8'));
+ expect(saved.attempts).toHaveLength(1);
+ saved.attempts[0].submissionId='restored-other-submission';
+ await page.locator('input[type=file]').setInputFiles({name:'restored.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(saved))});
+ await btn(page,'Substituir').click();
+ await expect(page.getByText('Progresso importado.')).toBeVisible();
+ await start(page,'question',first.topico_id);
+ await expect(page.getByRole('heading',{name:/^Questão 1 de /})).toBeVisible();
+ await expect(page.locator('.option input:checked')).toHaveCount(0);
+ const exported=JSON.parse(readFileSync(await download(page),'utf8'));
+ expect(exported).toEqual(saved);
+});
